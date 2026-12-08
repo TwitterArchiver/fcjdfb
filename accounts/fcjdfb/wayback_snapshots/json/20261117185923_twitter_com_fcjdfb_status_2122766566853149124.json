@@ -1,0 +1,541 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122766559215267840"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291094662682271744",
+          "name": "Gaming events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1395165581129654273",
+          "name": "The Game Awards"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2122741949639643617",
+    "created_at": "2026-11-17T18:59:23.000Z",
+    "display_text_range": [
+      30,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T19:59:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122766566853149124"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "326062468",
+          "start": 0,
+          "username": "TheGameBakers"
+        },
+        {
+          "end": 29,
+          "id": "2806914710",
+          "start": 15,
+          "username": "thegameawards"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ArOScA5WQq",
+          "end": 116,
+          "expanded_url": "https://x.com/fcjdfb/status/2122766566853149124/photo/1",
+          "media_key": "3_2122766559215267840",
+          "start": 93,
+          "url": "https://t.co/ArOScA5WQq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122766566853149124",
+    "in_reply_to_user_id": "326062468",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122766559215267840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122741949639643617",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TheGameBakers @thegameawards 实在不让我意外\n如果考虑我个人喜好的话 这完全是我的年度最佳游戏\n买了一点周边支持了\n希望你们可以继续做出更好的游戏\n🎉🎉🎉 https://t.co/ArOScA5WQq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2307,
+        "media_key": "3_2122766559215267840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWU8E8asAAHEAt.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2122741829686706176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXV-coRWwAAvNsI.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122766559215267840"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291094662682271744",
+              "name": "Gaming events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1395165581129654273",
+              "name": "The Game Awards"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2122741949639643617",
+        "created_at": "2026-11-17T18:59:23.000Z",
+        "display_text_range": [
+          30,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T19:59:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122766566853149124"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "326062468",
+              "start": 0,
+              "username": "TheGameBakers"
+            },
+            {
+              "end": 29,
+              "id": "2806914710",
+              "start": 15,
+              "username": "thegameawards"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ArOScA5WQq",
+              "end": 116,
+              "expanded_url": "https://x.com/fcjdfb/status/2122766566853149124/photo/1",
+              "media_key": "3_2122766559215267840",
+              "start": 93,
+              "url": "https://t.co/ArOScA5WQq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122766566853149124",
+        "in_reply_to_user_id": "326062468",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122766559215267840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122741949639643617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheGameBakers @thegameawards 实在不让我意外\n如果考虑我个人喜好的话 这完全是我的年度最佳游戏\n买了一点周边支持了\n希望你们可以继续做出更好的游戏\n🎉🎉🎉 https://t.co/ArOScA5WQq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122741829686706176"
+          ]
+        },
+        "author_id": "326062468",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291094662682271744",
+              "name": "Gaming events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1395165581129654273",
+              "name": "The Game Awards"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403407197669715972",
+              "name": "Indie games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2122741949639643617",
+        "created_at": "2026-11-17T17:21:34.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:21:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122741949639643617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 69,
+              "id": "2806914710",
+              "start": 55,
+              "username": "thegameawards"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qahldiw6T0",
+              "end": 191,
+              "expanded_url": "https://x.com/TheGameBakers/status/2122741949639643617/photo/1",
+              "media_key": "3_2122741829686706176",
+              "start": 168,
+              "url": "https://t.co/qahldiw6T0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122741949639643617",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122741829686706176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 5633,
+          "like_count": 383,
+          "quote_count": 10,
+          "reply_count": 19,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "Cairn has been nominated for Indie Game of the Year in @thegameawards !\n\nOur team pushed hard to share the climb with you, thank you for joining us on the summit &lt;3 https://t.co/qahldiw6T0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122766566853149124",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 850,
+          "following_count": 49,
+          "like_count": 1981,
+          "listed_count": 0,
+          "media_count": 376,
+          "tweet_count": 3396
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-29T09:29:29.000Z",
+        "description": "We make games like we make food. With a lot of love. Creators of Cairn, Haven, Furi ✨. Also: Furi Demake, Squids Odyssey, Combo Crew.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "thegamebakers.carrd.co",
+                "end": 23,
+                "expanded_url": "https://thegamebakers.carrd.co/",
+                "start": 0,
+                "url": "https://t.co/EKan7OXBqX"
+              }
+            ]
+          }
+        },
+        "id": "326062468",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122746336923484172",
+        "name": "The Game Bakers",
+        "pinned_tweet_id": "2115838929480159491",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/326062468/1717799353",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1097864369260675073/AWTPxiqz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28096,
+          "following_count": 451,
+          "like_count": 16244,
+          "listed_count": 303,
+          "media_count": 2327,
+          "tweet_count": 11484
+        },
+        "url": "https://t.co/EKan7OXBqX",
+        "username": "TheGameBakers",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-13T06:43:26.000Z",
+        "description": "Live December 10, 2026 from Peacock Theater in LA. Celebrate the best and see what's next in video games.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "thegameawards.com",
+                "end": 23,
+                "expanded_url": "http://www.thegameawards.com",
+                "start": 0,
+                "url": "https://t.co/pm5pjE3ZNn"
+              }
+            ]
+          }
+        },
+        "id": "2806914710",
+        "is_identity_verified": false,
+        "location": "Peacock Theater, Los Angeles",
+        "most_recent_tweet_id": "2122766572804780072",
+        "name": "The Game Awards",
+        "pinned_tweet_id": "2122739291113799742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2806914710/1786381354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1959280062865252352/J2YGXOy9_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573236,
+          "following_count": 945,
+          "like_count": 5779,
+          "listed_count": 3536,
+          "media_count": 9173,
+          "tweet_count": 12236
+        },
+        "url": "https://t.co/pm5pjE3ZNn",
+        "username": "thegameawards",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

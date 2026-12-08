@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2109252697467793554",
+    "created_at": "2026-10-11T12:00:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:00:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109252697467793554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2098861702750023688",
+          "start": 3,
+          "username": "jasonalone99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109252697467793554",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 336
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109178687018942882",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jasonalone99: 作为一个在china生活的男同性恋来总结一下他们的谎言。\n1.对lgbt群体既不支持也不反对：实际上是不支持不允许任何良好的lgbt新闻出现。同时不反对对lgbt群体的歧视，各种丑闻与夸张的假新闻被大力散播。典型的例子是大部分人群认为艾滋病来…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2109252697467793554",
+        "created_at": "2026-10-11T12:00:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:00:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109252697467793554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2098861702750023688",
+              "start": 3,
+              "username": "jasonalone99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109252697467793554",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 336
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109178687018942882",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jasonalone99: 作为一个在china生活的男同性恋来总结一下他们的谎言。\n1.对lgbt群体既不支持也不反对：实际上是不支持不允许任何良好的lgbt新闻出现。同时不反对对lgbt群体的歧视，各种丑闻与夸张的假新闻被大力散播。典型的例子是大部分人群认为艾滋病来…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098861702750023688",
+        "conversation_id": "2109178687018942882",
+        "created_at": "2026-10-11T07:06:00.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109178687018942882"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109178687018942882",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 661,
+          "impression_count": 146146,
+          "like_count": 2977,
+          "quote_count": 39,
+          "reply_count": 93,
+          "retweet_count": 336
+        },
+        "reply_settings": "everyone",
+        "text": "作为一个在china生活的男同性恋来总结一下他们的谎言。\n1.对lgbt群体既不支持也不反对：实际上是不支持不允许任何良好的lgbt新闻出现。同时不反对对lgbt群体的歧视，各种丑闻与夸张的假新闻被大力散播。典型的例子是大部分人群认为艾滋病来源于男同性恋的性行为，很多人得病了才知道异性也会得艾滋病"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2109252697467793554",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 65,
+          "like_count": 1398,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 2066
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T19:51:31.000Z",
+        "description": "",
+        "id": "2098861702750023688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109190267907523016",
+        "name": "jason alone",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 23,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "jasonalone99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

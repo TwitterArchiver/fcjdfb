@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124614106267459671",
+    "created_at": "2026-11-22T21:20:51.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T22:20:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124614106267459671"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1084445859410894848",
+          "start": 3,
+          "username": "Burningstone323"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124614106267459671",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124574758473982057",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Burningstone323: 我身份算是铁血建制派了，我认为思想简单必然会导致实际利益被侵犯。\n共产党向来都是惩前毖后，治病救人…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124614106267459671",
+        "created_at": "2026-11-22T21:20:51.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:20:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124614106267459671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1084445859410894848",
+              "start": 3,
+              "username": "Burningstone323"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124614106267459671",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124574758473982057",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Burningstone323: 我身份算是铁血建制派了，我认为思想简单必然会导致实际利益被侵犯。\n共产党向来都是惩前毖后，治病救人…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1084445859410894848",
+        "conversation_id": "2124562604219892129",
+        "created_at": "2026-11-22T18:44:29.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:44:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124574758473982057"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124574758473982057",
+        "in_reply_to_user_id": "1084445859410894848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我身份算是铁血建制派了，我认为思想简单必然会导致实际利益被侵犯。\n共产党向来都是惩前毖后，治病救人\n在1944年4月毛泽东提出：“实行惩前毖后、治病救人的方针，借以达到既要弄清思想又要团结同志这样两个目的。对于人的处理问题取慎重态度，既不含糊敷衍，又不损害同志，这是我们的党兴旺发达的标志之一。”\n建国之前，共产党打了多少次大胜战，吸收了多少伪军与国军队伍？这里面不乏主动被动的作恶的人。我党是如何处理的呢，开诉苦大会，让他们自己陈述自己的问题，有的人在台上还扇自己耳光说想自我了断的。\n惩前毖后是为了更好的避免去再度发生相同的错误，但批评的最根本目的是为了挽救和团结同志，而非把人整死或打击报复\n而如今依旧有人拿着前时的错误去指责改正过的人，她是否犯了错，她当然犯了错，犯了错当然批评得了。但有些人，大搞黑五类和身份政治，以批评为行为，以造谣为手段，目的不是为了团结同志笼络人才，而是党同伐异大搞特搞派别斗争。\n岛娘犯了错，说了不该说的话，这是她的错，她去了美国在谷歌工作，又选择回国来为祖国的人工智能事业添砖加瓦，是悔过之举。本是稀缺高级人才，如今早已改过则善莫大焉，如今部分份子却抓辫子不放，甚至以错谣错，恨不得因其出身而将其生吞活剥。如此清算，已演变成毫无原则的攻击，恶化科研环境，破坏党对人才的团结，使党的人工智能事业受阻，这种破坏，是应该避免的。\n今日有部分份子，以“绝对不忠诚就是忠诚不绝对”为名，以肃清“黑五类跨性别反动派”为号，行清算人才之事。忠诚是应该的却不是必然的，人固然尤其局限性，青年人年轻气盛在外部势力的宣传下犯了思想错误表述了反动言论，却无实际对我党的破坏行为，是可原谅，可再教育之人。现在岛娘已经被美利坚的比党的教育效果还要好的不做人行为教育了，已认识到自己错误了，回国为祖国做贡献。若忠诚不绝对则绝对不忠诚，若犯了错就彻底清除，那么如何行救人之后事？更如何让重点人才信服，随文明流动而团结在党的周围去建设祖国？\n团结统一是党的生命，是党的力量所在。惩前才能毖后，治病为了救人，若继续已简单的造神后毁神，简单化情绪化的思维为他人戴上高帽，则必然会破坏我党团结政策，进而损害我党核心利益"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 450,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124562604219892129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我身份算是铁血建制派了，我认为思想简单必然会导致实际利益被侵犯。\n共产党向来都是惩前毖后，治病救人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124614106267459671",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 52,
+          "like_count": 2092,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3555
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-13T13:43:35.000Z",
+        "description": "蓝妈赛高/目前还是平平无奇的普通人/医学绝赞在读中/精神状态良好包不是地雷的/Take care yourself and be well/请友好的对待你的鳞状上皮细胞，除非他具有异型性或者出现在了不该出现的地方\n因对象od死亡致ptsd，极度反o",
+        "id": "1084445859410894848",
+        "is_identity_verified": false,
+        "location": "hospital",
+        "most_recent_tweet_id": "2124607484908515439",
+        "name": "一颗打火石",
+        "pinned_tweet_id": "1174959826503233537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1084445859410894848/1658912209",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1549439556570624005/zSP2TpRS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 480,
+          "like_count": 4405,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 1860
+        },
+        "url": "",
+        "username": "Burningstone323",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

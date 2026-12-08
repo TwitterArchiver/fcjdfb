@@ -1,0 +1,112 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117613088283525149",
+    "created_at": "2026-11-03T13:41:18.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T14:41:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117613088283525149"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2117613088283525149",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "跟nagi聊关系\nnagi：你可以用金钱去撬动关系啊\n唉我就很死板我不这么干\n我认识/在意的人是那个不会因为钱想跟我认识或怎么样的，不是那个因为钱的\n而且这么干对我没有什么，但是会把别人带坏了这很不好。只能可惜我认识的一些人已经这样了。\n比如反诈老陈，我给别人刷钱我不是很在意，对我是刷给别人。但迷失的是被刷的老陈，现在没有工作直播收益惨淡。\n小钱买单现在也挺泛的唉，这跟上面说的不一样了不过。钱也能帮忙加深维护关系。\n还是纯粹的关系好啊可惜我没有\n有几位想说的是你完全靠金钱维护和获得的各种关系其实都是假的，你没钱就散了。虽然当事人也能意识到但也没法脱离了就是，一种很舒服感觉"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "跟nagi聊关系\nnagi：你可以用金钱去撬动关系啊\n唉我就很死板我不这么干\n我认识/在意的人是那个不会因为钱想跟我认识或怎么样的，不是那个因为钱的\n而且这么干对我没有什么，但是会把别人带坏了这很不好。只能可惜我认识的一些人已经这样了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117613088283525149",
+        "created_at": "2026-11-03T13:41:18.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:41:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117613088283525149"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117613088283525149",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "跟nagi聊关系\nnagi：你可以用金钱去撬动关系啊\n唉我就很死板我不这么干\n我认识/在意的人是那个不会因为钱想跟我认识或怎么样的，不是那个因为钱的\n而且这么干对我没有什么，但是会把别人带坏了这很不好。只能可惜我认识的一些人已经这样了。\n比如反诈老陈，我给别人刷钱我不是很在意，对我是刷给别人。但迷失的是被刷的老陈，现在没有工作直播收益惨淡。\n小钱买单现在也挺泛的唉，这跟上面说的不一样了不过。钱也能帮忙加深维护关系。\n还是纯粹的关系好啊可惜我没有\n有几位想说的是你完全靠金钱维护和获得的各种关系其实都是假的，你没钱就散了。虽然当事人也能意识到但也没法脱离了就是，一种很舒服感觉"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跟nagi聊关系\nnagi：你可以用金钱去撬动关系啊\n唉我就很死板我不这么干\n我认识/在意的人是那个不会因为钱想跟我认识或怎么样的，不是那个因为钱的\n而且这么干对我没有什么，但是会把别人带坏了这很不好。只能可惜我认识的一些人已经这样了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117613088283525149",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 46,
+          "like_count": 1625,
+          "listed_count": 0,
+          "media_count": 309,
+          "tweet_count": 2801
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

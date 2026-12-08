@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111853711949799424",
+        "3_2111850507153317888",
+        "3_2111851468559118336"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111718721349964107",
+    "created_at": "2026-10-18T16:15:40.000Z",
+    "display_text_range": [
+      25,
+      163
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:15:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111853732971647027"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1664627530425352192",
+          "start": 0,
+          "username": "MGlimpze26770"
+        },
+        {
+          "end": 24,
+          "id": "1498687249768194057",
+          "start": 15,
+          "username": "Optron_x"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kga2ZGCrUl",
+          "end": 187,
+          "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+          "media_key": "3_2111853711949799424",
+          "start": 164,
+          "url": "https://t.co/Kga2ZGCrUl"
+        },
+        {
+          "display_url": "pic.x.com/Kga2ZGCrUl",
+          "end": 187,
+          "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+          "media_key": "3_2111850507153317888",
+          "start": 164,
+          "url": "https://t.co/Kga2ZGCrUl"
+        },
+        {
+          "display_url": "pic.x.com/Kga2ZGCrUl",
+          "end": 187,
+          "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+          "media_key": "3_2111851468559118336",
+          "start": 164,
+          "url": "https://t.co/Kga2ZGCrUl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111853732971647027",
+    "in_reply_to_user_id": "1664627530425352192",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111853711949799424"
+      },
+      {
+        "media_key": "3_2111850507153317888"
+      },
+      {
+        "media_key": "3_2111851468559118336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111844268331700492",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MGlimpze26770 @Optron_x 我实在懒得列计算了，让ai帮我跑了一个。至于为何要这个剂量。图二美国内内分泌协会跨性别用药指南写了不得超过200也就是打药的最高值就是200，下限100.wpath遵循此标注，ucsf也是给的此数值。然后那个什么，半衰期日期因为谷歌学术把我ipban了。所以感兴趣自己去看不吧 https://t.co/Kga2ZGCrUl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 854,
+        "media_key": "3_2111853711949799424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7Pww5boAAExQK.png",
+        "width": 2614
+      },
+      {
+        "height": 536,
+        "media_key": "3_2111850507153317888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7M2OGaIAAFIcm.png",
+        "width": 1444
+      },
+      {
+        "height": 1308,
+        "media_key": "3_2111851468559118336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7NuLnacAAdIfz.png",
+        "width": 1468
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111853711949799424",
+            "3_2111850507153317888",
+            "3_2111851468559118336"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T16:15:40.000Z",
+        "display_text_range": [
+          25,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:15:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111853732971647027"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1664627530425352192",
+              "start": 0,
+              "username": "MGlimpze26770"
+            },
+            {
+              "end": 24,
+              "id": "1498687249768194057",
+              "start": 15,
+              "username": "Optron_x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kga2ZGCrUl",
+              "end": 187,
+              "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+              "media_key": "3_2111853711949799424",
+              "start": 164,
+              "url": "https://t.co/Kga2ZGCrUl"
+            },
+            {
+              "display_url": "pic.x.com/Kga2ZGCrUl",
+              "end": 187,
+              "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+              "media_key": "3_2111850507153317888",
+              "start": 164,
+              "url": "https://t.co/Kga2ZGCrUl"
+            },
+            {
+              "display_url": "pic.x.com/Kga2ZGCrUl",
+              "end": 187,
+              "expanded_url": "https://x.com/fcjdfb/status/2111853732971647027/photo/1",
+              "media_key": "3_2111851468559118336",
+              "start": 164,
+              "url": "https://t.co/Kga2ZGCrUl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111853732971647027",
+        "in_reply_to_user_id": "1664627530425352192",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111853711949799424"
+          },
+          {
+            "media_key": "3_2111850507153317888"
+          },
+          {
+            "media_key": "3_2111851468559118336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111844268331700492",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MGlimpze26770 @Optron_x 我实在懒得列计算了，让ai帮我跑了一个。至于为何要这个剂量。图二美国内内分泌协会跨性别用药指南写了不得超过200也就是打药的最高值就是200，下限100.wpath遵循此标注，ucsf也是给的此数值。然后那个什么，半衰期日期因为谷歌学术把我ipban了。所以感兴趣自己去看不吧 https://t.co/Kga2ZGCrUl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1664627530425352192",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T15:38:04.000Z",
+        "display_text_range": [
+          18,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:38:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111844268331700492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1498687249768194057",
+              "start": 0,
+              "username": "Optron_x"
+            },
+            {
+              "end": 17,
+              "id": "2032037309219315712",
+              "start": 10,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111844268331700492",
+        "in_reply_to_user_id": "1498687249768194057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111841209555808267",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Optron_x @fcjdfb 我不知道，我只知道一次打半瓶比一次打一瓶好点，曾经有很经典的两个人合打一瓶，我觉得是很科学的，但是上面说的是4天打一次日雌，这我是闻所未闻的，用计算器算也不合理啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111853732971647027",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 57,
+          "like_count": 1549,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 2306
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-02T13:38:36.000Z",
+        "description": "some shades of grey with burgundy",
+        "id": "1664627530425352192",
+        "is_identity_verified": false,
+        "location": "yacht in Xi'an",
+        "most_recent_tweet_id": "2111850723675906104",
+        "name": "Mizty_Glimpze",
+        "pinned_tweet_id": "1823045493007810875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1664627530425352192/1685714852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1664634188371197954/SkghuZI6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 403,
+          "like_count": 9442,
+          "listed_count": 2,
+          "media_count": 872,
+          "tweet_count": 8273
+        },
+        "url": "",
+        "username": "MGlimpze26770",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-01T15:51:38.000Z",
+        "description": "QUARTZ",
+        "id": "1498687249768194057",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111851760008777834",
+        "name": "Optron",
+        "pinned_tweet_id": "1820205825358762180",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789459005531987968/JdA_AKS4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 4636,
+          "like_count": 37031,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 4312
+        },
+        "url": "",
+        "username": "Optron_x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

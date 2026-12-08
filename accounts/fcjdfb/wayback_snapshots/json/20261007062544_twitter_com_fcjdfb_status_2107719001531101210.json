@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107718981134258176",
+        "3_2107718990055559168",
+        "3_2107718996430901249"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107719001531101210",
+    "created_at": "2026-10-07T06:25:44.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:25:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107719001531101210"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/iCt0vHlGSn",
+          "end": 43,
+          "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+          "media_key": "3_2107718981134258176",
+          "start": 20,
+          "url": "https://t.co/iCt0vHlGSn"
+        },
+        {
+          "display_url": "pic.x.com/iCt0vHlGSn",
+          "end": 43,
+          "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+          "media_key": "3_2107718990055559168",
+          "start": 20,
+          "url": "https://t.co/iCt0vHlGSn"
+        },
+        {
+          "display_url": "pic.x.com/iCt0vHlGSn",
+          "end": 43,
+          "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+          "media_key": "3_2107718996430901249",
+          "start": 20,
+          "url": "https://t.co/iCt0vHlGSn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107719001531101210",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107718981134258176"
+      },
+      {
+        "media_key": "3_2107718990055559168"
+      },
+      {
+        "media_key": "3_2107718996430901249"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "北京聚众xxxxxx\n兼职苦逼摄影中😇 https://t.co/iCt0vHlGSn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2107718981134258176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAfPwTbEAAybnW.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1438,
+        "media_key": "3_2107718990055559168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAfQRibUAAdSaK.jpg",
+        "width": 960
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2107718996430901249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUAfQpSbUAEt7xK.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107718981134258176",
+            "3_2107718990055559168",
+            "3_2107718996430901249"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107719001531101210",
+        "created_at": "2026-10-07T06:25:44.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:25:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107719001531101210"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iCt0vHlGSn",
+              "end": 43,
+              "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+              "media_key": "3_2107718981134258176",
+              "start": 20,
+              "url": "https://t.co/iCt0vHlGSn"
+            },
+            {
+              "display_url": "pic.x.com/iCt0vHlGSn",
+              "end": 43,
+              "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+              "media_key": "3_2107718990055559168",
+              "start": 20,
+              "url": "https://t.co/iCt0vHlGSn"
+            },
+            {
+              "display_url": "pic.x.com/iCt0vHlGSn",
+              "end": 43,
+              "expanded_url": "https://x.com/fcjdfb/status/2107719001531101210/photo/1",
+              "media_key": "3_2107718996430901249",
+              "start": 20,
+              "url": "https://t.co/iCt0vHlGSn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107719001531101210",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107718981134258176"
+          },
+          {
+            "media_key": "3_2107718990055559168"
+          },
+          {
+            "media_key": "3_2107718996430901249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "北京聚众xxxxxx\n兼职苦逼摄影中😇 https://t.co/iCt0vHlGSn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107719001531101210",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 71,
+          "like_count": 1200,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 1909
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

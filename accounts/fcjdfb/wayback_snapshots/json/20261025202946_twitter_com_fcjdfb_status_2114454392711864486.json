@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2114454392711864486",
+    "created_at": "2026-10-25T20:29:46.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T21:29:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114454392711864486"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Byling314/stat…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/Byling314/status/2114206707576644012",
+          "start": 33,
+          "url": "https://t.co/Aefows02a7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114454392711864486",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114206707576644012",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我觉得推特就是一个大家相互片面了解\n然后都片面相互情绪对轰的地方 https://t.co/Aefows02a7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2114454392711864486",
+        "created_at": "2026-10-25T20:29:46.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T21:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114454392711864486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Byling314/stat…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/Byling314/status/2114206707576644012",
+              "start": 33,
+              "url": "https://t.co/Aefows02a7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114454392711864486",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114206707576644012",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我觉得推特就是一个大家相互片面了解\n然后都片面相互情绪对轰的地方 https://t.co/Aefows02a7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084984204517953536",
+        "conversation_id": "2114206707576644012",
+        "created_at": "2026-10-25T04:05:33.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114206707576644012"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Byling314/stat…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/Byling314/status/2114205922566287583",
+              "start": 80,
+              "url": "https://t.co/hAELd5A2mO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114206707576644012",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 22499,
+          "like_count": 222,
+          "quote_count": 9,
+          "reply_count": 38,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114205922566287583",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我已经把我名字里的鱼板去掉了，这辈子除了用药交流我不会再关心跨圈任何事，神人圈子，刻薄程度和和恶臭顺男有什么区别？我说白了这个圈子百分之90的人心理上还是男的 https://t.co/hAELd5A2mO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2114454392711864486",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 56,
+          "like_count": 1580,
+          "listed_count": 0,
+          "media_count": 283,
+          "tweet_count": 2605
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T12:47:33.000Z",
+        "description": "08 高三 le ppl 互fo必回\ncommunist 罗莎派 \n喜欢哥特 lolita 东方 术力口\n不喜欢说话带喵和装可爱\n梦想是成为世界顶尖的theoretical physicist",
+        "id": "2084984204517953536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114327452126269492",
+        "name": "白凌Byling",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084984204517953536/1789469633",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100466429137203201/DcHpuAbC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 369,
+          "like_count": 222,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "Byling314",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

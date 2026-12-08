@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118163201221443781",
+    "created_at": "2026-11-05T02:07:15.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T03:07:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118163201221443781"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/JackChe7179213…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/JackChe71792137/status/2117580989115539567",
+          "start": 51,
+          "url": "https://t.co/rLEllgU8qB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118163201221443781",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117580989115539567",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "何尝不是一种推友版的偏差类定制\n哎呀这不我吗\n人们总是会去认同一些可以心理暗示或者代入自己在好的描述 https://t.co/rLEllgU8qB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118163201221443781",
+        "created_at": "2026-11-05T02:07:15.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118163201221443781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JackChe7179213…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/JackChe71792137/status/2117580989115539567",
+              "start": 51,
+              "url": "https://t.co/rLEllgU8qB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118163201221443781",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117580989115539567",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "何尝不是一种推友版的偏差类定制\n哎呀这不我吗\n人们总是会去认同一些可以心理暗示或者代入自己在好的描述 https://t.co/rLEllgU8qB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1367000275232452609",
+        "conversation_id": "2117580989115539567",
+        "created_at": "2026-11-03T11:33:45.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:33:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117580989115539567"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117580989115539567",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 923,
+          "impression_count": 216310,
+          "like_count": 3732,
+          "quote_count": 24,
+          "reply_count": 186,
+          "retweet_count": 255
+        },
+        "reply_settings": "everyone",
+        "text": "教大家如何快速分辨出一个人是否善良\n\n如果一个人能够忍受长期的独来独往\n跟谁都远远的，跟谁都有距离感\n情绪稳定内敛\n还有种淡淡的幽默感\n和ta相处时，ta不会释放攻击性\n这种情况下，你别管他/她名声有多差，人缘有多差，他/她大概率是个内核善良的好人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118163201221443781",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 439,
+          "following_count": 49,
+          "like_count": 1637,
+          "listed_count": 0,
+          "media_count": 322,
+          "tweet_count": 2899
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-03T06:34:05.000Z",
+        "description": "从今天开始，跳出观众席。\n分享日常见闻、现实观察、观点思考，记录自己看到的世界。\n欢迎交流，一起学习进步。",
+        "id": "1367000275232452609",
+        "is_identity_verified": false,
+        "location": "Hong Kong ",
+        "most_recent_tweet_id": "2118162814623977702",
+        "name": "公子毓",
+        "pinned_tweet_id": "2117580989115539567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1367000275232452609/1790857526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105627787516096512/A1nwTvDE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3399,
+          "following_count": 3604,
+          "like_count": 2158,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 1690
+        },
+        "url": "",
+        "username": "JackChe71792137",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

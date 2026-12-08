@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107299452390375456",
+    "created_at": "2026-10-06T07:50:13.000Z",
+    "display_text_range": [
+      13,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T08:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107377874822947244"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2051733383965704201",
+          "start": 0,
+          "username": "Lynra114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107377874822947244",
+    "in_reply_to_user_id": "2051733383965704201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107299452390375456",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lynra114514 违反相关法律条文的...    我之前就银监投诉过此事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107299452390375456",
+        "created_at": "2026-10-06T07:50:13.000Z",
+        "display_text_range": [
+          13,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107377874822947244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2051733383965704201",
+              "start": 0,
+              "username": "Lynra114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107377874822947244",
+        "in_reply_to_user_id": "2051733383965704201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107299452390375456",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lynra114514 违反相关法律条文的...    我之前就银监投诉过此事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2051733383965704201",
+        "conversation_id": "2107299452390375456",
+        "created_at": "2026-10-06T02:38:35.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T03:38:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107299452390375456"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107299452390375456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 459,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从今年开始，除招商银行外，所有不满18周岁已满16周岁的未成年人，如没有工作证明，开户必须由家长陪同办理\n想办中行2233借记卡甚至有家长在本地都办不下（我只能说招行夯爆了\n有人问我是不是在什么小城市\n我在江苏省无锡市宜兴市，百强县第八"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107377874822947244",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 69,
+          "like_count": 1206,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 1902
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-05T18:39:15.000Z",
+        "description": "小号 @Lynra123 ，这里是Zerna泽晟。是男生（真是吗（？，可以交朋友，友跨。｜银河璀璨夜未央，星河长明照心房｜QQ3885780218",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "Lynra123"
+              }
+            ]
+          }
+        },
+        "id": "2051733383965704201",
+        "is_identity_verified": false,
+        "location": "宜兴市图书馆",
+        "most_recent_tweet_id": "2107347354122895819",
+        "name": "Zerna泽晟",
+        "pinned_tweet_id": "2106379935946584122",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2051733383965704201/1778006987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106332533428547584/6kEv87wX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 357,
+          "like_count": 4136,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1003
+        },
+        "url": "",
+        "username": "Lynra114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

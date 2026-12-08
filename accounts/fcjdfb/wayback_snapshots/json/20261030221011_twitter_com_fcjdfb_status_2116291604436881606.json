@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116291576217620480",
+        "3_2116291583306084352",
+        "3_2116291590545403904",
+        "3_2116291597315063809"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2116291604436881606",
+    "created_at": "2026-10-30T22:10:11.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T23:08:32.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116291185933435043",
+      "2116291604436881606"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4HELZVmRKA",
+          "end": 132,
+          "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+          "media_key": "3_2116291576217620480",
+          "start": 109,
+          "url": "https://t.co/4HELZVmRKA"
+        },
+        {
+          "display_url": "pic.x.com/4HELZVmRKA",
+          "end": 132,
+          "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+          "media_key": "3_2116291583306084352",
+          "start": 109,
+          "url": "https://t.co/4HELZVmRKA"
+        },
+        {
+          "display_url": "pic.x.com/4HELZVmRKA",
+          "end": 132,
+          "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+          "media_key": "3_2116291590545403904",
+          "start": 109,
+          "url": "https://t.co/4HELZVmRKA"
+        },
+        {
+          "display_url": "pic.x.com/4HELZVmRKA",
+          "end": 132,
+          "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+          "media_key": "3_2116291597315063809",
+          "start": 109,
+          "url": "https://t.co/4HELZVmRKA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116291604436881606",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116291576217620480"
+      },
+      {
+        "media_key": "3_2116291583306084352"
+      },
+      {
+        "media_key": "3_2116291590545403904"
+      },
+      {
+        "media_key": "3_2116291597315063809"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "所以这也是为啥我现在不咋在网上辩论了，还不如幸福者退让。水平之低\n啥都不懂还要出来谈，不以为耻反以为荣。玩了十几年游戏连到现在游戏理解也没提升。令人汗颜\n没被戳穿就是装老玩家虚张声势，被戳穿了就是我不懂我光荣了。幽默 https://t.co/4HELZVmRKA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2116291158301388800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6TmIvasAADlG2.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291165331042304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6Tmi7asAA2Wn7.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291172297854977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6Tm84b0AE_MUT.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291178740305920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6TnU4b0AA74Fq.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291576217620480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6T-dmaUAAAZLd.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291583306084352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6T-4AbsAAPLuL.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291590545403904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6T_S-a8AAmSHL.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2116291597315063809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV6T_sMbwAEkexu.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116291158301388800",
+            "3_2116291165331042304",
+            "3_2116291172297854977",
+            "3_2116291178740305920"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2116291185933435043",
+        "created_at": "2026-10-30T22:08:32.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T23:08:32.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116291185933435043",
+          "2116291604436881606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IxHkoi9N2I",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291185933435043/photo/1",
+              "media_key": "3_2116291158301388800",
+              "start": 77,
+              "url": "https://t.co/IxHkoi9N2I"
+            },
+            {
+              "display_url": "pic.x.com/IxHkoi9N2I",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291185933435043/photo/1",
+              "media_key": "3_2116291165331042304",
+              "start": 77,
+              "url": "https://t.co/IxHkoi9N2I"
+            },
+            {
+              "display_url": "pic.x.com/IxHkoi9N2I",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291185933435043/photo/1",
+              "media_key": "3_2116291172297854977",
+              "start": 77,
+              "url": "https://t.co/IxHkoi9N2I"
+            },
+            {
+              "display_url": "pic.x.com/IxHkoi9N2I",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291185933435043/photo/1",
+              "media_key": "3_2116291178740305920",
+              "start": 77,
+              "url": "https://t.co/IxHkoi9N2I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116291185933435043",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116291158301388800"
+          },
+          {
+            "media_key": "3_2116291165331042304"
+          },
+          {
+            "media_key": "3_2116291172297854977"
+          },
+          {
+            "media_key": "3_2116291178740305920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "所以这也是为啥我现在不咋在网上辩论了，还不如幸福者退让。水平之低\n啥都不懂还要出来谈，不以为耻反以为荣。玩了十几年游戏连到现在游戏理解也没提升。令人汗颜 https://t.co/IxHkoi9N2I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116291576217620480",
+            "3_2116291583306084352",
+            "3_2116291590545403904",
+            "3_2116291597315063809"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2116291604436881606",
+        "created_at": "2026-10-30T22:10:11.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T23:08:32.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116291185933435043",
+          "2116291604436881606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4HELZVmRKA",
+              "end": 132,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+              "media_key": "3_2116291576217620480",
+              "start": 109,
+              "url": "https://t.co/4HELZVmRKA"
+            },
+            {
+              "display_url": "pic.x.com/4HELZVmRKA",
+              "end": 132,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+              "media_key": "3_2116291583306084352",
+              "start": 109,
+              "url": "https://t.co/4HELZVmRKA"
+            },
+            {
+              "display_url": "pic.x.com/4HELZVmRKA",
+              "end": 132,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+              "media_key": "3_2116291590545403904",
+              "start": 109,
+              "url": "https://t.co/4HELZVmRKA"
+            },
+            {
+              "display_url": "pic.x.com/4HELZVmRKA",
+              "end": 132,
+              "expanded_url": "https://x.com/fcjdfb/status/2116291604436881606/photo/1",
+              "media_key": "3_2116291597315063809",
+              "start": 109,
+              "url": "https://t.co/4HELZVmRKA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116291604436881606",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116291576217620480"
+          },
+          {
+            "media_key": "3_2116291583306084352"
+          },
+          {
+            "media_key": "3_2116291590545403904"
+          },
+          {
+            "media_key": "3_2116291597315063809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "所以这也是为啥我现在不咋在网上辩论了，还不如幸福者退让。水平之低\n啥都不懂还要出来谈，不以为耻反以为荣。玩了十几年游戏连到现在游戏理解也没提升。令人汗颜\n没被戳穿就是装老玩家虚张声势，被戳穿了就是我不懂我光荣了。幽默 https://t.co/4HELZVmRKA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2116291604436881606",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 433,
+          "following_count": 57,
+          "like_count": 1599,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2719
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

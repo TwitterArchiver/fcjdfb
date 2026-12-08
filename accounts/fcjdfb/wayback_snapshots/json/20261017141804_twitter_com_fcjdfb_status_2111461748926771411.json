@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111056220689985626",
+    "created_at": "2026-10-17T14:18:04.000Z",
+    "display_text_range": [
+      30,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T15:18:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111461748926771411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2081966263392423936",
+          "start": 0,
+          "username": "goose_gabbie"
+        },
+        {
+          "end": 29,
+          "id": "1840232486875607046",
+          "start": 14,
+          "username": "zhang_eighteen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111461748926771411",
+    "in_reply_to_user_id": "2081966263392423936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111364579980894363",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@goose_gabbie @zhang_eighteen 😅😅😅如果你没有真正的医学安全概念，请不要祸害别人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-17T14:18:04.000Z",
+        "display_text_range": [
+          30,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111461748926771411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2081966263392423936",
+              "start": 0,
+              "username": "goose_gabbie"
+            },
+            {
+              "end": 29,
+              "id": "1840232486875607046",
+              "start": 14,
+              "username": "zhang_eighteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111461748926771411",
+        "in_reply_to_user_id": "2081966263392423936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111364579980894363",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@goose_gabbie @zhang_eighteen 😅😅😅如果你没有真正的医学安全概念，请不要祸害别人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081966263392423936",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-17T07:51:57.000Z",
+        "display_text_range": [
+          24,
+          302
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:51:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111364579980894363"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 23,
+              "id": "1840232486875607046",
+              "start": 8,
+              "username": "zhang_eighteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111364579980894363",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "homemade injections are the safest. check the estradiol powder to make sure its real. after that its extremely safe and easy to compound. \n\nJust need mct oil and benzyl alcohol as a preservative. put it all in a vial, seal it, and boil for 30 minutes until sterile. 1 year of 50 mg / ml EEn."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 126,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111088102433599929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb @zhang_eighteen homemade injections are the safest. check the estradiol powder to make sure its real. after that its extremely safe and easy to compound. \n\nJust need mct oil and benzyl alcohol as a preservative. put it all in a vial, seal it, and boil for 30 minutes until sterile. 1 year of 50"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111461748926771411",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 64,
+          "like_count": 1551,
+          "listed_count": 0,
+          "media_count": 238,
+          "tweet_count": 2272
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T04:53:33.000Z",
+        "description": "Listless illusion halfway between life and death. Decay carried by love for the sake of self. All are me.\n\n🏳️‍⚧️",
+        "id": "2081966263392423936",
+        "is_identity_verified": false,
+        "location": "on a lake",
+        "most_recent_tweet_id": "2111368839846146212",
+        "name": "goose",
+        "pinned_tweet_id": "2110996937654911180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081966263392423936/1785215264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081967251444699136/kSb9Gpnm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106,
+          "following_count": 253,
+          "like_count": 4639,
+          "listed_count": 3,
+          "media_count": 104,
+          "tweet_count": 1211
+        },
+        "url": "",
+        "username": "goose_gabbie",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-29T03:30:00.000Z",
+        "description": "神",
+        "id": "1840232486875607046",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111086173535998195",
+        "name": "陌夏",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840232597475209217/VeKFQeSS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 103,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "zhang_eighteen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

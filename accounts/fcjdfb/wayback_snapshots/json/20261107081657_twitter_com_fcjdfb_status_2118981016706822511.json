@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118719759709806788",
+    "created_at": "2026-11-07T08:16:57.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:16:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118981016706822511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1970336973853507584",
+          "start": 0,
+          "username": "qfngyng120047"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118981016706822511",
+    "in_reply_to_user_id": "1970336973853507584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118767387269013607",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qfngyng120047 一种感觉  一种感觉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118719759709806788",
+        "created_at": "2026-11-07T08:16:57.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:16:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118981016706822511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1970336973853507584",
+              "start": 0,
+              "username": "qfngyng120047"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118981016706822511",
+        "in_reply_to_user_id": "1970336973853507584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118767387269013607",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qfngyng120047 一种感觉  一种感觉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970336973853507584",
+        "conversation_id": "2118719759709806788",
+        "created_at": "2026-11-06T18:08:04.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:08:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118767387269013607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118767387269013607",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118719759709806788",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 怎么个反差呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118981016706822511",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 49,
+          "like_count": 1662,
+          "listed_count": 0,
+          "media_count": 330,
+          "tweet_count": 2982
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T03:58:53.000Z",
+        "description": "二次元爱好者｜三角洲行动大手子｜音游超级nb｜什么话题都能聊半天\n匿名提问箱：https://t.co/MWlSO4Hu7O\n欢迎大家和我互fo、聊天喵！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B3%B0%E6%A…",
+                "end": 62,
+                "expanded_url": "https://ngl.link/%E5%B3%B0%E6%A8%B1",
+                "start": 39,
+                "url": "https://t.co/MWlSO4Hu7O"
+              }
+            ]
+          }
+        },
+        "id": "1970336973853507584",
+        "is_identity_verified": false,
+        "location": "AZ3-仿星研究所",
+        "most_recent_tweet_id": "2118974620615541167",
+        "name": "七峰樱",
+        "pinned_tweet_id": "2109334701014167773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970336973853507584/1759289179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104905622840119296/ich7f6Gb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 568,
+          "like_count": 10946,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 1533
+        },
+        "url": "",
+        "username": "qfngyng120047",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

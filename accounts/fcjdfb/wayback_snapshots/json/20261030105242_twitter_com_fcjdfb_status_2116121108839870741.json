@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115979559153901872",
+    "created_at": "2026-10-30T10:52:42.000Z",
+    "display_text_range": [
+      17,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:52:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116121108839870741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1737785359730352128",
+          "start": 0,
+          "username": "yanyanchishenme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116121108839870741",
+    "in_reply_to_user_id": "1737785359730352128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "托鲁地就当文拉法辛来看吧\n他们制药水平还是可以的\n虽然创新存疑但是文拉法辛的效果应该还是不错的\n一开始加量或者换药时候会有点吧\n我吃的第一天也是头迷失然后心脏内咋样咋样\n后面就还好了\n然后效果，按道理来说用久了就会融入日常了吧   本来就是让精神障碍的不会有社交功能障碍。所以是帮你回到了常规该有的情况，此时觉得没效果比较正常吧  \n但如果一回到没有药物帮助前的情况难受了就懂区别了吧\n所以最好对比一下你现在或者吃药一段时间后和吃药前的状态我觉得\n我没法说到底有没有用"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116110995244621843",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yanyanchishenme 托鲁地就当文拉法辛来看吧\n他们制药水平还是可以的\n虽然创新存疑但是文拉法辛的效果应该还是不错的\n一开始加量或者换药时候会有点吧\n我吃的第一天也是头迷失然后心脏内咋样咋样\n后面就还好了\n然后效果，按道理来说用久了就会融入日常了吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 608,
+        "media_key": "3_2116110975502086144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3vuHgbcAAhNdY.jpg",
+        "width": 596
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115979559153901872",
+        "created_at": "2026-10-30T10:52:42.000Z",
+        "display_text_range": [
+          17,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:52:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116121108839870741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1737785359730352128",
+              "start": 0,
+              "username": "yanyanchishenme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116121108839870741",
+        "in_reply_to_user_id": "1737785359730352128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "托鲁地就当文拉法辛来看吧\n他们制药水平还是可以的\n虽然创新存疑但是文拉法辛的效果应该还是不错的\n一开始加量或者换药时候会有点吧\n我吃的第一天也是头迷失然后心脏内咋样咋样\n后面就还好了\n然后效果，按道理来说用久了就会融入日常了吧   本来就是让精神障碍的不会有社交功能障碍。所以是帮你回到了常规该有的情况，此时觉得没效果比较正常吧  \n但如果一回到没有药物帮助前的情况难受了就懂区别了吧\n所以最好对比一下你现在或者吃药一段时间后和吃药前的状态我觉得\n我没法说到底有没有用"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116110995244621843",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanyanchishenme 托鲁地就当文拉法辛来看吧\n他们制药水平还是可以的\n虽然创新存疑但是文拉法辛的效果应该还是不错的\n一开始加量或者换药时候会有点吧\n我吃的第一天也是头迷失然后心脏内咋样咋样\n后面就还好了\n然后效果，按道理来说用久了就会融入日常了吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116110975502086144"
+          ]
+        },
+        "author_id": "1737785359730352128",
+        "conversation_id": "2115979559153901872",
+        "created_at": "2026-10-30T10:12:31.000Z",
+        "display_text_range": [
+          8,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116110995244621843"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FrUzR44MHo",
+              "end": 83,
+              "expanded_url": "https://x.com/yanyanchishenme/status/2116110995244621843/photo/1",
+              "media_key": "3_2116110975502086144",
+              "start": 60,
+              "url": "https://t.co/FrUzR44MHo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116110995244621843",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116110975502086144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115979559153901872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 托鲁地真有用吗？我托鲁地两片一次还会因为血药浓度改变偏头痛，对我来说没有任何作用。不过把补子和劳拉顺走 https://t.co/FrUzR44MHo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2116121108839870741",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 57,
+          "like_count": 1597,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2699
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-21T10:41:55.000Z",
+        "description": "困死了，我要睡大觉\n\n呜呜呜X﹏X，没办法睡大觉了，下半年开始失眠了",
+        "id": "1737785359730352128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116111540667695436",
+        "name": "晏晏今天吃什么",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737785359730352128/1750249418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108432744216997888/1swlyIyc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 914,
+          "like_count": 8295,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 460
+        },
+        "url": "",
+        "username": "yanyanchishenme",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

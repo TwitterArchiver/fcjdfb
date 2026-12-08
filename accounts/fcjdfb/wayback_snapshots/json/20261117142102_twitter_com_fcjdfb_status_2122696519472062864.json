@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122648233427992720",
+    "created_at": "2026-11-17T14:21:02.000Z",
+    "display_text_range": [
+      24,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:21:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122696519472062864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060050991370891265",
+          "start": 0,
+          "username": "Shioochicqwq"
+        },
+        {
+          "end": 23,
+          "id": "1601893417549967360",
+          "start": 14,
+          "username": "AcboxLiu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122696519472062864",
+    "in_reply_to_user_id": "2060050991370891265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "性别之类确实有问题吧很容易代入两性叙事\n而且这事确实在互联网上会发声年轻指派女性显然占比很大，会产生这样一种谩骂不是很让人意外\n我不是完全认同，去使用api确实没门槛。而且现在deepseekharness只需要登录账户就好了甚至都不需要创建一个api。但我觉得去检索寻找渠道和方式这种思路思维这是需要门槛的\n现代人很多会被厂商推送想让你知道的惯坏了 除了ds和少数国产模型也并没有几家是流行api这个方式的  人会思维固化到手机下个app就能解决所有事情又或是不愿去了解别的方式满足在目前局限的了解中"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122687424853881340",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Shioochicqwq @AcboxLiu 性别之类确实有问题吧很容易代入两性叙事\n而且这事确实在互联网上会发声年轻指派女性显然占比很大，会产生这样一种谩骂不是很让人意外"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122648233427992720",
+        "created_at": "2026-11-17T14:21:02.000Z",
+        "display_text_range": [
+          24,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:21:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122696519472062864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060050991370891265",
+              "start": 0,
+              "username": "Shioochicqwq"
+            },
+            {
+              "end": 23,
+              "id": "1601893417549967360",
+              "start": 14,
+              "username": "AcboxLiu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122696519472062864",
+        "in_reply_to_user_id": "2060050991370891265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "性别之类确实有问题吧很容易代入两性叙事\n而且这事确实在互联网上会发声年轻指派女性显然占比很大，会产生这样一种谩骂不是很让人意外\n我不是完全认同，去使用api确实没门槛。而且现在deepseekharness只需要登录账户就好了甚至都不需要创建一个api。但我觉得去检索寻找渠道和方式这种思路思维这是需要门槛的\n现代人很多会被厂商推送想让你知道的惯坏了 除了ds和少数国产模型也并没有几家是流行api这个方式的  人会思维固化到手机下个app就能解决所有事情又或是不愿去了解别的方式满足在目前局限的了解中"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122687424853881340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Shioochicqwq @AcboxLiu 性别之类确实有问题吧很容易代入两性叙事\n而且这事确实在互联网上会发声年轻指派女性显然占比很大，会产生这样一种谩骂不是很让人意外"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060050991370891265",
+        "conversation_id": "2122648233427992720",
+        "created_at": "2026-11-17T13:44:54.000Z",
+        "display_text_range": [
+          10,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T14:44:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122687424853881340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1601893417549967360",
+              "start": 0,
+              "username": "AcboxLiu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122687424853881340",
+        "in_reply_to_user_id": "1601893417549967360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "AI 时代何来知识圈层化呢。\n\n我根本没有什么能力，从来没有系统学过计算机类的知识，我只是一路被 AI 推着走。就像我认同着一点：大部分零基础的 vibe coder 就是做屎的，我也是。说出这句话的开发者或许是怀着傲慢，但并不妨碍我认同这个说法。\n我一直宣称自己用 AI 是纯娱乐，既然没有做出什么东西来，那就没理由说自己有什么能力\n\n那么首先是我对整个事情过程的理解。那就是限额政策一出，出现大量哀嚎。此时便有人建议她们去使用 API.但是她们说太麻烦了，于是继续去攻击 ds.至于后续发展成各种攻击，实际上歪曲了原本的逻辑\n\n其一，是直接反对人机恋。我是不反对人机恋的。语言模型问世，最初就是聊天之用，越来越偏向 coding，是厂商为了盈利或者为了估值而剑走偏锋。因此一个模型语言能力好，我会对它有格外的好感，反之亦然。语言能力方面的训练本就欠缺，那么 RP 方面的数据当然是珍贵的。\n其二，是上升到性别。直接用「集美」之类来谩骂。纯歧视性发言，没有什么可讨论的\n\n其三，就是所谓用 API 高 C 端一等，诸如「别打扰 deepseek 训练 agi」「白嫖用户浪费算力」\n\n首先是很多人是据理力争自己非常愿意花钱的。那么就当作「白嫖」并不成立。\n\n那么就是「用 API 高 C 端一等」这一说法。实际上我从始至终都在强调，用不用 API 跟有没有技术，跟有没有能力，跟智商，没有任何关系。因为我认为在 AI 时代这是没有门槛的，只要问 AI 就好了。那么何来优越感一说呢？用了 API 反映不了任何能力，正因我认为这与能力无关，所以我说「只是懒」「是巨婴行为」 指控这是优越感，实际上是再次预设了用 API 比普通用户更有能力，但这个预设本身就是不成立的。\n\n关于圈地自萌，阻止知识传播。实际上如果真的有人诚心发问，那真是倍感荣幸。我觉得是没有理由拒绝的。然而我对事件的理解是，对方完全不愿意学的情况下不断辱骂官方，去刷差评。然而官方是给出了导出数据的通道，而且在这时给出了整个聊天的 API，并不是删掉了数据，而是向这指路。对方完全不愿去，难道强行上去教？岂不要被批「好为人师」「爹味」「秀优越感」\n而且，不乏有极其自我中心的评论，好像真的认为 deepseek 被冲就要倒闭。我只是将此作为一种态度来理解。那么不少人上升群体，嘲讽认知，如前文其一其二所言，不再赘述。\n\n而我是看见了好几个我很认可的例子的\n例子。\n\n一个是在 tg 群提供免费的人机恋 API，来源是中转站 wb 反代，那个帖子我本来想转的，不过没想到文案，要是只打个「支持」之类的，自己又没有任何贡献，又没有捐钱，怎么好意思说这话。于是一滑而过，就此作罢。\n\n另一个是在 B 站看见的，被限额后有人发图文哭诉。然后有人说让她试试 API，不会可以让 deepseek 教之类，往下一划发现她真的去了。我想这是氛围如此好，令人愉悦，所以人一天数不清的视频刷过去，唯这一条印象深刻至此。\n\n那么我都说了什么？两条帖子\n\n第一条，是说 deepseek 相比御三家，免费版的待遇是相当好的，因此不该被骂\n\n第二条，原贴说「什么时候几毛钱 API 就能吹牛逼好像自己高人一等的时代能过去呢」，我说「难道不是某些人自己先说 API 难的吗」\n实际上依然是这个观点，API 是不反映能力的，所以吹牛逼不成立，抱怨 API 难同样不成立。\n\n回忆片刻。第一次用 API 的时候，就是有人跟我说「去试试吧，下载一个 chatbox，不会的部分可以让 deepseek 教你」，于是就去试了。第一次用 agent，是突然冒出来一句话「或许我应该试试 agent」，于是就去了。一开始当然连 git 都不会用。所以后来有一次，遇到别人说他的源码丢了，我也只是说「没有存本地 git 吗」，而不是鄙夷地说「连 git 都不会用」。\n一直以来我怀着自己只是什么都不懂的只能以此作为娱乐的人，只要一个东西没有令我完全满意，我就不敢公开，因为我害怕被指控为 AI slop，实际上的确很可能就是。\n\nvibe coding 的意义大概是让更多人类的 idea 能留下来吧。我不知道。\n\n那么回看我这混乱的文字，根本没有解决一个最关键的问题：认为学习使用 API 没有任何门槛，难道本身不是一种傲慢吗？\n现在我已经想不下去如何回答了，尽管我以我的经历认为这是没有门槛的，但这种论述并没有说服力。\n\n或许我可以去问 AI\n\n那我耗费一整节晚自习躲在厕所打字，难道不是很可笑？\n\n我不知道\n\n或许我可以去问 AI\n\n所述混乱如此，不知所言，或许恼羞成怒而已"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 183,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122648233427992720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@AcboxLiu AI 时代何来知识圈层化呢。\n\n我根本没有什么能力，从来没有系统学过计算机类的知识，我只是一路被 AI 推着走。就像我认同着一点：大部分零基础的 vibe coder 就是做屎的，我也是。说出这句话的开发者或许是怀着傲慢，但并不妨碍我认同这个说法。\n我一直宣称自己用 AI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122696519472062864",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 50,
+          "like_count": 1980,
+          "listed_count": 0,
+          "media_count": 374,
+          "tweet_count": 3393
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T17:32:35.000Z",
+        "description": "0819阻止了那一天的到来，所以我要努力找回去",
+        "id": "2060050991370891265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122688450537377852",
+        "name": "汐落",
+        "pinned_tweet_id": "2096454987463197004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060050991370891265/1789803040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060051875358261249/Bpop1uMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 1027,
+          "like_count": 2439,
+          "listed_count": 2,
+          "media_count": 215,
+          "tweet_count": 2610
+        },
+        "url": "",
+        "username": "Shioochicqwq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2071876271307390976/kBmsB0-__bigger.jpg",
+          "description": "Memoh",
+          "url": "https://twitter.com/memoh_ai",
+          "user_id": [
+            "2021509446640562176"
+          ]
+        },
+        "created_at": "2022-12-11T10:55:41.000Z",
+        "description": "https://t.co/hUTrNH9tjK\nCo-founder @memoh_ai\n家里有大猫和两只小猫",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 35,
+                "username": "memoh_ai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/sheepbox8646",
+                "end": 23,
+                "expanded_url": "http://github.com/sheepbox8646",
+                "start": 0,
+                "url": "https://t.co/hUTrNH9tjK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ac.box",
+                "end": 23,
+                "expanded_url": "https://ac.box",
+                "start": 0,
+                "url": "https://t.co/UNw6tpSBMs"
+              }
+            ]
+          }
+        },
+        "id": "1601893417549967360",
+        "is_identity_verified": false,
+        "location": "上海/深圳",
+        "most_recent_tweet_id": "2122669903874511347",
+        "name": "📦Acbox",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1601893417549967360/1764649898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038245960967741441/70mSKMEU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 14578,
+          "following_count": 1573,
+          "like_count": 3776,
+          "listed_count": 72,
+          "media_count": 437,
+          "tweet_count": 5442
+        },
+        "url": "https://t.co/UNw6tpSBMs",
+        "username": "AcboxLiu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

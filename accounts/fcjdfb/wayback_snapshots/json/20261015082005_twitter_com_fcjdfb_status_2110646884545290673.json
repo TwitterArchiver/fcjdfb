@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2110565156812173701",
+    "created_at": "2026-10-15T08:20:05.000Z",
+    "display_text_range": [
+      16,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:20:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110646884545290673"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1894461745277931524",
+          "start": 0,
+          "username": "Rain_Antar1121"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110646884545290673",
+    "in_reply_to_user_id": "1894461745277931524",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110636368229703717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rain_Antar1121 最后就是稍微沾点爆论和引人传播的推文才会被展示，剩下那部分属于我的其他人根本看不到。看主页也是，时间线上有媒体的推文占绝大多数。纯文字基本很少人看...为了流量都不得不配一张图让我很不爽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2110565156812173701",
+        "created_at": "2026-10-15T08:20:05.000Z",
+        "display_text_range": [
+          16,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:20:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110646884545290673"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1894461745277931524",
+              "start": 0,
+              "username": "Rain_Antar1121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110646884545290673",
+        "in_reply_to_user_id": "1894461745277931524",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110636368229703717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rain_Antar1121 最后就是稍微沾点爆论和引人传播的推文才会被展示，剩下那部分属于我的其他人根本看不到。看主页也是，时间线上有媒体的推文占绝大多数。纯文字基本很少人看...为了流量都不得不配一张图让我很不爽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1894461745277931524",
+        "conversation_id": "2110565156812173701",
+        "created_at": "2026-10-15T07:38:18.000Z",
+        "display_text_range": [
+          8,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T08:38:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110636368229703717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110636368229703717",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "有点暴论啊…咱很不喜欢拿这个比值制造焦虑，因为我自己就是个反面典型）我是靠关注人来交朋友的啊…你又伤到我了呜呜🥺\n\n合适的说法是，某人关注数与粉丝数的比值低表征了即使不依赖互fo，ta也能吸引到相当数量的粉丝，这是事实；但反过来就不对了，咱的使用习惯就是喜欢回fo，且一般每天主动关注至少十几个人，这难不成会影响我发的内容吗？…\n\n该比值低只能直接说明，ta没有回关的习惯或者回关的标准很严苛）也就是说更可能来这里主要不是交朋友的，在咱眼里就是跟自己对不上电波的概率会更大😔\n\n所以比值低的人确实一般更有某种实力，但说有这种实力的人全都比值低就是逻辑谬误了喵～😘\n\n此外，什么是优质内容呢？我可不认为流量算法说了算，我会一直坚持认真写那些算法不青睐的日常…并坚信自己每天花一两个小时写的东西就是最优质的，这是我的信念，是我的精神支柱…优质的定义肯定因人而异，但是这个平台“能涨粉”的内容在我眼里可不能和优质划等号哦(ᐡ ɞ̴̶̷ . ɞ̴̶̷ ᐡ)"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110565156812173701",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 有点暴论啊…咱很不喜欢拿这个比值制造焦虑，因为我自己就是个反面典型）我是靠关注人来交朋友的啊…你又伤到我了呜呜🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110646884545290673",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 63,
+          "like_count": 1527,
+          "listed_count": 0,
+          "media_count": 234,
+          "tweet_count": 2166
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T18:57:47.000Z",
+        "description": "MtF🏳️‍⚧️🎀 | 07年女孩纸🍬 | 杭州/南京 | 同类互fo喵🍥 | 可以叫咱瑞/ra | 温顺软软小动物 | 社恐小透明 | 阵发中二病 | 可爱就想抱紧紧 | 天文🔭/航天🛰️/航空✈️/科幻🌌/业余无线电📡BA4VUF/一切好玩的事情 | 认真观察有趣的世界 | 贴贴愿意看到这里的你🥰",
+        "id": "1894461745277931524",
+        "is_identity_verified": false,
+        "location": "Triton, Neptune",
+        "most_recent_tweet_id": "2110637866598752676",
+        "name": "Rain Antares🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2052346517000986852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894461745277931524/1780660701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056704069759356928/L2l-00kV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5560,
+          "following_count": 7487,
+          "like_count": 24528,
+          "listed_count": 11,
+          "media_count": 535,
+          "tweet_count": 7732
+        },
+        "url": "",
+        "username": "Rain_Antar1121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110534455320522752",
+        "3_2110534470440980480"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2110534481149034939",
+    "created_at": "2026-10-15T00:53:26.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T01:53:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110534481149034939"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UqlloenHQC",
+          "end": 74,
+          "expanded_url": "https://x.com/fcjdfb/status/2110534481149034939/photo/1",
+          "media_key": "3_2110534455320522752",
+          "start": 51,
+          "url": "https://t.co/UqlloenHQC"
+        },
+        {
+          "display_url": "pic.x.com/UqlloenHQC",
+          "end": 74,
+          "expanded_url": "https://x.com/fcjdfb/status/2110534481149034939/photo/1",
+          "media_key": "3_2110534470440980480",
+          "start": 51,
+          "url": "https://t.co/UqlloenHQC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110534481149034939",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110534455320522752"
+      },
+      {
+        "media_key": "3_2110534470440980480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我洗发水护发素终于到了\n终于能好好洗个澡了😇我头发究竟啥原因这么黄，一直没找到缘由。我也不缺啥元素吧 https://t.co/UqlloenHQC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2110534455320522752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUof56-aMAA5fFc.jpg",
+        "width": 2835
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2110534470440980480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUof6zTaEAAyGKQ.jpg",
+        "width": 2838
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110534455320522752",
+            "3_2110534470440980480"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2110534481149034939",
+        "created_at": "2026-10-15T00:53:26.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110534481149034939"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UqlloenHQC",
+              "end": 74,
+              "expanded_url": "https://x.com/fcjdfb/status/2110534481149034939/photo/1",
+              "media_key": "3_2110534455320522752",
+              "start": 51,
+              "url": "https://t.co/UqlloenHQC"
+            },
+            {
+              "display_url": "pic.x.com/UqlloenHQC",
+              "end": 74,
+              "expanded_url": "https://x.com/fcjdfb/status/2110534481149034939/photo/1",
+              "media_key": "3_2110534470440980480",
+              "start": 51,
+              "url": "https://t.co/UqlloenHQC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110534481149034939",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110534455320522752"
+          },
+          {
+            "media_key": "3_2110534470440980480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我洗发水护发素终于到了\n终于能好好洗个澡了😇我头发究竟啥原因这么黄，一直没找到缘由。我也不缺啥元素吧 https://t.co/UqlloenHQC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110534481149034939",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 63,
+          "like_count": 1512,
+          "listed_count": 0,
+          "media_count": 233,
+          "tweet_count": 2153
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

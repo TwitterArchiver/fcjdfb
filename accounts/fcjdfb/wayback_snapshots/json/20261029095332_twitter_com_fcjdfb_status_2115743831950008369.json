@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115475117111132354",
+    "created_at": "2026-10-29T09:53:32.000Z",
+    "display_text_range": [
+      14,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:53:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115743831950008369"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1628264584233775104",
+          "start": 0,
+          "username": "bei351009016"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115743831950008369",
+    "in_reply_to_user_id": "1628264584233775104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115475117111132354",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bei351009016 本来就是，虽然不知道mhy搞怎样但deepseek和opus肯定达不成agi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 472,
+        "media_key": "3_2115475107367759872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVutZuHWMAAsdBM.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115475117111132354",
+        "created_at": "2026-10-29T09:53:32.000Z",
+        "display_text_range": [
+          14,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:53:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115743831950008369"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1628264584233775104",
+              "start": 0,
+              "username": "bei351009016"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115743831950008369",
+        "in_reply_to_user_id": "1628264584233775104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115475117111132354",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bei351009016 本来就是，虽然不知道mhy搞怎样但deepseek和opus肯定达不成agi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115475107367759872"
+          ]
+        },
+        "author_id": "1628264584233775104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2115475117111132354",
+        "created_at": "2026-10-28T16:05:46.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115475117111132354"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5vHglWofX6",
+              "end": 182,
+              "expanded_url": "https://x.com/bei351009016/status/2115475117111132354/photo/1",
+              "media_key": "3_2115475107367759872",
+              "start": 159,
+              "url": "https://t.co/5vHglWofX6"
+            },
+            {
+              "display_url": "x.com/bei351009016/s…",
+              "end": 206,
+              "expanded_url": "https://twitter.com/bei351009016/status/2115326629501092082",
+              "start": 183,
+              "url": "https://t.co/lyEqHZhbcG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115475117111132354",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115475107367759872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我去看了B站上的视频，\n\n米哈游比我想象中的还要猖狂，\n\n对Deepseek确实不算贬低，算是一种不屑吧，\n\n是发展的分歧，可能认为Deepseek的道路无法走向AGI，\n\n米哈游的模型是为了解锁人类能力以外的事，\n\n并且称Opus4.6现在是路边一条，\n\n我觉得米哈游还是先拿出赢过Opus4.6的模型再来说话吧。\n\n是觉得Deepseek能做到你米哈游就肯定能做到吗？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 49254,
+          "like_count": 185,
+          "quote_count": 7,
+          "reply_count": 54,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115326629501092082",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我去看了B站上的视频，\n\n米哈游比我想象中的还要猖狂，\n\n对Deepseek确实不算贬低，算是一种不屑吧，\n\n是发展的分歧，可能认为Deepseek的道路无法走向AGI，\n\n米哈游的模型是为了解锁人类能力以外的事，\n\n并且称Opus4.6现在是路边一条，\n\n我觉得米哈游还是先拿出赢过Opus4.6的模型再来说话吧。 https://t.co/5vHglWofX6 https://t.co/lyEqHZhbcG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2115743831950008369",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115096862869139456/uPU2LMz9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 429,
+          "following_count": 56,
+          "like_count": 1589,
+          "listed_count": 0,
+          "media_count": 291,
+          "tweet_count": 2654
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-22T05:25:21.000Z",
+        "description": "秦琼卖马颜面抛，杨志也曾卖宝刀；\n曹操走过华容道，仲达装扮妇人笑；\n英雄总有落难时，谁没低头弯过腰；\n一朝上岸凌云起，重拾锋芒比天高。",
+        "id": "1628264584233775104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115743807509577926",
+        "name": "傲慢",
+        "pinned_tweet_id": "2109849185575219324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628264584233775104/1791876837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103126581694836736/MJ6Mfb4I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7444,
+          "following_count": 6461,
+          "like_count": 9622,
+          "listed_count": 14,
+          "media_count": 536,
+          "tweet_count": 11671
+        },
+        "url": "",
+        "username": "bei351009016",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

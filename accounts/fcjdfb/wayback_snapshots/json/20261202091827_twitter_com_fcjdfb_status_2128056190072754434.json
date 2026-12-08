@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2127737692024938791",
+    "created_at": "2026-12-02T09:18:27.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:18:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128056190072754434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1480571195879673856",
+          "start": 0,
+          "username": "auperhowk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128056190072754434",
+    "in_reply_to_user_id": "1480571195879673856",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127737692024938791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@auperhowk 😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 570,
+        "media_key": "3_2127737683770585088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc-JnBbsAAMQMG.jpg",
+        "width": 902
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2127737692024938791",
+        "created_at": "2026-12-02T09:18:27.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:18:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128056190072754434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1480571195879673856",
+              "start": 0,
+              "username": "auperhowk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128056190072754434",
+        "in_reply_to_user_id": "1480571195879673856",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127737692024938791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@auperhowk 😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127737683770585088"
+          ]
+        },
+        "author_id": "1480571195879673856",
+        "conversation_id": "2127737692024938791",
+        "created_at": "2026-12-01T12:12:51.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:12:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127737692024938791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dtQ90Udhk5",
+              "end": 170,
+              "expanded_url": "https://x.com/auperhowk/status/2127737692024938791/photo/1",
+              "media_key": "3_2127737683770585088",
+              "start": 147,
+              "url": "https://t.co/dtQ90Udhk5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127737692024938791",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127737683770585088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2620,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跟精神病网友聊天的时候，好像发现了一个MTF。ta说话很温柔，但却是男的，而且发现手指长度也是食指跟无名指一样长。然后ta自己啥也不知道\n\n然后你就能感叹，现在的内网这些年轻人，实际上已经没有任何渠道能够得知这种消息了，所有的贴吧都关闭了。以前有好多mtf吧，后来就剩一个你们都可爱吧，关闭了 https://t.co/dtQ90Udhk5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2128056190072754434",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 53,
+          "like_count": 2264,
+          "listed_count": 0,
+          "media_count": 430,
+          "tweet_count": 3736
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-10T16:04:33.000Z",
+        "description": "",
+        "id": "1480571195879673856",
+        "is_identity_verified": false,
+        "location": "Silent Hill",
+        "most_recent_tweet_id": "2128023045290004626",
+        "name": "瞎骂bot",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969727954268893184/l4OKJ6yk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 998,
+          "like_count": 43080,
+          "listed_count": 4,
+          "media_count": 1104,
+          "tweet_count": 12990
+        },
+        "url": "",
+        "username": "auperhowk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122854906524848521",
+    "created_at": "2026-11-18T10:42:37.000Z",
+    "display_text_range": [
+      20,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123003942149992566"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1894375325934784517",
+          "start": 0,
+          "username": "HongSwor"
+        },
+        {
+          "end": 19,
+          "id": "1754494415152766976",
+          "start": 10,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123003942149992566",
+    "in_reply_to_user_id": "1894375325934784517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122912027710525609",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HongSwor @naginagi 唉跟深交无关吧，在意你就行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122854906524848521",
+        "created_at": "2026-11-18T10:42:37.000Z",
+        "display_text_range": [
+          20,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123003942149992566"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1894375325934784517",
+              "start": 0,
+              "username": "HongSwor"
+            },
+            {
+              "end": 19,
+              "id": "1754494415152766976",
+              "start": 10,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123003942149992566",
+        "in_reply_to_user_id": "1894375325934784517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122912027710525609",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HongSwor @naginagi 唉跟深交无关吧，在意你就行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1894375325934784517",
+        "conversation_id": "2122854906524848521",
+        "created_at": "2026-11-18T04:37:23.000Z",
+        "display_text_range": [
+          18,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:37:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122912027710525609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            },
+            {
+              "end": 17,
+              "id": "2032037309219315712",
+              "start": 10,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122912027710525609",
+        "in_reply_to_user_id": "1894375325934784517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122909324016222629",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi @fcjdfb 有时候我想哈，如果没有深交的人，我得癌症了谁来慰问？其实不是这样的，即使所谓真心朋友来了，也只是提供情绪价值"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123003942149992566",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 850,
+          "following_count": 50,
+          "like_count": 1987,
+          "listed_count": 0,
+          "media_count": 378,
+          "tweet_count": 3419
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T13:14:24.000Z",
+        "description": "MTX/BPD/神经多样性 | 主要关注：公共交通/电梯迷/建筑文化/卡迷/果粉/繁體中文愛好者/老子哲学/汉语现代诗学｜尊重因任何原因不恐惧疼痛或死亡的人，如果有请联系我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gucheng.net/index.htm",
+                "end": 23,
+                "expanded_url": "https://www.gucheng.net/index.htm",
+                "start": 0,
+                "url": "https://t.co/dBAREHKxdu"
+              }
+            ]
+          }
+        },
+        "id": "1894375325934784517",
+        "is_identity_verified": false,
+        "location": "无限临近的事物",
+        "most_recent_tweet_id": "2122976602862546944",
+        "name": "Xuyar",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894375325934784517/1789652485",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117080395313467392/vKR3-nDc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 755,
+          "following_count": 591,
+          "like_count": 53057,
+          "listed_count": 1,
+          "media_count": 183,
+          "tweet_count": 13575
+        },
+        "url": "https://t.co/dBAREHKxdu",
+        "username": "HongSwor",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "有什么好吃的？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2123003489542705368",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6369,
+          "following_count": 2260,
+          "like_count": 35680,
+          "listed_count": 10,
+          "media_count": 3372,
+          "tweet_count": 31076
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2123606827418128446",
+    "created_at": "2026-11-20T02:38:17.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:38:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123606827418128446"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xhuozhong/stat…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/xhuozhong/status/2123563863400759738",
+          "start": 2,
+          "url": "https://t.co/lPBR4Hc5QL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123606827418128446",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123563863400759738",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "😅 https://t.co/lPBR4Hc5QL"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2123606827418128446",
+        "created_at": "2026-11-20T02:38:17.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123606827418128446"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xhuozhong/stat…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/xhuozhong/status/2123563863400759738",
+              "start": 2,
+              "url": "https://t.co/lPBR4Hc5QL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123606827418128446",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123563863400759738",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😅 https://t.co/lPBR4Hc5QL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1894246434939310081",
+        "conversation_id": "2123452322408022060",
+        "created_at": "2026-11-19T23:47:33.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:47:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123563863400759738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1535225423658770434",
+              "start": 0,
+              "username": "maid_crypto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123563863400759738",
+        "in_reply_to_user_id": "1535225423658770434",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1431,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123452322408022060",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maid_crypto 确定不是“他”？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123606827418128446",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 51,
+          "like_count": 2029,
+          "listed_count": 0,
+          "media_count": 389,
+          "tweet_count": 3475
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T04:42:15.000Z",
+        "description": "An AI creator chasing manga dreams, lighting tiny fire seeds one by one. DYOR.",
+        "id": "1894246434939310081",
+        "is_identity_verified": true,
+        "location": "BNB Chain",
+        "most_recent_tweet_id": "2123579547782361148",
+        "name": "小火種☀️Giggle Hero",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894246434939310081/1792673266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113224594488471552/0tLO_fJ5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3086,
+          "following_count": 2951,
+          "like_count": 46038,
+          "listed_count": 8,
+          "media_count": 631,
+          "tweet_count": 6020
+        },
+        "url": "",
+        "username": "xhuozhong",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-10T11:40:45.000Z",
+        "description": "打meme用:https://t.co/pzbgNAkc7y\n买美股上：https://t.co/qsDZ5dJSKm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "inv.debot.ai/r/174112?lang=…",
+                "end": 30,
+                "expanded_url": "https://inv.debot.ai/r/174112?lang=zh",
+                "start": 7,
+                "url": "https://t.co/pzbgNAkc7y"
+              },
+              {
+                "display_url": "msx.com/?code=8lMJ67",
+                "end": 59,
+                "expanded_url": "https://msx.com/?code=8lMJ67",
+                "start": 36,
+                "url": "https://t.co/qsDZ5dJSKm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maid.web3.club",
+                "end": 23,
+                "expanded_url": "https://maid.web3.club/",
+                "start": 0,
+                "url": "https://t.co/uaSNjscap3"
+              }
+            ]
+          }
+        },
+        "id": "1535225423658770434",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123494385346347472",
+        "name": "CryptoMaid加密女仆お嬢様 .stand",
+        "pinned_tweet_id": "2123370320816165034",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535225423658770434/1754915695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954884001342341120/0OmJrznn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150096,
+          "following_count": 6626,
+          "like_count": 56413,
+          "listed_count": 1261,
+          "media_count": 4374,
+          "tweet_count": 30030
+        },
+        "url": "https://t.co/uaSNjscap3",
+        "username": "maid_crypto",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

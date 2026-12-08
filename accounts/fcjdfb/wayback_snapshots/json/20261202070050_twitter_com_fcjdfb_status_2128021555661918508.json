@@ -1,0 +1,180 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2128021555661918508",
+    "created_at": "2026-12-02T07:00:50.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:00:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128021555661918508"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2128020706529366512",
+          "start": 16,
+          "url": "https://t.co/PqiChYcQ04"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128021555661918508",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128020706529366512",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我耳朵咋办我耳朵咋办我耳朵咋办 https://t.co/PqiChYcQ04"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2128021555661918508",
+        "created_at": "2026-12-02T07:00:50.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:00:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128021555661918508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2128020706529366512",
+              "start": 16,
+              "url": "https://t.co/PqiChYcQ04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128021555661918508",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128020706529366512",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我耳朵咋办我耳朵咋办我耳朵咋办 https://t.co/PqiChYcQ04"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2128020706529366512",
+        "created_at": "2026-12-02T06:57:27.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:57:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128020706529366512"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128020706529366512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回家之后发现我耳朵钝化了惊恐相似\n是不是我耳压还没恢复我要急哭了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2128021555661918508",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 53,
+          "like_count": 2260,
+          "listed_count": 0,
+          "media_count": 428,
+          "tweet_count": 3731
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

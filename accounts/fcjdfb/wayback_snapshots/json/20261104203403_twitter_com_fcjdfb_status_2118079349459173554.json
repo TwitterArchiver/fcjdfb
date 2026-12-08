@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118013861035143263",
+    "created_at": "2026-11-04T20:34:03.000Z",
+    "display_text_range": [
+      26,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T21:34:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118079349459173554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086703565448564736",
+          "start": 0,
+          "username": "You_Takashi"
+        },
+        {
+          "end": 25,
+          "id": "1990368873632436224",
+          "start": 13,
+          "username": "lil_tea_cpp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118079349459173554",
+    "in_reply_to_user_id": "2086703565448564736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118023592609042526",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@You_Takashi @lil_tea_cpp 螺内酯不会导致测量报表下降的原理是抑制受体"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118013861035143263",
+        "created_at": "2026-11-04T20:34:03.000Z",
+        "display_text_range": [
+          26,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T21:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118079349459173554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086703565448564736",
+              "start": 0,
+              "username": "You_Takashi"
+            },
+            {
+              "end": 25,
+              "id": "1990368873632436224",
+              "start": 13,
+              "username": "lil_tea_cpp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118079349459173554",
+        "in_reply_to_user_id": "2086703565448564736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118023592609042526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@You_Takashi @lil_tea_cpp 螺内酯不会导致测量报表下降的原理是抑制受体"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2118013861035143263",
+        "created_at": "2026-11-04T16:52:30.000Z",
+        "display_text_range": [
+          13,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:52:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118023592609042526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1990368873632436224",
+              "start": 0,
+              "username": "lil_tea_cpp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118023592609042526",
+        "in_reply_to_user_id": "1990368873632436224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 279,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118013861035143263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lil_tea_cpp 螺内酯不够强，吃好久睾酮都掉不下来，换色谱龙两天睾酮掉到底"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118079349459173554",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 438,
+          "following_count": 47,
+          "like_count": 1635,
+          "listed_count": 0,
+          "media_count": 316,
+          "tweet_count": 2867
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜二次HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118029059808796842",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2941,
+          "following_count": 45,
+          "like_count": 1829,
+          "listed_count": 3,
+          "media_count": 113,
+          "tweet_count": 1329
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T10:38:23.000Z",
+        "description": "she/her, infp, 1.77m\n媳妇: @TSKrwglq\n偶像: @bghtnya\n妈妈: @Irosas_sub\n闺蜜: @error4221018\n双相 + adhd + bpd + cptsd\nsuper coder; trash rapper\nemail: lil.tea.cpp@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "TSKrwglq"
+              },
+              {
+                "end": 47,
+                "start": 39,
+                "username": "bghtnya"
+              },
+              {
+                "end": 63,
+                "start": 52,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 81,
+                "start": 68,
+                "username": "error4221018"
+              }
+            ]
+          }
+        },
+        "id": "1990368873632436224",
+        "is_identity_verified": false,
+        "location": "我在 0531 很想霜月",
+        "most_recent_tweet_id": "2118041268811084273",
+        "name": "lil_tea 你茶姐🍥",
+        "pinned_tweet_id": "2110342769533423945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990368873632436224/1786183551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098846514810699776/bKU9exnL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 702,
+          "like_count": 32029,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 3118
+        },
+        "url": "",
+        "username": "lil_tea_cpp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

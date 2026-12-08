@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107294618908024833",
+        "3_2107294627351130112"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107294633969779135",
+    "created_at": "2026-10-06T02:19:27.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T03:19:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107294633969779135"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4D1FoG1TRt",
+          "end": 100,
+          "expanded_url": "https://x.com/fcjdfb/status/2107294633969779135/photo/1",
+          "media_key": "3_2107294618908024833",
+          "start": 77,
+          "url": "https://t.co/4D1FoG1TRt"
+        },
+        {
+          "display_url": "pic.x.com/4D1FoG1TRt",
+          "end": 100,
+          "expanded_url": "https://x.com/fcjdfb/status/2107294633969779135/photo/1",
+          "media_key": "3_2107294627351130112",
+          "start": 77,
+          "url": "https://t.co/4D1FoG1TRt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107294633969779135",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107294618908024833"
+      },
+      {
+        "media_key": "3_2107294627351130112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你再牛逼你敢看你微信关注的公众号？\n\n清了一下公众号舒服了，这位觉得还挺有意思可以看看\n概念梳理：GAHT的核心目标是缓解痛苦还是达到某一性别的激素水平 https://t.co/4D1FoG1TRt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2107294618908024833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6dSn0a4AE5prM.jpg",
+        "width": 1216
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2107294627351130112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6dTHRacAAKdME.jpg",
+        "width": 464
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107294618908024833",
+            "3_2107294627351130112"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107294633969779135",
+        "created_at": "2026-10-06T02:19:27.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T03:19:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107294633969779135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4D1FoG1TRt",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2107294633969779135/photo/1",
+              "media_key": "3_2107294618908024833",
+              "start": 77,
+              "url": "https://t.co/4D1FoG1TRt"
+            },
+            {
+              "display_url": "pic.x.com/4D1FoG1TRt",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2107294633969779135/photo/1",
+              "media_key": "3_2107294627351130112",
+              "start": 77,
+              "url": "https://t.co/4D1FoG1TRt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107294633969779135",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107294618908024833"
+          },
+          {
+            "media_key": "3_2107294627351130112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你再牛逼你敢看你微信关注的公众号？\n\n清了一下公众号舒服了，这位觉得还挺有意思可以看看\n概念梳理：GAHT的核心目标是缓解痛苦还是达到某一性别的激素水平 https://t.co/4D1FoG1TRt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107294633969779135",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 69,
+          "like_count": 1202,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 1892
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

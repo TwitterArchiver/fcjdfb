@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2118477224311668942",
+    "created_at": "2026-11-05T22:55:04.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T23:55:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118477224311668942"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 71,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2118475078669324379",
+          "start": 48,
+          "url": "https://t.co/Mzm1U9jLnA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118477224311668942",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118475078669324379",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不攻击人就是因为 \n你不可能要求所有人都在此时此刻有相当的进步性，你攻击人很多时候也是骂自己 https://t.co/Mzm1U9jLnA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2002,
+        "media_key": "3_2118475068967919616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWZV2d9aoAAufvP.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2118477224311668942",
+        "created_at": "2026-11-05T22:55:04.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T23:55:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118477224311668942"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2118475078669324379",
+              "start": 48,
+              "url": "https://t.co/Mzm1U9jLnA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118477224311668942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118475078669324379",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不攻击人就是因为 \n你不可能要求所有人都在此时此刻有相当的进步性，你攻击人很多时候也是骂自己 https://t.co/Mzm1U9jLnA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118475068967919616"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118475078669324379",
+        "created_at": "2026-11-05T22:46:32.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T23:46:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118475078669324379"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lHiyokpeSs",
+              "end": 161,
+              "expanded_url": "https://x.com/fcjdfb/status/2118475078669324379/photo/1",
+              "media_key": "3_2118475068967919616",
+              "start": 138,
+              "url": "https://t.co/lHiyokpeSs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118475078669324379",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118475068967919616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这片子对探索期的来说可能没什么帮助，因为确实很难从中get到 往回看的时候才能意识回想到自己的那个过程\n一部适合拿来回忆过往的片子吧\n我个人不是恐怖元素和代指类描述爱好者\n对于片中的一些迷魂汤或其他设计倒是没什么感觉\n圣丹尼斯电影节也算是较为传奇？印象里倒一直是独立电影荣光\n片中让我在意的还是对自己的压抑\n看此类电影更多让人想到的可能还是观看者自身的带出了\n自己知道的某种不对劲但是又犹豫或者拒绝 这完全是对自己折磨一种\n很难描述的一种东西 我觉得只有经历过才知道\n影片全程让我注意的可能就是父权制的压迫了，指派女主家要是被继父知道两人看影片会被打断腿 指派男主家虽没有明说但那股威严的压迫来受限男主的行为\n说说我个人吧，我也很爱看影视\n影视给了我一个逃避的选择，可以按照想法做的选择 没有什么锁链 他给了我一种梦幻 我也很爱它\n出路或以后我倒现在也是迷茫的，影片里给了一种性别过渡的幻想样子。以后我要干什么  酷儿就是一种我对自己的伪装 我可以不考虑生育 不在意一些性取向性认同 可我以后怎么办 造型呢 我终究还是会有老的一天\n还有，影片让我想起这也是为何我几乎不在社群或者社媒攻击人了。这一部分我觉得群体是有自恨想法或观念比较顺又或其他怎么样，我觉得大体上也只是受到了一种顺社会的霸凌和主导才这样的。如果有可能，ta为什么不直接用较为左的观念想法呢。\n我很羡慕那些没有观念斗争对自我选择一直清晰的跨子  包括行动上也是如此\n唉无奈我是做不到了，于我受到一些顺直社会的压迫导致的一些内化的反复恐惧可能会一直伴随我了\n这片子对探索期的来说可能没什么帮助，因为确实很难从中get到 往回看的时候才能意识回想到自己的那个过程\n一部适合拿来回忆过往的片子吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这片子对探索期的来说可能没什么帮助，因为确实很难从中get到 往回看的时候才能意识回想到自己的那个过程\n一部适合拿来回忆过往的片子吧\n我个人不是恐怖元素和代指类描述爱好者\n对于片中的一些迷魂汤或其他设计倒是没什么感觉\n圣丹尼斯电影节也算是较为传奇？印象里倒一直是独立电影荣光 https://t.co/lHiyokpeSs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118477224311668942",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 441,
+          "following_count": 49,
+          "like_count": 1646,
+          "listed_count": 0,
+          "media_count": 327,
+          "tweet_count": 2924
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

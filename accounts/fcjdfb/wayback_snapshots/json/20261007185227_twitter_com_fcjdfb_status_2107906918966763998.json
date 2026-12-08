@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107886808705221067",
+    "created_at": "2026-10-07T18:52:27.000Z",
+    "display_text_range": [
+      10,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T19:52:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107906918966763998"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2038851520905498624",
+          "start": 0,
+          "username": "Zackb6_6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107906918966763998",
+    "in_reply_to_user_id": "2038851520905498624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107906569132560785",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zackb6_6 是的我觉得暗喻幻想专辑很有意思，偶尔又听听3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107886808705221067",
+        "created_at": "2026-10-07T18:52:27.000Z",
+        "display_text_range": [
+          10,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T19:52:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107906918966763998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2038851520905498624",
+              "start": 0,
+              "username": "Zackb6_6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107906918966763998",
+        "in_reply_to_user_id": "2038851520905498624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107906569132560785",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zackb6_6 是的我觉得暗喻幻想专辑很有意思，偶尔又听听3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038851520905498624",
+        "conversation_id": "2107886808705221067",
+        "created_at": "2026-10-07T18:51:03.000Z",
+        "display_text_range": [
+          8,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T19:51:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107906569132560785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107906569132560785",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107886808705221067",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 竟然是阿特拉斯吗🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107906918966763998",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 71,
+          "like_count": 1228,
+          "listed_count": 0,
+          "media_count": 210,
+          "tweet_count": 1943
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-31T05:31:10.000Z",
+        "description": "欢迎您来，大二常驻北京&浙江，间歇性社恐刷满好感度变成话痨saob（bushi）🥵日常碎碎念➕照片分享，欢迎骚扰，🎺防失联  @ZackB_6",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 63,
+                "username": "ZackB_6"
+              }
+            ]
+          }
+        },
+        "id": "2038851520905498624",
+        "is_identity_verified": false,
+        "location": "2.778km",
+        "most_recent_tweet_id": "2107906764419350588",
+        "name": "Zack.",
+        "pinned_tweet_id": "2081205779525476390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038851520905498624/1775143402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039564905788104704/bogEwCZ9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1292,
+          "following_count": 714,
+          "like_count": 26006,
+          "listed_count": 2,
+          "media_count": 233,
+          "tweet_count": 848
+        },
+        "url": "",
+        "username": "Zackb6_6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

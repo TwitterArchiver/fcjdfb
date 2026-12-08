@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108552036333809831",
+    "created_at": "2026-10-09T13:35:55.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T14:35:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108552036333809831"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 85,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2108121042254524449",
+          "start": 62,
+          "url": "https://t.co/dqrEVmH8Ay"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108552036333809831",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108121042254524449",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我就是单纯想分析一下不同时期为什么都这么选择😭没说我觉得要怎么做才是对的。我觉得我随着流量增大要开始考虑发帖的他人看情况了 https://t.co/dqrEVmH8Ay"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108552036333809831",
+        "created_at": "2026-10-09T13:35:55.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:35:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108552036333809831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2108121042254524449",
+              "start": 62,
+              "url": "https://t.co/dqrEVmH8Ay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108552036333809831",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108121042254524449",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我就是单纯想分析一下不同时期为什么都这么选择😭没说我觉得要怎么做才是对的。我觉得我随着流量增大要开始考虑发帖的他人看情况了 https://t.co/dqrEVmH8Ay"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108121042254524449",
+        "created_at": "2026-10-08T09:03:18.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:03:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108121042254524449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1378376814389694468",
+              "start": 0,
+              "username": "McFlurry_1222"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108121042254524449",
+        "in_reply_to_user_id": "1378376814389694468",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6883,
+          "like_count": 21,
+          "quote_count": 9,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@McFlurry_1222 我觉得上次space说的那个话题很有意思\n就是老mtf学习模仿的就是很刻板中年妇女的印象\n然后年轻mtf又基本不学习模仿顺女，整个人外貌和内在都很“男性成长环境带来”，除了胸看不出来哪里是mtf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108552036333809831",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 73,
+          "like_count": 1278,
+          "listed_count": 0,
+          "media_count": 213,
+          "tweet_count": 1995
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-03T16:00:47.000Z",
+        "description": "八宫巡担当，中英OK\nBi🏳️‍🌈/Enby/They Them",
+        "id": "1378376814389694468",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108551486578008344",
+        "name": "可乐麦旋风",
+        "pinned_tweet_id": "2106901473691086951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1378376814389694468/1790357152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106537335420760065/JkEmRJI1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 703,
+          "following_count": 7138,
+          "like_count": 186205,
+          "listed_count": 3,
+          "media_count": 830,
+          "tweet_count": 31045
+        },
+        "url": "",
+        "username": "McFlurry_1222",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

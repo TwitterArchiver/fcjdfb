@@ -1,0 +1,434 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2119884439992053911",
+    "created_at": "2026-11-09T20:06:50.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T21:06:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119884439992053911"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2119869079133798668",
+          "start": 30,
+          "url": "https://t.co/alf8ZyiPSb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119884439992053911",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119869079133798668",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我关注或者被关注类别感兴趣可以来找我拿我账号试试\n仅限熟人 https://t.co/alf8ZyiPSb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 882,
+        "media_key": "3_2119869030228164608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtJpsUaAAA_Jhr.jpg",
+        "width": 1215
+      },
+      {
+        "height": 1720,
+        "media_key": "3_2119869037564076033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtJqHpbIAETu1F.jpg",
+        "width": 3914
+      },
+      {
+        "height": 2827,
+        "media_key": "3_2119869047726919680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtJqtgb0AA0OOj.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3414,
+        "media_key": "3_2119869064772464640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtJrtAaMAANzo4.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2119884439992053911",
+        "created_at": "2026-11-09T20:06:50.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T21:06:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119884439992053911"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2119869079133798668",
+              "start": 30,
+              "url": "https://t.co/alf8ZyiPSb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119884439992053911",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119869079133798668",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我关注或者被关注类别感兴趣可以来找我拿我账号试试\n仅限熟人 https://t.co/alf8ZyiPSb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119869030228164608",
+            "3_2119869037564076033",
+            "3_2119869047726919680",
+            "3_2119869064772464640"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2119869079133798668",
+        "created_at": "2026-11-09T19:05:48.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:56:15.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119866676485496883",
+          "2119869079133798668"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kQLZ0GGdIe",
+              "end": 148,
+              "expanded_url": "https://x.com/fcjdfb/status/2119869079133798668/photo/1",
+              "media_key": "3_2119869030228164608",
+              "start": 125,
+              "url": "https://t.co/kQLZ0GGdIe"
+            },
+            {
+              "display_url": "pic.x.com/kQLZ0GGdIe",
+              "end": 148,
+              "expanded_url": "https://x.com/fcjdfb/status/2119869079133798668/photo/1",
+              "media_key": "3_2119869037564076033",
+              "start": 125,
+              "url": "https://t.co/kQLZ0GGdIe"
+            },
+            {
+              "display_url": "pic.x.com/kQLZ0GGdIe",
+              "end": 148,
+              "expanded_url": "https://x.com/fcjdfb/status/2119869079133798668/photo/1",
+              "media_key": "3_2119869047726919680",
+              "start": 125,
+              "url": "https://t.co/kQLZ0GGdIe"
+            },
+            {
+              "display_url": "pic.x.com/kQLZ0GGdIe",
+              "end": 148,
+              "expanded_url": "https://x.com/fcjdfb/status/2119869079133798668/photo/1",
+              "media_key": "3_2119869064772464640",
+              "start": 125,
+              "url": "https://t.co/kQLZ0GGdIe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119869079133798668",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119869030228164608"
+          },
+          {
+            "media_key": "3_2119869037564076033"
+          },
+          {
+            "media_key": "3_2119869047726919680"
+          },
+          {
+            "media_key": "3_2119869064772464640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我在这里强推一下clouddrive2\n可以把你云端网盘借助此软件挂载在Win linux mac里被伪装识别为本地硬盘 \n也包括电视盒子 安卓（需root）等各类\n1.你可以通过此来合并一起管理你的数据\n2.你可以在使用网盘来云端播放视频音乐书籍\n3.目前cd2上线了移动端，可以在安卓或苹果设备上点进去观看和欣赏你自己的影视和音乐库（无需root）\n4.cd2这个移动端现在开始支持自动挂削硬盘的剧集电影音乐动漫各类（无需root）\n5.支持直接调用hdr杜比iso播放（我还没试\n我推的原因是对于app这个新功能cd2开发者给我这种核心支持老用户直接免费升级了  哦还有视障折扣\n现在还支持app了刚想平板看过于舒服抢vidhub饭碗了属于是\n动漫源是bangmui  影视tmdb  音乐是musicbrainz 图书走的open libray\n还有这开发者这注释vibe coding有点严重"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我在这里强推一下clouddrive2\n可以把你云端网盘借助此软件挂载在Win linux mac里被伪装识别为本地硬盘 \n也包括电视盒子 安卓（需root）等各类\n1.你可以通过此来合并一起管理你的数据\n2.你可以在使用网盘来云端播放视频音乐书籍 https://t.co/kQLZ0GGdIe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119884439992053911",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 49,
+          "like_count": 1836,
+          "listed_count": 0,
+          "media_count": 349,
+          "tweet_count": 3177
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

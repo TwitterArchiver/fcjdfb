@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118172609288577464",
+    "created_at": "2026-11-05T02:44:38.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T03:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118172609288577464"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/eazymoney888/s…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/eazymoney888/status/2117863349967077860",
+          "start": 51,
+          "url": "https://t.co/cX0DJG1lsA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118172609288577464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117863349967077860",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我只觉得字节很恐怖\n抖音红果豆包都是他的\n虽然我不用但\n绝大多数的中国平民一生其实已经被控制了不是吗 https://t.co/cX0DJG1lsA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1077600,
+        "height": 426,
+        "media_key": "13_2117861756194430978",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117861756194430978/img/z6WZLftCw57MggAZ.jpg",
+        "public_metrics": {
+          "view_count": 108997
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117861756194430978/vid/avc1/500x270/XorJWu_PMbQUYisq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117861756194430978/vid/avc1/790x426/GU-EKeztF6SNfgiw.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117861756194430978/pl/Gjm0XEuMFKZ_NgH5.m3u8?v=253"
+          }
+        ],
+        "width": 790
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118172609288577464",
+        "created_at": "2026-11-05T02:44:38.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118172609288577464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eazymoney888/s…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/eazymoney888/status/2117863349967077860",
+              "start": 51,
+              "url": "https://t.co/cX0DJG1lsA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118172609288577464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117863349967077860",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我只觉得字节很恐怖\n抖音红果豆包都是他的\n虽然我不用但\n绝大多数的中国平民一生其实已经被控制了不是吗 https://t.co/cX0DJG1lsA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117861756194430978"
+          ]
+        },
+        "author_id": "1684032926542069760",
+        "conversation_id": "2117863349967077860",
+        "created_at": "2026-11-04T06:15:45.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:15:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117863349967077860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TKQvlRx3A6",
+              "end": 115,
+              "expanded_url": "https://x.com/eazymoney888/status/2117863349967077860/video/1",
+              "media_key": "13_2117861756194430978",
+              "start": 92,
+              "url": "https://t.co/TKQvlRx3A6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117863349967077860",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117861756194430978"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "卧槽，后悔没有早看张一鸣这个视频啊，基本上就差手把手教你怎么发财了 ！\n\n2006年，23岁的张一鸣还在北三环租房住。有天他想回趟老家，但在网上刷了半天火车票，手都刷酸了还是没抢到。\n\n作为一个程序员，他烦透了这种傻等。他干脆写了个小脚本：只要铁路网站一放出余票，程序就自动给他发条短信。半小时后，手机响了，他慢悠悠出门买到了票。\n\n那天他盯着手机屏幕，脑子里冒出一个念头：凭什么人要苦哈哈地去找信息？能不能反过来，让信息自己长腿来找人？\n\n那时候他没钱、没背景，也不知道这一个念头，会在二十年后变成一台让全中国互联网大佬都睡不着觉的印钞机。\n\n把时间快进到今天。\n\n最近互联网圈有两件让老前辈们头皮发麻的大事。\n\n第一件，一个叫“红果”的免费看短剧App，不知不觉把日活干到了1.68亿。什么概念？你把腾讯视频、爱奇艺、优酷、芒果TV这四大豪门的日活全加起来，都打不过它一个。更恐怖的是，普通人打开它，平均每天要刷掉整整两个小时。\n\n第二件，最新数据出来，抖音单个App的使用时长，历史上第一次干翻了微信。全网前50个最大的App里，字节跳动一家就吞掉了40.9%的用户时间。\n\n大佬们坐不住了。知名财经媒体人秦朔专门发文，感叹中国互联网进入了“字节时间”，话里话外都在问：你们抢走全中国人这么多时间，到底有什么社会价值？逼得抖音副总裁李亮连夜发几条微博硬刚，骂报告“纯属瞎扯”；那边红果也吓得赶紧辟谣，说自己年收入根本没有外界传的400亿那么夸张。\n\n你看，一边是赚钱赚到手软，一边是拼命捂盖子装穷，生怕招来反垄断的铁拳。\n\n很多想创业、想搞钱的年轻人看热闹，跟着文人一起骂“短剧太土、太无脑”。但如果你真想发财，千万别看不起红果。你把时间倒回2015年，就会发现今天发生的一切，张一鸣早在11年前的一场演讲里，就把底牌全亮出来了。\n\n2015年，张一鸣站在台上，没讲半句创业鸡汤。他只做了一个假设：如果十年前那个没钱没资源的我坐在台下，我现在跟他说什么，最能帮他发财？\n\n当时整个创投圈都在吹“降级论”。大佬们劝年轻人：别搞什么高科技了，用互联网去卖烧饼、去养猪、去送外卖，改造传统行业最赚钱。\n\n张一鸣在台上直接泼了盆冷水。他说卖烧饼是好生意，但如果你想干大事，记住马斯克的一句话：如果一件事在逻辑上完全成立，但现实中还没人做出来，你就该想办法把它干出来。\n什么叫“逻辑上成立，但现实中还没有”？\n\n上世纪90年代就有人畅想，未来应该有一份“只属于你一个人的报纸”，每天打开，全是你想看的东西。逻辑上通不通？太通了。但为什么90年代做的人全死了？因为那时候连网速都不够。\n\n这就是普通人翻身最大的套利空间——绝大多数人看到前人死在沙滩上，就觉得这事是个坑；但顶尖的猎手会盯着看，当年绊倒前人的那块石头，今天是不是已经挪开了？\n\n2011年下半年，张一鸣闻到了血腥味。\n\n他发现三个信号同时亮了：第一，智能手机一年卖出的量，顶过去三年总和；第二，手机屏幕太小，一屏只能塞下4、5条内容，逼着你没法像看电脑网页那样大海捞针；第三，手机自带传感器和定位，24小时贴身带着，它比你妈还清楚你在哪、在干嘛。\n\n“让信息长腿找人”的所有硬件条件，在一夜之间凑齐了。\n\n2012年初，今日头条上线。当时所有互联网大佬都笑话他，说新浪、搜狐这些门户网站早就把新闻市场吃透了，你一个没记者、没编辑的小破公司凑什么热闹？\n\n张一鸣连辩解都懒得辩解，只留下一句话：“你们都在用旧时代的脑子，给自己画牢笼。”\n后来的故事大家都知道了。从今日头条，到抖音，再到今天杀疯了的红果短剧，字节跳动这十几年其实只干了一件事：一步步废掉人类的“主动思考”。\n\n门户时代，你得自己去翻版块；百度时代，你得自己敲字搜索；到了今日头条和抖音，你只需要动一根手指往上划；而到了今天的红果短剧，它连你“划一下”的力气都省了——1到3分钟一集，全是逆袭打脸的爽点，看完这集直接自动连播下一集，全程免费。\n\n它把一个普通人获取快乐的门槛，活生生砸到了零。\n\n在商业世界里，谁能把用户的脑力消耗降到最低，钱就会像自来水一样流进谁的口袋。\n\n文人们还在争论红果是不是“审美降级”。从内容上看，霸道总裁、赘婿逆袭确实俗；但很少有人看懂，字节是用全世界最顶尖、最残酷的“升级版”算法机器，去投喂人性最底层的“降级版”欲望。这种降维打击，传统影视公司拿头去挡？\n\n在那场演讲的最后，张一鸣还给想搞钱的年轻人留了个极其冷酷的忠告：\n\n找项目、找工作，千万别看这家公司是不是刚融了5个亿、背后有没有豪门干爹、或者是不是踩中了当下最火的词。你只看一个指标：它能不能用最少的钱，换来最疯狗一样的增长。\n故事讲完了。\n\n今天AI和大模型就像当年的智能手机一样，把所有的底座都铺好了。别去管大厂们怎么打口水仗，如果你想发财，只需要问自己一个问题：\n\n在你熟悉的那个行业里，有哪些事是“以前人人都觉得好、但因为太麻烦做不出来，而今天用AI刚好能做成傻瓜式工具”的？\n\n谁先把它做成那个“不用动脑子就能爽”的东西，谁就是下一个张一鸣"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1072,
+          "impression_count": 180873,
+          "like_count": 1193,
+          "quote_count": 9,
+          "reply_count": 43,
+          "retweet_count": 230
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽，后悔没有早看张一鸣这个视频啊，基本上就差手把手教你怎么发财了 ！\n\n2006年，23岁的张一鸣还在北三环租房住。有天他想回趟老家，但在网上刷了半天火车票，手都刷酸了还是没抢到。 https://t.co/TKQvlRx3A6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118172609288577464",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 441,
+          "following_count": 49,
+          "like_count": 1638,
+          "listed_count": 0,
+          "media_count": 322,
+          "tweet_count": 2901
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T02:48:44.000Z",
+        "description": "法学生→科技创业者 → AI 时代第一批受益者（资产 A8）\n关注 AI、科技与商业正在发生的变化（搞钱xHustle）\n分享趋势、公司、产品，以及背后的商业逻辑 \nBuilding 长青科技｜长期主义｜爱财惜命｜开源复利\n\nAI · Business · Finance · Philosophy · Life⁠",
+        "id": "1684032926542069760",
+        "is_identity_verified": false,
+        "location": "San Jose, California, USA",
+        "most_recent_tweet_id": "2118172484168204662",
+        "name": "周周聊搞钱",
+        "pinned_tweet_id": "2118139807323086860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684032926542069760/1786986729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089399841625653248/Ygfb6xm3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7083,
+          "following_count": 6283,
+          "like_count": 6703,
+          "listed_count": 8,
+          "media_count": 245,
+          "tweet_count": 7175
+        },
+        "url": "",
+        "username": "eazymoney888",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

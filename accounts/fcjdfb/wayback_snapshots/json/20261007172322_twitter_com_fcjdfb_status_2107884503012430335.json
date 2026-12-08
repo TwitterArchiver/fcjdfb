@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107717172080336896"
+      ],
+      "media_source_tweet_id": [
+        "2107717207182413888"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107884503012430335",
+    "created_at": "2026-10-07T17:23:22.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T18:23:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107884503012430335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1440897501503033344",
+          "start": 3,
+          "username": "leningradmen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/23kRzRPxHv",
+          "end": 68,
+          "expanded_url": "https://x.com/leningradmen/status/2107717207182413888/video/1",
+          "media_key": "13_2107717172080336896",
+          "start": 45,
+          "url": "https://t.co/23kRzRPxHv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107884503012430335",
+    "lang": "ru",
+    "media_metadata": [
+      {
+        "media_key": "13_2107717172080336896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5718
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107717207182413888",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @leningradmen: А год ещё не закончился... https://t.co/23kRzRPxHv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15581,
+        "height": 720,
+        "media_key": "13_2107717172080336896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107717172080336896/img/qnZD1A9n9xwwVGbe.jpg",
+        "public_metrics": {
+          "view_count": 631380
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107717172080336896/vid/avc1/350x270/NW9o6tMcqN_A6Oyk.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107717172080336896/vid/avc1/468x360/-z2ESCLdafg1dd4Y.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107717172080336896/vid/avc1/936x720/9mmTw1zitN6OTlZz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107717172080336896/pl/Vn2budWvPZ9J4im_.m3u8?v=cfc"
+          }
+        ],
+        "width": 936
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107717172080336896"
+          ],
+          "media_source_tweet_id": [
+            "2107717207182413888"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107884503012430335",
+        "created_at": "2026-10-07T17:23:22.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:23:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107884503012430335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1440897501503033344",
+              "start": 3,
+              "username": "leningradmen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/23kRzRPxHv",
+              "end": 68,
+              "expanded_url": "https://x.com/leningradmen/status/2107717207182413888/video/1",
+              "media_key": "13_2107717172080336896",
+              "start": 45,
+              "url": "https://t.co/23kRzRPxHv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107884503012430335",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "13_2107717172080336896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5718
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107717207182413888",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @leningradmen: А год ещё не закончился... https://t.co/23kRzRPxHv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107717172080336896"
+          ]
+        },
+        "author_id": "1440897501503033344",
+        "conversation_id": "2107717207182413888",
+        "created_at": "2026-10-07T06:18:36.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:18:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107717207182413888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/23kRzRPxHv",
+              "end": 50,
+              "expanded_url": "https://x.com/leningradmen/status/2107717207182413888/video/1",
+              "media_key": "13_2107717172080336896",
+              "start": 27,
+              "url": "https://t.co/23kRzRPxHv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107717207182413888",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "13_2107717172080336896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5179,
+          "impression_count": 1215789,
+          "like_count": 36610,
+          "quote_count": 248,
+          "reply_count": 123,
+          "retweet_count": 5721
+        },
+        "reply_settings": "everyone",
+        "text": "А год ещё не закончился... https://t.co/23kRzRPxHv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107884503012430335",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 70,
+          "like_count": 1214,
+          "listed_count": 0,
+          "media_count": 209,
+          "tweet_count": 1936
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-23T04:35:27.000Z",
+        "description": "Не надо мне грубить. Мне придётся грубить в ответ, а я это делаю гораздо лучше Вас. 🤷🏼‍♂️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Uq1zf7zmgl42Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Uq1zf7zmgl42ZTdi",
+                "start": 0,
+                "url": "https://t.co/rD1TqjTlIy"
+              }
+            ]
+          }
+        },
+        "id": "1440897501503033344",
+        "is_identity_verified": false,
+        "location": "Российская Федерация 🇷🇺",
+        "most_recent_tweet_id": "2107798915290386469",
+        "name": "Ленинградец™🇷🇺",
+        "pinned_tweet_id": "1576860290494627840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1440897501503033344/1660292184",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054866692228988928/AJDF5iBx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6697,
+          "following_count": 2722,
+          "like_count": 476627,
+          "listed_count": 6,
+          "media_count": 8317,
+          "tweet_count": 123856
+        },
+        "url": "https://t.co/rD1TqjTlIy",
+        "username": "leningradmen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

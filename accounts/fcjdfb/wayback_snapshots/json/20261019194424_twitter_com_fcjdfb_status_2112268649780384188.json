@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2112119375750889704",
+    "created_at": "2026-10-19T19:44:24.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T20:44:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112268649780384188"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1846368308767105024",
+          "start": 0,
+          "username": "AmekuraNina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112268649780384188",
+    "in_reply_to_user_id": "1846368308767105024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112119375750889704",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmekuraNina 怎么给陆峥拍的这么丑"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2112119362161418240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_BXpDbIAATGxI.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2112119375750889704",
+        "created_at": "2026-10-19T19:44:24.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112268649780384188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1846368308767105024",
+              "start": 0,
+              "username": "AmekuraNina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112268649780384188",
+        "in_reply_to_user_id": "1846368308767105024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112119375750889704",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmekuraNina 怎么给陆峥拍的这么丑"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112119362161418240"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2112119375750889704",
+        "created_at": "2026-10-19T09:51:15.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:51:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112119375750889704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2jblz37hqv",
+              "end": 104,
+              "expanded_url": "https://x.com/AmekuraNina/status/2112119375750889704/photo/1",
+              "media_key": "3_2112119362161418240",
+              "start": 81,
+              "url": "https://t.co/2jblz37hqv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112119375750889704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112119362161418240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 156999,
+          "like_count": 667,
+          "quote_count": 11,
+          "reply_count": 180,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "别挂这个老登的号，根本不想给你开证，甚至懒得给你做检查…聊两句就不耐烦，开点抗抑郁药就把人打发走了！挂他还贼贵(800元)避雷避雷避雷！\n上海精神卫生中心 陆铮 https://t.co/2jblz37hqv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2112268649780384188",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 388,
+          "following_count": 57,
+          "like_count": 1557,
+          "listed_count": 0,
+          "media_count": 243,
+          "tweet_count": 2367
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂。\n活在每片褪色的记忆里，却在最美好的年华逝去。\n正因心存对死亡的向往，才更能抱起决心努力活下去。\n——————————\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人",
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国上海",
+        "most_recent_tweet_id": "2112221610660999391",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068802788235378688/gIGTmQJV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 583,
+          "like_count": 458,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 304
+        },
+        "url": "",
+        "username": "AmekuraNina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

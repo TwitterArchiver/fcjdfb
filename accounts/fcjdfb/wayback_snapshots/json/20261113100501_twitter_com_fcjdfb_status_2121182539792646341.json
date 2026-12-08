@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121168403918663927",
+    "created_at": "2026-11-13T10:05:01.000Z",
+    "display_text_range": [
+      13,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T11:05:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121182539792646341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1929798380240465921",
+          "start": 0,
+          "username": "AacerF59616"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121182539792646341",
+    "in_reply_to_user_id": "1929798380240465921",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121168403918663927",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AacerF59616 我是感觉蛮断代的，从国内带有许多问题的国内社群探索直接一下飞蹦到推特接受西方术语思潮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121168403918663927",
+        "created_at": "2026-11-13T10:05:01.000Z",
+        "display_text_range": [
+          13,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:05:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121182539792646341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1929798380240465921",
+              "start": 0,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121182539792646341",
+        "in_reply_to_user_id": "1929798380240465921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121168403918663927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AacerF59616 我是感觉蛮断代的，从国内带有许多问题的国内社群探索直接一下飞蹦到推特接受西方术语思潮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2121168403918663927",
+        "created_at": "2026-11-13T09:08:51.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:08:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121168403918663927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hoshino_fuji/s…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/Hoshino_fuji/status/2121082569576100000",
+              "start": 142,
+              "url": "https://t.co/QiZ82MXtVY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121168403918663927",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "最近正在通过大规模搜索来尝试复原社群的发展进程。根据目前可以搜到的帖子信息来看，“中推跨圈”这个词最早出现于 2022 年 10 月 28 日，也就是说在这之前可能还没有这个概念。\n\n而发那条最早提到“中推跨圈”的原推，最后一次发帖也停在了 2022 年底。你看，这就是红移的证明。\n\n但如果顺着痕迹继续往前考究，其实在 2019 年就已经存在中推跨圈的早期雏形了。我们现在所处的这个社群，历史可能远比我们想象中的要久远得多。\n\n把时间拉长看相关帖子的密度变化就很明显，2025 年至今这段时间的密度是最高的，往前推到 2024 年开始出现下降，再进一步推到 2023 年之前则有大幅下降。\n\n以现在的眼光往回看，当年的社群可能还处于一个更小且更疏松的状态，而最近这一两年，整个社群正在急速膨胀。\n\n就像宇宙膨胀一样，社群的急速扩张也在让越来越多以前的信息快速红移。其实顺着一些早期帖子的来源看过去，不少原推一直活跃到了现在，甚至有从 2014 年一路活跃至今的账号，留存率比我们想象中的要高。\n\n但因为红移，她们和她们留下的内容在总信息量里的占比已经变得极低，早就淡出了我们的视线。甚至连 2019 年就存在早期雏形这件事，也因为最近一两年的社群膨胀，导致现在的我们已经不知道这些早期信息存在过了。\n现在必须专门动用大规模的搜索，才能把这些被稀释掉的痕迹重新找出来。\n\n翻这些旧帖的时候有种拿太空望远镜看宇宙深处的感觉，看着这些曾经的人和她们留下的早期内容，都在随着空间的膨胀高速红移。\n\n顺便一提，翻记录的时候还发现当年跨圈互撕的情况就已经非常多了，光 2023 年就能搜到很多很多吐槽帖。还有讣告满天飞的情况，其实在 2023 年甚至 2022 年也就有帖子提到过了。\n\n大概也是因为早期信息早就红移到了看不见的地方，每一批后来的人都会觉得眼前的混乱是头一回发生。其实往深处看一眼就会发现，我们现在某种意义上也只是在继承优良传统罢了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 174,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121082569576100000",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最近正在通过大规模搜索来尝试复原社群的发展进程。根据目前可以搜到的帖子信息来看，“中推跨圈”这个词最早出现于 2022 年 10 月 28 日，也就是说在这之前可能还没有这个概念。\n\n而发那条最早提到“中推跨圈”的原推，最后一次发帖也停在了 2022 年底。你看，这就是红移的证明。 https://t.co/QiZ82MXtVY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121182539792646341",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 48,
+          "like_count": 1905,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 3278
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2121180327138021514",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4054,
+          "following_count": 1098,
+          "like_count": 8477,
+          "listed_count": 1,
+          "media_count": 1036,
+          "tweet_count": 4786
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109307137017171968",
+        "3_2109307152443793408"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2109307166456947186",
+    "created_at": "2026-10-11T15:36:32.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:36:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109307166456947186"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/uZ3HtuM4Dj",
+          "end": 48,
+          "expanded_url": "https://x.com/fcjdfb/status/2109307166456947186/photo/1",
+          "media_key": "3_2109307137017171968",
+          "start": 25,
+          "url": "https://t.co/uZ3HtuM4Dj"
+        },
+        {
+          "display_url": "pic.x.com/uZ3HtuM4Dj",
+          "end": 48,
+          "expanded_url": "https://x.com/fcjdfb/status/2109307166456947186/photo/1",
+          "media_key": "3_2109307152443793408",
+          "start": 25,
+          "url": "https://t.co/uZ3HtuM4Dj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109307166456947186",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109307137017171968"
+      },
+      {
+        "media_key": "3_2109307152443793408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "在北京吃四季民福了\n新套餐这个思路挺好，过于惊艳\n北京烤鸭其本质是一道宫廷御膳硬菜，在现代社会的传承下我更认为他演变成了文人菜，符号与仪式感早已远大于适口。现在物质生活丰富后已经不太适用于当代人的饮食需求。做出改良和创新正是现在所需要的。但鸭子的油脂解腻也一直是个经久不衰的讨论东西。所以我平常也不是很推荐人来吃北京烤鸭，品的是一个文而不是味\n通过油醋汁拌蔬菜来解腻这个思路太天才了，没这么想过。蔬菜本身不夺味，清脆无味特性本身可以随意搭味，配上油醋汁的酸口来调和烤鸭本身的油腻问题最终到口  而花家怡园给出的思考是考虑蘸酱，相比之下四季民福这个引入别的菜方式太好了。传统尝试如山楂条黄瓜过于有限\n整个套餐设计比老的烤肉那版好很多，烤肉实在没看出协调性，重油重脂互相搭配更会压垮食客味觉。可能仅是毛利率考虑\n我建议四季民福店员把老套餐下掉，送了两杯酸梅汁给我。不过店员会不会说就是一码事了，准备找其他几位建议一下吧"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在北京吃四季民福了\n新套餐这个思路挺好，过于惊艳 https://t.co/uZ3HtuM4Dj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3414,
+        "media_key": "3_2109307137017171968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUXDqmAa0AAX2Bk.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109307152443793408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUXDrfeaYAAzjC-.jpg",
+        "width": 2835
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109307137017171968",
+            "3_2109307152443793408"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109307166456947186",
+        "created_at": "2026-10-11T15:36:32.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:36:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109307166456947186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uZ3HtuM4Dj",
+              "end": 48,
+              "expanded_url": "https://x.com/fcjdfb/status/2109307166456947186/photo/1",
+              "media_key": "3_2109307137017171968",
+              "start": 25,
+              "url": "https://t.co/uZ3HtuM4Dj"
+            },
+            {
+              "display_url": "pic.x.com/uZ3HtuM4Dj",
+              "end": 48,
+              "expanded_url": "https://x.com/fcjdfb/status/2109307166456947186/photo/1",
+              "media_key": "3_2109307152443793408",
+              "start": 25,
+              "url": "https://t.co/uZ3HtuM4Dj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109307166456947186",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109307137017171968"
+          },
+          {
+            "media_key": "3_2109307152443793408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "在北京吃四季民福了\n新套餐这个思路挺好，过于惊艳\n北京烤鸭其本质是一道宫廷御膳硬菜，在现代社会的传承下我更认为他演变成了文人菜，符号与仪式感早已远大于适口。现在物质生活丰富后已经不太适用于当代人的饮食需求。做出改良和创新正是现在所需要的。但鸭子的油脂解腻也一直是个经久不衰的讨论东西。所以我平常也不是很推荐人来吃北京烤鸭，品的是一个文而不是味\n通过油醋汁拌蔬菜来解腻这个思路太天才了，没这么想过。蔬菜本身不夺味，清脆无味特性本身可以随意搭味，配上油醋汁的酸口来调和烤鸭本身的油腻问题最终到口  而花家怡园给出的思考是考虑蘸酱，相比之下四季民福这个引入别的菜方式太好了。传统尝试如山楂条黄瓜过于有限\n整个套餐设计比老的烤肉那版好很多，烤肉实在没看出协调性，重油重脂互相搭配更会压垮食客味觉。可能仅是毛利率考虑\n我建议四季民福店员把老套餐下掉，送了两杯酸梅汁给我。不过店员会不会说就是一码事了，准备找其他几位建议一下吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在北京吃四季民福了\n新套餐这个思路挺好，过于惊艳 https://t.co/uZ3HtuM4Dj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2109307166456947186",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 65,
+          "like_count": 1423,
+          "listed_count": 1,
+          "media_count": 224,
+          "tweet_count": 2073
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2117627105035092071",
+    "created_at": "2026-11-03T14:37:00.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T15:37:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117627105035092071"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2117627105035092071",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "让grok对广东省未成年保护条例司法解释了以一下，因为我懒\n相关原文（第三十九条）\n校外培训机构不得举办或者参与举办中小学生学科类等级考试、竞赛及进行排名。\n禁止任何组织或者个人以夏令营、冬令营、特训营、校外培训等形式或者名义开展未成年人不良行为教育矫治类活动。\n司法解释式说明（结合上位法与立法意图）\n禁止的对象与行为\n任何组织或者个人（包括企业、培训机构、所谓“军事化管理”营地、私人矫正中心等）。\n禁止以“夏令营、冬令营、特训营、校外培训、封闭式管理、行为矫正、网瘾戒除”等名义或形式，对未成年人开展“不良行为教育矫治”。\n“不良行为教育矫治”在实践中主要涵盖：网络成瘾（网瘾）矫正、厌学矫正、叛逆行为矫正、心理问题“强制干预”等。立法意图就是封堵长期存在的非法“戒网瘾机构”和暴力特训营。\n立法背景与目的\n近年来多地出现以“戒网瘾”“行为矫正”“封闭特训”为名的机构，对未成年人实施体罚、虐待、限制人身自由、剥夺通信自由等行为，造成严重身心伤害甚至死亡案例。\n本条与《未成年人保护法》中关于家庭保护、学校保护、社会保护的规定衔接，明确禁止将“矫治”商业化、机构化，防止以教育名义实施侵害。\n与其他条款的关联\n第二十八条：婴幼儿照护、早期教育、校外培训、校外托管、研学旅游等机构，应当参照学校保护有关规定。这意味着即使是合法培训机构，也不能越界做“矫治”。\n网络保护章（第四十四条至第五十条）：侧重预防未成年人沉迷网络（防沉迷系统、时间管理、监护人责任、学校管理等），是“前端预防”，而第三十九条是“后端禁止非法矫治”。\n司法保护与帮教（第七十条等）：对已涉罪未成年人的社会化帮教由政府和司法机关主导，不得由私人机构以商业形式进行“矫正”。\n法律后果（结合第八章法律责任）\n虽然第三十九条本身没有单独设定罚则，但违反后可依据以下途径处理：\n构成治安管理处罚（非法限制人身自由、虐待等）的，由公安机关处罚。\n构成犯罪（虐待、非法拘禁、故意伤害等）的，追究刑事责任。\n市场监管、教育、文旅等部门可依各自职责责令停止经营、罚款、吊销许可。\n相关机构还可能因违反《未成年人保护法》《广告法》《网络安全法》等被追责。\n实务要点（解读）\n合法与非法的界限：正常的心理咨询、学校心理辅导、政府主导的帮教、医疗机构专业治疗，不属于本条禁止范围；但以“特训营”“封闭矫正”“军事化管理”等名义、以盈利为目的对未成年人进行强制管教的，属于禁止行为。\n监护人责任：父母或其他监护人不得将未成年人送入此类机构。若因送入此类机构导致未成年人受害，监护人可能被追究监护失职责任。\n举报与处置：发现此类机构，可向公安机关、教育行政部门、市场监管部门举报；情况紧急可直接报警。\n总结：本条例第三十九条的核心就是明确禁止以任何形式开展商业化、机构化的“未成年人不良行为教育矫治”（包括戒网瘾特训营），旨在从制度上杜绝此类侵害未成年人权益的违规机构存在。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "让grok对广东省未成年保护条例司法解释了以一下，因为我懒\n相关原文（第三十九条）\n校外培训机构不得举办或者参与举办中小学生学科类等级考试、竞赛及进行排名。\n禁止任何组织或者个人以夏令营、冬令营、特训营、校外培训等形式或者名义开展未成年人不良行为教育矫治类活动。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2117627105035092071",
+        "created_at": "2026-11-03T14:37:00.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:37:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117627105035092071"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117627105035092071",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "让grok对广东省未成年保护条例司法解释了以一下，因为我懒\n相关原文（第三十九条）\n校外培训机构不得举办或者参与举办中小学生学科类等级考试、竞赛及进行排名。\n禁止任何组织或者个人以夏令营、冬令营、特训营、校外培训等形式或者名义开展未成年人不良行为教育矫治类活动。\n司法解释式说明（结合上位法与立法意图）\n禁止的对象与行为\n任何组织或者个人（包括企业、培训机构、所谓“军事化管理”营地、私人矫正中心等）。\n禁止以“夏令营、冬令营、特训营、校外培训、封闭式管理、行为矫正、网瘾戒除”等名义或形式，对未成年人开展“不良行为教育矫治”。\n“不良行为教育矫治”在实践中主要涵盖：网络成瘾（网瘾）矫正、厌学矫正、叛逆行为矫正、心理问题“强制干预”等。立法意图就是封堵长期存在的非法“戒网瘾机构”和暴力特训营。\n立法背景与目的\n近年来多地出现以“戒网瘾”“行为矫正”“封闭特训”为名的机构，对未成年人实施体罚、虐待、限制人身自由、剥夺通信自由等行为，造成严重身心伤害甚至死亡案例。\n本条与《未成年人保护法》中关于家庭保护、学校保护、社会保护的规定衔接，明确禁止将“矫治”商业化、机构化，防止以教育名义实施侵害。\n与其他条款的关联\n第二十八条：婴幼儿照护、早期教育、校外培训、校外托管、研学旅游等机构，应当参照学校保护有关规定。这意味着即使是合法培训机构，也不能越界做“矫治”。\n网络保护章（第四十四条至第五十条）：侧重预防未成年人沉迷网络（防沉迷系统、时间管理、监护人责任、学校管理等），是“前端预防”，而第三十九条是“后端禁止非法矫治”。\n司法保护与帮教（第七十条等）：对已涉罪未成年人的社会化帮教由政府和司法机关主导，不得由私人机构以商业形式进行“矫正”。\n法律后果（结合第八章法律责任）\n虽然第三十九条本身没有单独设定罚则，但违反后可依据以下途径处理：\n构成治安管理处罚（非法限制人身自由、虐待等）的，由公安机关处罚。\n构成犯罪（虐待、非法拘禁、故意伤害等）的，追究刑事责任。\n市场监管、教育、文旅等部门可依各自职责责令停止经营、罚款、吊销许可。\n相关机构还可能因违反《未成年人保护法》《广告法》《网络安全法》等被追责。\n实务要点（解读）\n合法与非法的界限：正常的心理咨询、学校心理辅导、政府主导的帮教、医疗机构专业治疗，不属于本条禁止范围；但以“特训营”“封闭矫正”“军事化管理”等名义、以盈利为目的对未成年人进行强制管教的，属于禁止行为。\n监护人责任：父母或其他监护人不得将未成年人送入此类机构。若因送入此类机构导致未成年人受害，监护人可能被追究监护失职责任。\n举报与处置：发现此类机构，可向公安机关、教育行政部门、市场监管部门举报；情况紧急可直接报警。\n总结：本条例第三十九条的核心就是明确禁止以任何形式开展商业化、机构化的“未成年人不良行为教育矫治”（包括戒网瘾特训营），旨在从制度上杜绝此类侵害未成年人权益的违规机构存在。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "让grok对广东省未成年保护条例司法解释了以一下，因为我懒\n相关原文（第三十九条）\n校外培训机构不得举办或者参与举办中小学生学科类等级考试、竞赛及进行排名。\n禁止任何组织或者个人以夏令营、冬令营、特训营、校外培训等形式或者名义开展未成年人不良行为教育矫治类活动。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117627105035092071",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 46,
+          "like_count": 1626,
+          "listed_count": 0,
+          "media_count": 309,
+          "tweet_count": 2804
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

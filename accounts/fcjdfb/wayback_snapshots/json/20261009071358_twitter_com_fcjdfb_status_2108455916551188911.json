@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108455916551188911",
+    "created_at": "2026-10-09T07:13:58.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T08:13:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108455916551188911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1684035650910031873",
+          "start": 3,
+          "username": "QingMu_Xing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108455916551188911",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108045471847793049",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QingMu_Xing: 第三幕故意抹黑同性恋，恶意改编，为了迎合社会对同性恋群体的刻板印象。社会对同性恋群体的恶意不就是因为有像陈思诚一样这样的恶心顺直造谣，诽谤同性恋才造成的吗？\n如果了解案件原型你就会发现，那个年轻人引爆炸弹的原因正是因为婚姻问题。这对于所谓骄傲自…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2108045465812193280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFILqgb0AA9HX4.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108455916551188911",
+        "created_at": "2026-10-09T07:13:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T08:13:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108455916551188911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1684035650910031873",
+              "start": 3,
+              "username": "QingMu_Xing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108455916551188911",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108045471847793049",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QingMu_Xing: 第三幕故意抹黑同性恋，恶意改编，为了迎合社会对同性恋群体的刻板印象。社会对同性恋群体的恶意不就是因为有像陈思诚一样这样的恶心顺直造谣，诽谤同性恋才造成的吗？\n如果了解案件原型你就会发现，那个年轻人引爆炸弹的原因正是因为婚姻问题。这对于所谓骄傲自…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108045465812193280"
+          ]
+        },
+        "author_id": "1684035650910031873",
+        "conversation_id": "2108045471847793049",
+        "created_at": "2026-10-08T04:03:00.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:03:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108045471847793049"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0zFPHDb9O4",
+              "end": 161,
+              "expanded_url": "https://x.com/QingMu_Xing/status/2108045471847793049/photo/1",
+              "media_key": "3_2108045465812193280",
+              "start": 138,
+              "url": "https://t.co/0zFPHDb9O4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108045471847793049",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108045465812193280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 37499,
+          "like_count": 449,
+          "quote_count": 1,
+          "reply_count": 20,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "第三幕故意抹黑同性恋，恶意改编，为了迎合社会对同性恋群体的刻板印象。社会对同性恋群体的恶意不就是因为有像陈思诚一样这样的恶心顺直造谣，诽谤同性恋才造成的吗？\n如果了解案件原型你就会发现，那个年轻人引爆炸弹的原因正是因为婚姻问题。这对于所谓骄傲自大的顺直来说，真是莫大的讽刺！ https://t.co/0zFPHDb9O4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108455916551188911",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 72,
+          "like_count": 1276,
+          "listed_count": 0,
+          "media_count": 212,
+          "tweet_count": 1984
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T02:59:37.000Z",
+        "description": "更新日常生活和furry 推止于推 别再在国内乱传\n一些碎碎念@fantasyingqm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 31,
+                "username": "fantasyingqm"
+              }
+            ]
+          }
+        },
+        "id": "1684035650910031873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108262227774169500",
+        "name": "青穆",
+        "pinned_tweet_id": "2039225878757187702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684035650910031873/1776790862",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1835258199055982592/-g7jLlHj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1422,
+          "following_count": 1616,
+          "like_count": 7519,
+          "listed_count": 3,
+          "media_count": 187,
+          "tweet_count": 876
+        },
+        "url": "",
+        "username": "QingMu_Xing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2116896686756773943",
+    "created_at": "2026-11-01T15:15:36.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:15:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116912045094510993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1754494415152766976",
+          "start": 0,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116912045094510993",
+    "in_reply_to_user_id": "1754494415152766976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116896686756773943",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naginagi 武汉好吃啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116896682365407232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWC6URqX0AALWki.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2116896686756773943",
+        "created_at": "2026-11-01T15:15:36.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116912045094510993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116912045094510993",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116896686756773943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi 武汉好吃啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116896682365407232"
+          ]
+        },
+        "author_id": "1754494415152766976",
+        "conversation_id": "2116896686756773943",
+        "created_at": "2026-11-01T14:14:34.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:14:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116896686756773943"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2JeJjJiG8O",
+              "end": 127,
+              "expanded_url": "https://x.com/naginagi/status/2116896686756773943/photo/1",
+              "media_key": "3_2116896682365407232",
+              "start": 104,
+              "url": "https://t.co/2JeJjJiG8O"
+            },
+            {
+              "display_url": "x.com/naginagi/statu…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/naginagi/status/2116272467492954545",
+              "start": 128,
+              "url": "https://t.co/YelbJojNyQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116896686756773943",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116896682365407232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 234,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116272467492954545",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "嗯航司成功报销去武汉的航班\n那我就不去青岛了🥲\n哎今年已经误了一次去青岛的航班了\n还把前男友鸽了\n青岛机场是什么很邪门的地方吗\n那我不去了🙏\n\n武汉有没有约饭的，不知道有什么好吃的\n之后应该还是会往江浙沪走 https://t.co/2JeJjJiG8O https://t.co/YelbJojNyQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2116912045094510993",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 434,
+          "following_count": 56,
+          "like_count": 1609,
+          "listed_count": 0,
+          "media_count": 301,
+          "tweet_count": 2758
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "呜呜呜小帅哥呜呜呜",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhSw2y"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2116896686756773943",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6340,
+          "following_count": 2277,
+          "like_count": 34933,
+          "listed_count": 9,
+          "media_count": 3302,
+          "tweet_count": 30520
+        },
+        "url": "https://t.co/nRq8LhSw2y",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

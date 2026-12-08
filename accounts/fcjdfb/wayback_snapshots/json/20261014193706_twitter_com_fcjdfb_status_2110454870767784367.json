@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2106273204943929616",
+    "created_at": "2026-10-14T19:37:06.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T20:37:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110454870767784367"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2106042506140151809",
+          "start": 0,
+          "username": "adb_tcpip_5555"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110454870767784367",
+    "in_reply_to_user_id": "2106042506140151809",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106273204943929616",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@adb_tcpip_5555 私信"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2106273204943929616",
+        "created_at": "2026-10-14T19:37:06.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T20:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110454870767784367"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2106042506140151809",
+              "start": 0,
+              "username": "adb_tcpip_5555"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110454870767784367",
+        "in_reply_to_user_id": "2106042506140151809",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106273204943929616",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@adb_tcpip_5555 私信"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106042506140151809",
+        "conversation_id": "2106273204943929616",
+        "created_at": "2026-10-03T06:40:39.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T07:40:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106273204943929616"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106273204943929616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 76,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "心理科医生：”对于你跨性别这个事情，你身边的人都是什么态度？“\n\n低情商：我深柜，他们都不知道这事。\n高情商：我所有知情的家人和朋友都理解、支持我。\n\n∀x ∈ ∅, x ∈ A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110454870767784367",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 63,
+          "like_count": 1501,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 2139
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T15:37:35.000Z",
+        "description": "MtX | 药娘🍥 | 无证含糖 | INTJ |\n我只是一只小猫咪呀\n互fo必回\n坐标江西南昌，欢迎贴贴",
+        "id": "2106042506140151809",
+        "is_identity_verified": false,
+        "location": "距离你3.2km",
+        "most_recent_tweet_id": "2108405547007631716",
+        "name": "时光界主🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106042506140151809/1790960848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106068193085362176/-qMYrhVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 25,
+          "like_count": 79,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "adb_tcpip_5555",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

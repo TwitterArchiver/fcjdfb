@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2119300044201574585",
+    "created_at": "2026-11-08T05:24:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:24:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119300044201574585"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2053166119406731264",
+          "start": 3,
+          "username": "kojimaboss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119300044201574585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113946554637906337",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kojimaboss: 假如孩子遇到幼儿园阶段霸凌我们该怎么办，这也是我进行一个多方数据收集以及AI整合，如有遗漏或者错误的地方欢迎补充以及批评指正😋\n【背景】假如娃园内被同学霸凌欺负了，或是被同学说“你的爸爸是人妖、变态，不正常的人”并故意疏远你的儿子。… https…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2113946544915578880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVY_LrPbgAAK9V8.jpg",
+        "width": 2656
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2119300044201574585",
+        "created_at": "2026-11-08T05:24:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:24:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119300044201574585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2053166119406731264",
+              "start": 3,
+              "username": "kojimaboss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119300044201574585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113946554637906337",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kojimaboss: 假如孩子遇到幼儿园阶段霸凌我们该怎么办，这也是我进行一个多方数据收集以及AI整合，如有遗漏或者错误的地方欢迎补充以及批评指正😋\n【背景】假如娃园内被同学霸凌欺负了，或是被同学说“你的爸爸是人妖、变态，不正常的人”并故意疏远你的儿子。… https…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113946544915578880"
+          ]
+        },
+        "author_id": "2053166119406731264",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2113946554637906337",
+        "created_at": "2026-10-24T10:51:48.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T11:51:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113946554637906337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P3XJ8PxoCy",
+              "end": 140,
+              "expanded_url": "https://x.com/kojimaboss/status/2113946554637906337/photo/1",
+              "media_key": "3_2113946544915578880",
+              "start": 117,
+              "url": "https://t.co/P3XJ8PxoCy"
+            },
+            {
+              "display_url": "x.com/kojimaboss/sta…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/kojimaboss/status/2113209621246792048",
+              "start": 141,
+              "url": "https://t.co/YJj15XeLgW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113946554637906337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113946544915578880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "假如孩子遇到幼儿园阶段霸凌我们该怎么办，这也是我进行一个多方数据收集以及AI整合，如有遗漏或者错误的地方欢迎补充以及批评指正😋\n【背景】假如娃园内被同学霸凌欺负了，或是被同学说“你的爸爸是人妖、变态，不正常的人”并故意疏远你的儿子。\n【问题🧐】我们该怎么做？需不需要出面或者是以什么样的方式或者形象出面处理？幼儿园，小学，初中，高中阶段的适当处理方式。\n【面对自家孩子】\n①得先稳住孩子的情绪，了解事情的原委，再找园方进一步处理。\n咱们可以对孩子说 “他们这样说很难听，但那是偏见，不是事实。你有两个妈妈，我们家没有错。被欺负不是你的错。”或者可以说“有人说难听的话，是他不对，你可以说直面回答‘我不喜欢你这样说’，然后去找老师。”\n另外不让孩子承担解释你身份的任务。不教孩子撒谎说“爸爸死了”，也不需要让孩子替大人保密，更加不要直接找对方孩子训斥以及在家长群开战，这很容易把自己陷进去，一定要冷静！\n【如何出面🧐】\n这个咱们得出面，可以以一个日常、简洁、平静、不卑不亢的家长形象出面，咱不需要刻意“证明自己是好女人”，也不要把会谈变成跨性别说明会。\n可以带老婆或亲友(要情绪稳定的)，记住两点：①不能单独和敌意家长起冲突；②不在孩子面前崩溃或争吵。我们只有讨论重点放在“行为规则和儿童安全”，越不容易被拖进身份羞辱。咱们出现时只需要说“我是孩子的家长。我来处理我孩子被欺凌的事。”\n【找谁解决？先找校方】\n不能是对方孩子或者家长，这样可以避免直面冲突，我们定位是“被霸凌孩子的家长”，不是“来辩论跨性别身份的人”\n我们的目标不是证明你“正常”，而是让孩子安全、让侮辱和排挤停止、让学校承担反欺凌责任、让孩子知道“这不是你的错，也不是妈妈们的错”。\n【怎么解决】\n可以先私下约班主任/园长，最好配偶一起去。咱们可以这么说“我孩子最近被同学用“你爸爸是人妖/变态’这类话侮辱，并被故意排挤，这是基于家庭结构的歧视性欺凌，并不是普通玩笑。”\n我们可以要求园方：①制止并监督；②同时让圆方出面告知并约谈对方家长；③并且要保护我孩子隐私，不向全班讲我的身体细节；④做适龄的‘尊重不同家庭’教育但不点名，必要时分开活动；⑤让老师增加游戏和分组监督；⑥指定一位老师作为孩子求助对象；⑦持续两周/一个月的书面处理反馈（这个实行起来可能会被敷衍）\n【园方敷衍该怎么办？】\n可以升级到园长、举办者、教育主管部门，保留记录。\n至于是否约对方家长？可以，但必须园方在场，只谈行为规则，不辩论你的身份，我们可以说“我不讨论我的身份。我只要求你孩子停止侮辱和排挤我孩子。”\n🤬假如对方话语攻击你时，立即终止会谈，同时告知对方“今天不是辩论身份，是处理欺凌，这是歧视性的话，不是事实”如对方不配合，我们走园方正规程序\n➡️（以上仍未能妥善解决处理的放在下一期分析里面）⬅️\n【不同年龄段的处理(经过AI整合)】\n⭐️小学阶段\n①正式书面联系班主任、德育处，要求启动反欺凌流程\n②要求学校对侮辱性语言定性为歧视性欺凌，保护隐私\n③孩子参与制定安全计划：找哪个老师、哪句话求助、放学和谁走\n④帮孩子建立校外朋友圈和兴趣班支持\n⑤若持续拒学、躯体症状，找儿童心理师\n⑥学校不作为，书面投诉校长、教育局，保留截图、伤情、目击者、沟通记录\n⭐️初中阶段\n①孩子更在意隐私和同伴眼光，先问孩子希望你怎么出面、公开到什么程度\n②家长与学校保密沟通，不擅自到班级讲你的身份\n③教孩子边界话术：“我不想讨论我家的事。”遇到网络辱骂截图保存，不互骂\n④要求学校处理网络欺凌和排挤，必要时心理老师介入\n⑤严重时咨询律师：人格权、名誉权、未成年人保护、校园欺凌防治责任。\n⭐️高中阶段\n①以孩子为主导，家长做后盾；孩子可决定是否让学校知道家庭情况；\n②若孩子被公开羞辱、排挤、网络暴力，学校必须处理；家长可书面要求并保留证据；\n③尊重孩子不想高调的意愿，但安全底线不退：停止侵害、保护隐私、心理支持；\n④极端情况下转学/转班是选项，不是失败。\n【面对家里的长辈(后续会有个详细版本)】\n假如家里长辈得知这件事并说“谁让你这样，害了孩子”\n这个必须第一时间阻断，不允许在孩子面前说。可以由配偶出面：“这不是孩子被欺负的原因，欺负人的行为才是问题。”\n【❤️重点❤️】\n咱们从决定解决这件事那一刻开始就要记录证据：时间、地点、原话、目击者、孩子情绪、学校回复，网络欺凌截图。\n如果孩子出现拒学、失眠、自伤念头、持续恐惧，立即找专业心理支持，并升级学校投诉。\n你自己也需要支持：找跨性别友好咨询师/家长支持组织，但不要让孩子安慰你。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 11969,
+          "like_count": 46,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113209621246792048",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "假如孩子遇到幼儿园阶段霸凌我们该怎么办，这也是我进行一个多方数据收集以及AI整合，如有遗漏或者错误的地方欢迎补充以及批评指正😋\n【背景】假如娃园内被同学霸凌欺负了，或是被同学说“你的爸爸是人妖、变态，不正常的人”并故意疏远你的儿子。 https://t.co/P3XJ8PxoCy https://t.co/YJj15XeLgW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119300044201574585",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 450,
+          "following_count": 47,
+          "like_count": 1699,
+          "listed_count": 0,
+          "media_count": 339,
+          "tweet_count": 3066
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T17:32:48.000Z",
+        "description": "🏳️‍⚧️90后大龄MTF&Trans-les\n🍥持证含糖GAHT🍬2026.03.06💊\n❤️已通关大证2026.09.16(暂不考虑手术)\n👩‍👩‍👦已婚有崽👩‍❤️‍💋‍👩丨毕业多年医学牲👩‍🔬丨\n【B站】渡辺美優紀メ😘",
+        "id": "2053166119406731264",
+        "is_identity_verified": false,
+        "location": "广东广州",
+        "most_recent_tweet_id": "2119273673521832012",
+        "name": "わ藜缦に🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2113946554637906337",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111476311910682624/bLgcrVuH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 114,
+          "like_count": 142,
+          "listed_count": 3,
+          "media_count": 31,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "kojimaboss",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

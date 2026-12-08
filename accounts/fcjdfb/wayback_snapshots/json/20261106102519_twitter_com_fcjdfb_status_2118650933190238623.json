@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118650933190238623",
+    "created_at": "2026-11-06T10:25:19.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:25:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118650933190238623"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "b23.tv/20AFcA6",
+          "end": 46,
+          "expanded_url": "https://b23.tv/20AFcA6",
+          "start": 23,
+          "status": 200,
+          "unwound_url": "https://www.bilibili.com/video/BV1vT4B6KETp/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=search.search-result.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=b50b2caa-6dfd-42d4-ac53-21e8cf6c4575&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793960715&unique_k=20AFcA6&up_id=2085711307",
+          "url": "https://t.co/ib8JotOaNk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118650933190238623",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "【餐间对谈：FFS面部女性化设计-哔哩哔哩】 https://t.co/ib8JotOaNk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118650933190238623",
+        "created_at": "2026-11-06T10:25:19.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:25:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118650933190238623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "b23.tv/20AFcA6",
+              "end": 46,
+              "expanded_url": "https://b23.tv/20AFcA6",
+              "start": 23,
+              "status": 200,
+              "unwound_url": "https://www.bilibili.com/video/BV1vT4B6KETp/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=search.search-result.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=b50b2caa-6dfd-42d4-ac53-21e8cf6c4575&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793960715&unique_k=20AFcA6&up_id=2085711307",
+              "url": "https://t.co/ib8JotOaNk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118650933190238623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【餐间对谈：FFS面部女性化设计-哔哩哔哩】 https://t.co/ib8JotOaNk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118650933190238623",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 440,
+          "following_count": 48,
+          "like_count": 1654,
+          "listed_count": 0,
+          "media_count": 328,
+          "tweet_count": 2949
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

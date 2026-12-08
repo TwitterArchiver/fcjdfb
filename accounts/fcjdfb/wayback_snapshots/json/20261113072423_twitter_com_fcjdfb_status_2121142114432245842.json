@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121057669947834731",
+    "created_at": "2026-11-13T07:24:23.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:24:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121142114432245842"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2076319612279607296",
+          "start": 0,
+          "username": "Irosas_sub"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121142114432245842",
+    "in_reply_to_user_id": "2076319612279607296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121057669947834731",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Irosas_sub 哎呦还有瓜吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121057669947834731",
+        "created_at": "2026-11-13T07:24:23.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:24:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121142114432245842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2076319612279607296",
+              "start": 0,
+              "username": "Irosas_sub"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121142114432245842",
+        "in_reply_to_user_id": "2076319612279607296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121057669947834731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Irosas_sub 哎呦还有瓜吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076319612279607296",
+        "conversation_id": "2121057669947834731",
+        "created_at": "2026-11-13T01:48:50.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:48:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121057669947834731"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121057669947834731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 635,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "我真恨亖一酱了……\n7天时间从一开始只是发了条安慰的回复结果后面几天天天几小时视频通话……还要亲亲要涩涩要恋爱……发推说需要个人空间就开始自恨甚至要紫砂求关注……\n昨天晚上恨不得1分钟打十个qq语音挂一个打一个……\n我真受不了了……都开始有点想给自己送精卫防止崩溃了……\n被迫拉黑了……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121142114432245842",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 48,
+          "like_count": 1904,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 3276
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T14:58:15.000Z",
+        "description": "家猫@Irosasmeow\nMtF/双/出厂110512/🍥260430/无证/INTP/wmc/长期休学\nhttps://t.co/deDjoMEgUH\nhttps://t.co/jZuRig15xp\n群👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "Irosasmeow"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/irosas_xyn",
+                "end": 77,
+                "expanded_url": "http://ngl.link/irosas_xyn",
+                "start": 54,
+                "url": "https://t.co/deDjoMEgUH"
+              },
+              {
+                "display_url": "t.me/irosas_xyn",
+                "end": 101,
+                "expanded_url": "http://t.me/irosas_xyn",
+                "start": 78,
+                "url": "https://t.co/jZuRig15xp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+Rvty3iDmz-42N…",
+                "end": 23,
+                "expanded_url": "http://telegram.me/+Rvty3iDmz-42NGYx",
+                "start": 0,
+                "url": "https://t.co/yPFPixBSNr"
+              }
+            ]
+          }
+        },
+        "id": "2076319612279607296",
+        "is_identity_verified": false,
+        "location": "Jinan",
+        "most_recent_tweet_id": "2121128068890947733",
+        "name": "Irоsаs🍥🏳️‍⚧️2.0",
+        "pinned_tweet_id": "2119671198347100299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076319612279607296/1785325394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090323699866148865/cDOYZwnE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 370,
+          "like_count": 1727,
+          "listed_count": 0,
+          "media_count": 181,
+          "tweet_count": 952
+        },
+        "url": "https://t.co/yPFPixBSNr",
+        "username": "Irosas_sub",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

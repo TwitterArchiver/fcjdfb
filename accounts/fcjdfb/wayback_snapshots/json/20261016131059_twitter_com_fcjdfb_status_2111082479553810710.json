@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111056220689985626",
+    "created_at": "2026-10-16T13:10:59.000Z",
+    "display_text_range": [
+      13,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:10:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111082479553810710"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1436883330255970310",
+          "start": 0,
+          "username": "ztP70147415"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111082479553810710",
+    "in_reply_to_user_id": "1436883330255970310",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111076705783726244",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ztP70147415 你们究竟是怎么认为自制针剂这个比自制凝胶更抽象的东西是可以作为可选项的，五天注射依旧改变不了药物性质问题。视监管体系为自己用药的绊脚石有点绷不住"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T13:10:59.000Z",
+        "display_text_range": [
+          13,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111082479553810710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1436883330255970310",
+              "start": 0,
+              "username": "ztP70147415"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111082479553810710",
+        "in_reply_to_user_id": "1436883330255970310",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111076705783726244",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ztP70147415 你们究竟是怎么认为自制针剂这个比自制凝胶更抽象的东西是可以作为可选项的，五天注射依旧改变不了药物性质问题。视监管体系为自己用药的绊脚石有点绷不住"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1436883330255970310",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T12:48:03.000Z",
+        "display_text_range": [
+          8,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:48:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111076705783726244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111076705783726244",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111056220689985626",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 首先如果你不要求一定是正规渠道你可以买到比EC更长效的庚酸雌二醇，而且即使是戊酸雌二醇大概每5天注射一次时间也很长了。\n\n有没有获批又和你用它有什么关系...无非就是制药公司赚不到钱而已）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111082479553810710",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 63,
+          "like_count": 1544,
+          "listed_count": 0,
+          "media_count": 234,
+          "tweet_count": 2204
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-12T02:44:25.000Z",
+        "description": "🏳️‍⚧️",
+        "id": "1436883330255970310",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111076705783726244",
+        "name": "tPz",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745840350835683328/Ocz7iYou_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 489,
+          "like_count": 4015,
+          "listed_count": 1,
+          "media_count": 14,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "ztP70147415",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

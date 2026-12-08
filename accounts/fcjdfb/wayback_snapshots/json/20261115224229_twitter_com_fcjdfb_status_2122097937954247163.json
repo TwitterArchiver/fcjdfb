@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121224623475806244",
+    "created_at": "2026-11-15T22:42:29.000Z",
+    "display_text_range": [
+      43,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T23:42:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122097937954247163"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1894375325934784517",
+          "start": 0,
+          "username": "HongSwor"
+        },
+        {
+          "end": 19,
+          "id": "1754494415152766976",
+          "start": 10,
+          "username": "naginagi"
+        },
+        {
+          "end": 28,
+          "id": "2105470749217800192",
+          "start": 20,
+          "username": "gscdrd3"
+        },
+        {
+          "end": 42,
+          "id": "2041449281677045760",
+          "start": 29,
+          "username": "Sorcerer1311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122097937954247163",
+    "in_reply_to_user_id": "1894375325934784517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121224623475806244",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HongSwor @naginagi @gscdrd3 @Sorcerer1311 我呢，还有唐毓文是怎么回事"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2121224613195616256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAajAZXEAAR_lM.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121224623475806244",
+        "created_at": "2026-11-15T22:42:29.000Z",
+        "display_text_range": [
+          43,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T23:42:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122097937954247163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1894375325934784517",
+              "start": 0,
+              "username": "HongSwor"
+            },
+            {
+              "end": 19,
+              "id": "1754494415152766976",
+              "start": 10,
+              "username": "naginagi"
+            },
+            {
+              "end": 28,
+              "id": "2105470749217800192",
+              "start": 20,
+              "username": "gscdrd3"
+            },
+            {
+              "end": 42,
+              "id": "2041449281677045760",
+              "start": 29,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122097937954247163",
+        "in_reply_to_user_id": "1894375325934784517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121224623475806244",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HongSwor @naginagi @gscdrd3 @Sorcerer1311 我呢，还有唐毓文是怎么回事"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121224613195616256"
+          ]
+        },
+        "author_id": "1894375325934784517",
+        "conversation_id": "2121224623475806244",
+        "created_at": "2026-11-13T12:52:15.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:52:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121224623475806244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1754494415152766976",
+              "start": 24,
+              "username": "naginagi"
+            },
+            {
+              "end": 44,
+              "id": "2105470749217800192",
+              "start": 36,
+              "username": "gscdrd3"
+            },
+            {
+              "end": 60,
+              "id": "2041449281677045760",
+              "start": 47,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Free X (Twitter) circle generator. See the people you talk with most, who replies back and who your biggest fan is, drawn as a picture to share. No login.",
+              "display_url": "wishkit.io/x-circle",
+              "end": 93,
+              "expanded_url": "https://www.wishkit.io/x-circle",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119613452448628737/3cKgsF03?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 70,
+              "status": 200,
+              "title": "X Circle Generator: See Who You Talk With Most on X | WishKit",
+              "unwound_url": "https://www.wishkit.io/x-circle",
+              "url": "https://t.co/exEi0q8OGx"
+            },
+            {
+              "display_url": "pic.x.com/0O7U3ZUqjk",
+              "end": 117,
+              "expanded_url": "https://x.com/HongSwor/status/2121224623475806244/photo/1",
+              "media_key": "3_2121224613195616256",
+              "start": 94,
+              "url": "https://t.co/0O7U3ZUqjk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121224623475806244",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121224613195616256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 494,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "My X circle!\n\n我最常聊的人：\n🥇 @naginagi\n🥈 @gscdrd3\n🥉 @Sorcerer1311\n\n你也來做一個： https://t.co/exEi0q8OGx https://t.co/0O7U3ZUqjk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122097937954247163",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 49,
+          "like_count": 1963,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 3366
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T13:14:24.000Z",
+        "description": "MTX/BPD/ADHD | 主要关注：公交迷/电梯迷/建筑文化/城市规划/美学/卡迷/果粉/繁體字愛好者 | 颜色偏好：绿/紫｜欢迎有趣的人找我聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "haizi.huhaitai.com/03/121",
+                "end": 23,
+                "expanded_url": "https://haizi.huhaitai.com/03/121",
+                "start": 0,
+                "url": "https://t.co/Y9Zk1gE80d"
+              }
+            ]
+          }
+        },
+        "id": "1894375325934784517",
+        "is_identity_verified": false,
+        "location": "千年王國",
+        "most_recent_tweet_id": "2121974498824233018",
+        "name": "Xuyar",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894375325934784517/1789652485",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117080395313467392/vKR3-nDc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 739,
+          "following_count": 586,
+          "like_count": 52631,
+          "listed_count": 1,
+          "media_count": 181,
+          "tweet_count": 13415
+        },
+        "url": "https://t.co/Y9Zk1gE80d",
+        "username": "HongSwor",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "有什么好吃的？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2122092225593274415",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6372,
+          "following_count": 2264,
+          "like_count": 35569,
+          "listed_count": 10,
+          "media_count": 3362,
+          "tweet_count": 30981
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they  @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122045024074691071",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2119618606648688650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 922,
+          "like_count": 831,
+          "listed_count": 4,
+          "media_count": 130,
+          "tweet_count": 1067
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2122097876604277038",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2248,
+          "following_count": 1234,
+          "like_count": 3965,
+          "listed_count": 1,
+          "media_count": 793,
+          "tweet_count": 5621
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

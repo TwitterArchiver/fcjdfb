@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111260308761371092",
+    "created_at": "2026-10-17T01:01:21.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T02:01:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111261245982822907"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111261245982822907",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111260308761371092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "数据格式以及阅读器下载因为我懒不想写。所以等几天吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1870,
+        "media_key": "3_2111254913028337664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyvKFFaMAAnxlX.png",
+        "width": 3830
+      },
+      {
+        "height": 1870,
+        "media_key": "3_2111259271023521792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyzHv4bcAAxZgS.jpg",
+        "width": 1680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111260308761371092",
+        "created_at": "2026-10-17T01:01:21.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T02:01:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111261245982822907"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111261245982822907",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111260308761371092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "数据格式以及阅读器下载因为我懒不想写。所以等几天吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111254913028337664",
+            "3_2111259271023521792"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111260308761371092",
+        "created_at": "2026-10-17T00:57:37.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:57:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111260308761371092"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/auNLw4E2iP",
+              "end": 125,
+              "expanded_url": "https://x.com/fcjdfb/status/2111260308761371092/photo/1",
+              "media_key": "3_2111254913028337664",
+              "start": 102,
+              "url": "https://t.co/auNLw4E2iP"
+            },
+            {
+              "display_url": "pic.x.com/auNLw4E2iP",
+              "end": 125,
+              "expanded_url": "https://x.com/fcjdfb/status/2111260308761371092/photo/1",
+              "media_key": "3_2111259271023521792",
+              "start": 102,
+              "url": "https://t.co/auNLw4E2iP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111260308761371092",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111254913028337664"
+          },
+          {
+            "media_key": "3_2111259271023521792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "推文归档阅读器  网页版\n支持从互联网档案馆上抓取推文到本地并阅读（包括已封禁账户数据找回问题）\n支持由从安装浏览器插件抓取的自己推文，收藏和点赞的帖子。处于完整性考虑包括编辑和删除贴子（可以删除保存）\n支持将数据保存到云端后直接从云端获取数据观看或下载到本地（我准备将我粉丝数据保存到GitHub云端）\n支持将数据精简减少非文本内容后完整导出所有贴子文件，可以通过此文件来询问grok或其他ai来达成询问ai但检索数据量过小问题\n支持靠获取到的完整数据来生成推特朋友圈，解决常规搜索引擎抓取到的朋友圈生成数据量较小无法精准展示的问题\n支持全部保存抓取数据的搜索，可以填入关键词或按日期\n任何人均可以靠此程序完成保存自己/其他账户贴子（包括已封禁账户）到本地和云端，以及数据可视化阅读和云端获取数据，自行更新和建立自己的云端保存仓库。没有其他门槛设计\n支持非联网选项切换仅处理本地文件\n云端支持填入任何人创建的地址（仅兼容GitHub格式）\n\n扩展插件支持保存自己的推文，关注和粉丝列表，媒体文件，点赞和收藏贴子以及从互联网档案馆下载\n扩展插件名称：X Tweet Local Backup\n在edge和chorm扩展商店上架\n\n其实我就是想给自己贴子保存以及询问ai做的，其他功能都是为了这顿醋包的这个饺子"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "推文归档阅读器  网页版\n支持从互联网档案馆上抓取推文到本地并阅读（包括已封禁账户数据找回问题）\n支持由从安装浏览器插件抓取的自己推文，收藏和点赞的帖子。处于完整性考虑包括编辑和删除贴子（可以删除保存） https://t.co/auNLw4E2iP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111261245982822907",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 63,
+          "like_count": 1551,
+          "listed_count": 0,
+          "media_count": 237,
+          "tweet_count": 2258
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

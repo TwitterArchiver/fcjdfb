@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108919327571530064",
+    "created_at": "2026-10-10T14:17:52.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:17:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108924983028379930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1758876738652942336",
+          "start": 0,
+          "username": "Felicia1337"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108924983028379930",
+    "in_reply_to_user_id": "1758876738652942336",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108919327571530064",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Felicia1337 啥时候不是"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2108919327571530064].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2108919327571530064",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2108919327571530064"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108919327571530064",
+        "created_at": "2026-10-10T14:17:52.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:17:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108924983028379930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758876738652942336",
+              "start": 0,
+              "username": "Felicia1337"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108924983028379930",
+        "in_reply_to_user_id": "1758876738652942336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108919327571530064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Felicia1337 啥时候不是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108924983028379930",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 73,
+          "like_count": 1329,
+          "listed_count": 0,
+          "media_count": 216,
+          "tweet_count": 2020
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-17T15:31:21.000Z",
+        "description": "23,June/不自残不嗑药不吸毒不抽烟不喝酒五好青少年/精神稳定会善待每一个人/请和我互fo！/垃圾桶@Bxpctsy/",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 52,
+                "username": "Bxpctsy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/OsvXTXb",
+                "end": 23,
+                "expanded_url": "https://b23.tv/OsvXTXb",
+                "start": 0,
+                "url": "https://t.co/dyKMx8isH8"
+              }
+            ]
+          }
+        },
+        "id": "1758876738652942336",
+        "is_identity_verified": false,
+        "location": "Peking",
+        "most_recent_tweet_id": "2108919818778984816",
+        "name": "月溪嘻嘻嘻嘻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758876738652942336/1783689110",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107878986282070016/isqE9BYi_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1505,
+          "following_count": 1013,
+          "like_count": 91771,
+          "listed_count": 2,
+          "media_count": 305,
+          "tweet_count": 2395
+        },
+        "url": "https://t.co/dyKMx8isH8",
+        "username": "Felicia1337",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

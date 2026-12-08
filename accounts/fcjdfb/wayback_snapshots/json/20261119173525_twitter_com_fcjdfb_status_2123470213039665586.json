@@ -1,0 +1,561 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A Video Game Publisher like 'Activision'",
+          "id": "78",
+          "name": "Video Game Publisher"
+        },
+        "entity": {
+          "description": "Rockstar Games",
+          "id": "991743180566478848",
+          "name": "Rockstar Games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Rockstar Games",
+          "id": "991743180566478848",
+          "name": "Rockstar Games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Video Game Publisher",
+          "id": "1070028312276127746",
+          "name": "Game development"
+        }
+      }
+    ],
+    "conversation_id": "2123470213039665586",
+    "created_at": "2026-11-19T17:35:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T18:35:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123470213039665586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1773448213514612736",
+          "start": 3,
+          "username": "Mysstikk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123470213039665586",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1104
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123236571260297239",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mysstikk: Homofob erkek oyunculara Rockstar şoku. \n\nGTA 6’da LGBT barlarına ateş edilemiyor, ateş etmeye çalışan oyuncular ölüyor.\n\nGTA…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24774,
+        "height": 780,
+        "media_key": "13_2123236535629713408",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123236535629713408/img/FNv6vvQdMMvbjasH.jpg",
+        "public_metrics": {
+          "view_count": 561793
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123236535629713408/vid/avc1/320x346/6DMLGXW3HDotHjjQ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123236535629713408/vid/avc1/480x520/hFn_oF_CmiAeued4.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123236535629713408/vid/avc1/720x780/3EhcX5lwjKsBrMHl.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123236535629713408/pl/diIng8rskg77HE5x.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Rockstar Games",
+              "id": "991743180566478848",
+              "name": "Rockstar Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Rockstar Games",
+              "id": "991743180566478848",
+              "name": "Rockstar Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2123470213039665586",
+        "created_at": "2026-11-19T17:35:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:35:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123470213039665586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1773448213514612736",
+              "start": 3,
+              "username": "Mysstikk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123470213039665586",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1104
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123236571260297239",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mysstikk: Homofob erkek oyunculara Rockstar şoku. \n\nGTA 6’da LGBT barlarına ateş edilemiyor, ateş etmeye çalışan oyuncular ölüyor.\n\nGTA…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123236535629713408"
+          ]
+        },
+        "author_id": "1773448213514612736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Rockstar Games",
+              "id": "991743180566478848",
+              "name": "Rockstar Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Rockstar Games",
+              "id": "991743180566478848",
+              "name": "Rockstar Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2123236571260297239",
+        "created_at": "2026-11-19T02:07:01.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:07:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123236571260297239"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HSTXKXF5yT",
+              "end": 302,
+              "expanded_url": "https://x.com/Mysstikk/status/2123236571260297239/video/1",
+              "media_key": "13_2123236535629713408",
+              "start": 279,
+              "url": "https://t.co/HSTXKXF5yT"
+            },
+            {
+              "display_url": "x.com/mysstikk/statu…",
+              "end": 326,
+              "expanded_url": "https://twitter.com/mysstikk/status/2123138212310692213",
+              "start": 303,
+              "url": "https://t.co/XF5fpR5p03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123236571260297239",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2123236535629713408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Homofob erkek oyunculara Rockstar şoku. \n\nGTA 6’da LGBT barlarına ateş edilemiyor, ateş etmeye çalışan oyuncular ölüyor.\n\nGTA, kadınları, mültecileri ve LGBT bireyleri savunurken Amerikan toplumunu eleştiren bir oyun serisi oldu. Bu yüzden gelmiş geçmiş en iyi oyun serilerinden biri."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2031,
+          "impression_count": 1330501,
+          "like_count": 12915,
+          "quote_count": 168,
+          "reply_count": 332,
+          "retweet_count": 1104
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123138212310692213",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Homofob erkek oyunculara Rockstar şoku. \n\nGTA 6’da LGBT barlarına ateş edilemiyor, ateş etmeye çalışan oyuncular ölüyor.\n\nGTA, kadınları, mültecileri ve LGBT bireyleri savunurken Amerikan toplumunu eleştiren bir oyun serisi oldu. Bu yüzden gelmiş geçmiş en iyi oyun serilerinden https://t.co/HSTXKXF5yT https://t.co/XF5fpR5p03"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123470213039665586",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 52,
+          "like_count": 2021,
+          "listed_count": 0,
+          "media_count": 385,
+          "tweet_count": 3455
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-28T20:33:07.000Z",
+        "description": "MYSTIK",
+        "id": "1773448213514612736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123463602048766014",
+        "name": "M",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773448213514612736/1795102178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054954241093996544/2HCpaJjo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8541,
+          "following_count": 367,
+          "like_count": 8647,
+          "listed_count": 5,
+          "media_count": 1878,
+          "tweet_count": 9974
+        },
+        "url": "",
+        "username": "Mysstikk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

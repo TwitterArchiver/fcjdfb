@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111056220689985626",
+    "created_at": "2026-10-16T20:19:24.000Z",
+    "display_text_range": [
+      32,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T21:19:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111190294557565164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1685020816369659904",
+          "start": 0,
+          "username": "soulmate078078"
+        },
+        {
+          "end": 31,
+          "id": "1840232486875607046",
+          "start": 16,
+          "username": "zhang_eighteen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111190294557565164",
+    "in_reply_to_user_id": "1685020816369659904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111154957802246240",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@soulmate078078 @zhang_eighteen 因为针剂和凝胶需要一定要求的保存环境，你不能保证哪怕真药给你拿的是保存没有问题的。给临期或者残次也是有可能的另外"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T20:19:24.000Z",
+        "display_text_range": [
+          32,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T21:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111190294557565164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1685020816369659904",
+              "start": 0,
+              "username": "soulmate078078"
+            },
+            {
+              "end": 31,
+              "id": "1840232486875607046",
+              "start": 16,
+              "username": "zhang_eighteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111190294557565164",
+        "in_reply_to_user_id": "1685020816369659904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111154957802246240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@soulmate078078 @zhang_eighteen 因为针剂和凝胶需要一定要求的保存环境，你不能保证哪怕真药给你拿的是保存没有问题的。给临期或者残次也是有可能的另外"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685020816369659904",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T17:58:59.000Z",
+        "display_text_range": [
+          24,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:58:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111154957802246240"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 23,
+              "id": "1840232486875607046",
+              "start": 8,
+              "username": "zhang_eighteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111154957802246240",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111124034914300100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb @zhang_eighteen 没有什么灰色不灰色的，只要是真药就能用，无非就是拿货途径不一样，要是假药就完全没有作用\n反正我是不信自制凝胶和自制针剂这种东西，更不会用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111190294557565164",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 63,
+          "like_count": 1547,
+          "listed_count": 0,
+          "media_count": 235,
+          "tweet_count": 2243
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T20:14:44.000Z",
+        "description": "HRT 200d+\n23岁大龄MTF\n169cm/70kg/究极家暴党\nLGBTQ群体/同类互fo基本都会回关☺️\n\n不接受💊/🚬/🔪同类",
+        "id": "1685020816369659904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111189138263445973",
+        "name": "张汐瑶🏳️‍⚧🍥",
+        "pinned_tweet_id": "2111101443105235437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685020816369659904/1788806078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097598276895948801/kRsYZHWl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 154,
+          "like_count": 311,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 1407
+        },
+        "url": "",
+        "username": "soulmate078078",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-29T03:30:00.000Z",
+        "description": "神",
+        "id": "1840232486875607046",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111086173535998195",
+        "name": "陌夏",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840232597475209217/VeKFQeSS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 103,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "zhang_eighteen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

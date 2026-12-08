@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122559007244345524",
+    "created_at": "2026-11-17T05:14:37.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T06:14:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122559007244345524"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Yzmtsky6666/st…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/Yzmtsky6666/status/2122524970861437203",
+          "start": 21,
+          "url": "https://t.co/UfjnGeIV18"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122559007244345524",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122524970861437203",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "反正移植还要至少10-20年价格才能下来 https://t.co/UfjnGeIV18"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122559007244345524",
+        "created_at": "2026-11-17T05:14:37.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122559007244345524"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yzmtsky6666/st…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/Yzmtsky6666/status/2122524970861437203",
+              "start": 21,
+              "url": "https://t.co/UfjnGeIV18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122559007244345524",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122524970861437203",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "反正移植还要至少10-20年价格才能下来 https://t.co/UfjnGeIV18"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007024792172699649",
+        "conversation_id": "2122524970861437203",
+        "created_at": "2026-11-17T02:59:22.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:59:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122524970861437203"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122524970861437203",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "人造卵巢快来了……\n往容易提取的成纤维细胞或者上皮细胞导入山中因子就可以使得细胞脱分化为IPS细胞，然后再使某些基因特异性表达诱导分化为卵泡细胞和间质细胞，就成了\n这样mtf就不用hrt了\n要是在搭配上外置的人造子宫，男同和mtf也会拥有生育能力，甚至个人也可以购买配子单亲生育，家庭将濒临消失(但很难彻底消失)"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 771,
+          "like_count": 25,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "人造卵巢快来了……\n往容易提取的成纤维细胞或者上皮细胞导入山中因子就可以使得细胞脱分化为IPS细胞，然后再使某些基因特异性表达诱导分化为卵泡细胞和间质细胞，就成了\n这样mtf就不用hrt了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122559007244345524",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 50,
+          "like_count": 1976,
+          "listed_count": 0,
+          "media_count": 373,
+          "tweet_count": 3387
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T09:43:04.000Z",
+        "description": "tg群邀请链:https://t.co/TFLondy2En\nhttps://t.co/asUqL9odwU\nmtx？🏳️‍⚧️|在极致的理性与感性间反复横跳|进步主义者|高敏型|生物爱好者|不od，远离成瘾物|无性别刻板，性取向立场|相信自由意志与个体的主观能动性|相信人造子宫是让全人类通向平等的希望。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yzmtsky6666",
+                "end": 30,
+                "expanded_url": "https://t.me/yzmtsky6666",
+                "start": 7,
+                "url": "https://t.co/TFLondy2En"
+              },
+              {
+                "display_url": "ngl.link/yzmtsky6666",
+                "end": 54,
+                "expanded_url": "https://ngl.link/yzmtsky6666",
+                "start": 31,
+                "url": "https://t.co/asUqL9odwU"
+              }
+            ]
+          }
+        },
+        "id": "2007024792172699649",
+        "is_identity_verified": false,
+        "location": "世界的尽头",
+        "most_recent_tweet_id": "2122526398661173352",
+        "name": "Yzmt🏳️‍⚧️",
+        "pinned_tweet_id": "2112488857140892092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007024792172699649/1790069776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110374050510086144/rrYoTLdp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3061,
+          "following_count": 547,
+          "like_count": 6383,
+          "listed_count": 4,
+          "media_count": 125,
+          "tweet_count": 2575
+        },
+        "url": "",
+        "username": "Yzmtsky6666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113564616781594624"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2113564626818584631",
+    "created_at": "2026-10-23T09:34:09.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:34:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113564626818584631"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/asq9HKtpgU",
+          "end": 168,
+          "expanded_url": "https://x.com/fcjdfb/status/2113564626818584631/photo/1",
+          "media_key": "3_2113564616781594624",
+          "start": 145,
+          "url": "https://t.co/asq9HKtpgU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113564626818584631",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113564616781594624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "维也纳爱乐一流但有瑕疵评价维也纳爱乐乐团这样的乐团确实有一种困境。按照一般一流团的标准已经是很富裕了,但这毕竟是维也纳爱乐,这么多伟大录音,现场,期望值高是不可避免的。上半场莫扎特不齐,特别是贝斯大提琴声部,滞后明显。一二提琴之间配合一般。下半场柴四,圆号瑕疵多,长笛略慌张,第一乐章反拍主题差点翻车。第二乐章再现部大提琴后半拍拨弦也进错了好像。作为一流团,声音平衡,音色,句法都有一流团的伟大传统。首席拉的很棒,索契耶夫是个很不错的指挥,音乐很有想法,不过好像不是很打动我,当然也有可能是执行的问题。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "维也纳爱乐一流但有瑕疵评价维也纳爱乐乐团这样的乐团确实有一种困境。按照一般一流团的标准已经是很富裕了,但这毕竟是维也纳爱乐,这么多伟大录音,现场,期望值高是不可避免的。上半场莫扎特不齐,特别是贝斯大提琴声部,滞后明显。一二提琴之间配合一般。下半场柴四,圆号瑕疵多,长笛略慌张,第一乐章反拍 https://t.co/asq9HKtpgU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2581,
+        "media_key": "3_2113564616781594624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTj0iEaAAAcIuN.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113564616781594624"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2113564626818584631",
+        "created_at": "2026-10-23T09:34:09.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:34:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113564626818584631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/asq9HKtpgU",
+              "end": 168,
+              "expanded_url": "https://x.com/fcjdfb/status/2113564626818584631/photo/1",
+              "media_key": "3_2113564616781594624",
+              "start": 145,
+              "url": "https://t.co/asq9HKtpgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113564626818584631",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113564616781594624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "维也纳爱乐一流但有瑕疵评价维也纳爱乐乐团这样的乐团确实有一种困境。按照一般一流团的标准已经是很富裕了,但这毕竟是维也纳爱乐,这么多伟大录音,现场,期望值高是不可避免的。上半场莫扎特不齐,特别是贝斯大提琴声部,滞后明显。一二提琴之间配合一般。下半场柴四,圆号瑕疵多,长笛略慌张,第一乐章反拍主题差点翻车。第二乐章再现部大提琴后半拍拨弦也进错了好像。作为一流团,声音平衡,音色,句法都有一流团的伟大传统。首席拉的很棒,索契耶夫是个很不错的指挥,音乐很有想法,不过好像不是很打动我,当然也有可能是执行的问题。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "维也纳爱乐一流但有瑕疵评价维也纳爱乐乐团这样的乐团确实有一种困境。按照一般一流团的标准已经是很富裕了,但这毕竟是维也纳爱乐,这么多伟大录音,现场,期望值高是不可避免的。上半场莫扎特不齐,特别是贝斯大提琴声部,滞后明显。一二提琴之间配合一般。下半场柴四,圆号瑕疵多,长笛略慌张,第一乐章反拍 https://t.co/asq9HKtpgU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2113564626818584631",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 56,
+          "like_count": 1577,
+          "listed_count": 0,
+          "media_count": 265,
+          "tweet_count": 2505
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

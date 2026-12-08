@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2120828852033528020",
+    "created_at": "2026-11-13T23:17:36.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T00:17:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121381999550357515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1990791143051964416",
+          "start": 0,
+          "username": "zhiyun1919810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121381999550357515",
+    "in_reply_to_user_id": "1990791143051964416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120828852033528020",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhiyun1919810 我知道是哪个b了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2120828852033528020",
+        "created_at": "2026-11-13T23:17:36.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T00:17:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121381999550357515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1990791143051964416",
+              "start": 0,
+              "username": "zhiyun1919810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121381999550357515",
+        "in_reply_to_user_id": "1990791143051964416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120828852033528020",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhiyun1919810 我知道是哪个b了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990791143051964416",
+        "conversation_id": "2120828852033528020",
+        "created_at": "2026-11-12T10:39:36.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:39:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120828852033528020"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120828852033528020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 14349,
+          "like_count": 18,
+          "quote_count": 5,
+          "reply_count": 36,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我不同意以下内容：\n\n1. 同性恋\n2. 用于性剥削的人口贩卖\n3. 女同性恋关系\n4. 男同性恋关系\n5. 双性恋\n6. 跨性别身份\n7. 性别重置\n8. 性别意识形态\n9. 同性婚姻\n10. 性别流动\n11. 对儿童的性剥削\n12. 婚外性行为\n13. 通奸\n14. 乱伦\n15. 兽交\n16.杀婴 \n17. 一夫多妻制"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121381999550357515",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 48,
+          "like_count": 1919,
+          "listed_count": 0,
+          "media_count": 361,
+          "tweet_count": 3293
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-18T14:36:24.000Z",
+        "description": "大号@zhi96886\n当前大号:@zhiYun114514\n/如果被影了或只读就用这个号/\n没事的话会用这个发发推，以大号为主\n目前还不知道如何解封原号😢\n历史爱好者/互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "zhi96886"
+              },
+              {
+                "end": 30,
+                "start": 17,
+                "username": "zhiYun114514"
+              }
+            ]
+          }
+        },
+        "id": "1990791143051964416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121303683753480393",
+        "name": "知云云",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990791143051964416/1787918716",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080154255609176064/93mZ8QdT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 469,
+          "like_count": 2085,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1205
+        },
+        "url": "",
+        "username": "zhiyun1919810",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

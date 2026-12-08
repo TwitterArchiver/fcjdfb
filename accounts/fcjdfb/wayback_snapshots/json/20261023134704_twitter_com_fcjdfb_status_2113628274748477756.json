@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2113628274748477756",
+    "created_at": "2026-10-23T13:47:04.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:47:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113628274748477756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fantuan_mtf/st…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/fantuan_mtf/status/2113505680569069675",
+          "start": 12,
+          "url": "https://t.co/cBEX98AMjm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113628274748477756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113505680569069675",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "交到这样的朋友的有福了 https://t.co/cBEX98AMjm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2113628274748477756",
+        "created_at": "2026-10-23T13:47:04.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:47:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113628274748477756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fantuan_mtf/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/fantuan_mtf/status/2113505680569069675",
+              "start": 12,
+              "url": "https://t.co/cBEX98AMjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113628274748477756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113505680569069675",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "交到这样的朋友的有福了 https://t.co/cBEX98AMjm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024129874894745600",
+        "conversation_id": "2113254366610366523",
+        "created_at": "2026-10-23T05:39:55.000Z",
+        "display_text_range": [
+          12,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:39:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113505680569069675"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1939394294294687744",
+              "start": 0,
+              "username": "fengxinovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113505680569069675",
+        "in_reply_to_user_id": "1939394294294687744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1968,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113254366610366523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fengxinovo 让他加SimplaX你挂个Tor SOCKS代理钓死他然后你用一个假地址或者假装去外地旅游发货然后看他查不查发货地然后去上门（发货地添某个半熟半不熟的朋友家）这样可以反向钓鱼还不会暴露因为那些朋友他们不会怀疑你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2113628274748477756",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 56,
+          "like_count": 1577,
+          "listed_count": 0,
+          "media_count": 266,
+          "tweet_count": 2510
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T14:32:34.000Z",
+        "description": "Buy Me an HRT\nxmr:4B6wjJUUVwyARsbMd174PN6ttc4LkBC2qarKDA881R1F3pEUMxcWx8Ta1FzAGvcoGPhE\nBTC\nOn-chain BTC:bc1qdgfj0rm0tguna4nk36lxmeq45h59hscusrthk2",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "…7srrg4ud3b3fm6wtigono5ii3ldw3qd.onion",
+                "end": 23,
+                "expanded_url": "http://lgbtqiadfu5epuzzc52vsmw657srrg4ud3b3fm6wtigono5ii3ldw3qd.onion/",
+                "start": 0,
+                "url": "https://t.co/wjsG7APgzZ"
+              }
+            ]
+          }
+        },
+        "id": "2024129874894745600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113623466746200319",
+        "name": "おにぎり🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2112880566630490246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024129874894745600/1789250214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105176291893026816/4bl66eg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 41,
+          "like_count": 2,
+          "listed_count": 2,
+          "media_count": 141,
+          "tweet_count": 763
+        },
+        "url": "https://t.co/wjsG7APgzZ",
+        "username": "fantuan_mtf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T18:43:33.000Z",
+        "description": "可以叫我小雅 阿雅 呆鸭 鸭鸭（买日雌找我）\n出厂日期：2009.06.14｜54kg 175cm上下｜HRT：2026.06.26\n不od｜不自残｜不鉴证｜性格温柔?(有时候可能觉得有点冷淡)\n爱好：吃甜食、玩游戏｜讨厌：海鲜\n最好的老婆：@Hoshika_Mahiyo\n最可爱的妹妹：@Kerosene233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 121,
+                "username": "Hoshika_Mahiyo"
+              },
+              {
+                "end": 156,
+                "start": 144,
+                "username": "Kerosene233"
+              }
+            ]
+          }
+        },
+        "id": "1939394294294687744",
+        "is_identity_verified": false,
+        "location": "1.0km",
+        "most_recent_tweet_id": "2113254366610366523",
+        "name": "黛雅不是呆鸭🍥",
+        "pinned_tweet_id": "2105934196703478096",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939394294294687744/1790756651",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105211947696496640/BeNtVbhn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 479,
+          "following_count": 227,
+          "like_count": 287,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 540
+        },
+        "url": "",
+        "username": "fengxinovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

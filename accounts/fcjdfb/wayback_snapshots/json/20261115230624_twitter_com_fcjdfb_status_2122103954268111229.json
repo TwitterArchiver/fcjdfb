@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121940807418781745",
+    "created_at": "2026-11-15T23:06:24.000Z",
+    "display_text_range": [
+      28,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T00:06:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122103954268111229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1758876738652942336",
+          "start": 0,
+          "username": "Felicia1337"
+        },
+        {
+          "end": 27,
+          "id": "1938537315586244608",
+          "start": 13,
+          "username": "ruoruoruoMing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122103954268111229",
+    "in_reply_to_user_id": "1758876738652942336",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122103668615032890",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Felicia1337 @ruoruoruoMing 让我来电电"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2122103668615032890].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2122103668615032890",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2122103668615032890"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121940807418781745",
+        "created_at": "2026-11-15T23:06:24.000Z",
+        "display_text_range": [
+          28,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T00:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122103954268111229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758876738652942336",
+              "start": 0,
+              "username": "Felicia1337"
+            },
+            {
+              "end": 27,
+              "id": "1938537315586244608",
+              "start": 13,
+              "username": "ruoruoruoMing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122103954268111229",
+        "in_reply_to_user_id": "1758876738652942336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122103668615032890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Felicia1337 @ruoruoruoMing 让我来电电"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122103954268111229",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 49,
+          "like_count": 1968,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 3371
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-17T15:31:21.000Z",
+        "description": "你知道吗？我没人要哦\n@Bxpctsy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "Bxpctsy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "user.qzone.qq.com/2917469595",
+                "end": 23,
+                "expanded_url": "http://user.qzone.qq.com/2917469595",
+                "start": 0,
+                "url": "https://t.co/pLIeFff3vn"
+              }
+            ]
+          }
+        },
+        "id": "1758876738652942336",
+        "is_identity_verified": false,
+        "location": "PEKING",
+        "most_recent_tweet_id": "2120748626083463627",
+        "name": "AEL282",
+        "pinned_tweet_id": "2109635082948681781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758876738652942336/1793751962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120165196706742272/Z6FjdBHU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1515,
+          "following_count": 1022,
+          "like_count": 98755,
+          "listed_count": 3,
+          "media_count": 386,
+          "tweet_count": 2903
+        },
+        "url": "https://t.co/pLIeFff3vn",
+        "username": "Felicia1337",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-27T09:58:21.000Z",
+        "description": "GDUT大一|INFP|十分社恐|交通迷|F1梅奔+法拉利粉|音游|天际线\nmtx?|🏳️‍⚧️友跨|含糖🍥\n互fo喵\n另一个号@feng_sulfone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 64,
+                "username": "feng_sulfone"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo_ming",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo_ming",
+                "start": 0,
+                "url": "https://t.co/1YBPxsvHb8"
+              }
+            ]
+          }
+        },
+        "id": "1938537315586244608",
+        "is_identity_verified": false,
+        "location": "广州/天津",
+        "most_recent_tweet_id": "2121987742901174720",
+        "name": "ruo_Ming",
+        "pinned_tweet_id": "2120126032816882031",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938537315586244608/1772355120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027423783368511488/BkyHZST5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1314,
+          "following_count": 1302,
+          "like_count": 11254,
+          "listed_count": 0,
+          "media_count": 290,
+          "tweet_count": 3272
+        },
+        "url": "https://t.co/1YBPxsvHb8",
+        "username": "ruoruoruoMing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

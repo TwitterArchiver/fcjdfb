@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119552088321700163",
+    "created_at": "2026-11-08T22:06:11.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T23:06:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119552088321700163"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "https://github.com/HiBluey/Fuck-sRGB, 视频播放量 5486、弹幕量 0、点赞数 135、投硬币枚数 47、收藏人数 224、转发人数 15, 视频作者 小兔皮普, 作者简介 追求信息的无损传递是人类之本能，相关视频：遥遥领先！SDR→HDR亮度竟能精确到尼特，别再迷信游戏原生HDR！这套组合拳，才是提升PC游戏HDR体验的正确玩法，什么你跟我说DLSS5 有 Lora了?，【DLSS5】真不烧卡！燕云V6.5性能坐飞机，功耗直降100W！，干翻苹果？win11色彩管理系统级校准体验，惊了！新格式zstd羊蹄山，秒进、秒开地图！，BL616 3.22H 固件 一键升级包 + OTA在线升级(十秒刷固件），你花大价钱买的高端 HDR 显示器，终于有用了，Windows正确开启 HDR 解决屏幕发白发灰问题。，Win11 27H2 开始推送：全新内核，内存占用降 18.7%，续航多 42 分钟，1% Low帧明显降低",
+          "display_url": "bilibili.com/video/BV1JBW76…",
+          "end": 45,
+          "expanded_url": "https://www.bilibili.com/video/BV1JBW76CEHU/?share_source=copy_web&vd_source=940869b21314f1b8e37bccb048e5e177",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2119552095015837696/stSpwDRO?format=jpg&name=orig",
+              "width": 1121
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2119552095015837696/stSpwDRO?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 22,
+          "status": 200,
+          "title": "Windows HDR发灰可以被根治了_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV1JBW76CEHU/?share_source=copy_web&vd_source=940869b21314f1b8e37bccb048e5e177",
+          "url": "https://t.co/GOBhLMmdet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119552088321700163",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "【Windows HDR发灰可以被根治了】 https://t.co/GOBhLMmdet"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119552088321700163",
+        "created_at": "2026-11-08T22:06:11.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T23:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119552088321700163"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "https://github.com/HiBluey/Fuck-sRGB, 视频播放量 5486、弹幕量 0、点赞数 135、投硬币枚数 47、收藏人数 224、转发人数 15, 视频作者 小兔皮普, 作者简介 追求信息的无损传递是人类之本能，相关视频：遥遥领先！SDR→HDR亮度竟能精确到尼特，别再迷信游戏原生HDR！这套组合拳，才是提升PC游戏HDR体验的正确玩法，什么你跟我说DLSS5 有 Lora了?，【DLSS5】真不烧卡！燕云V6.5性能坐飞机，功耗直降100W！，干翻苹果？win11色彩管理系统级校准体验，惊了！新格式zstd羊蹄山，秒进、秒开地图！，BL616 3.22H 固件 一键升级包 + OTA在线升级(十秒刷固件），你花大价钱买的高端 HDR 显示器，终于有用了，Windows正确开启 HDR 解决屏幕发白发灰问题。，Win11 27H2 开始推送：全新内核，内存占用降 18.7%，续航多 42 分钟，1% Low帧明显降低",
+              "display_url": "bilibili.com/video/BV1JBW76…",
+              "end": 45,
+              "expanded_url": "https://www.bilibili.com/video/BV1JBW76CEHU/?share_source=copy_web&vd_source=940869b21314f1b8e37bccb048e5e177",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119552095015837696/stSpwDRO?format=jpg&name=orig",
+                  "width": 1121
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119552095015837696/stSpwDRO?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 22,
+              "status": 200,
+              "title": "Windows HDR发灰可以被根治了_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1JBW76CEHU/?share_source=copy_web&vd_source=940869b21314f1b8e37bccb048e5e177",
+              "url": "https://t.co/GOBhLMmdet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119552088321700163",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【Windows HDR发灰可以被根治了】 https://t.co/GOBhLMmdet"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119552088321700163",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 48,
+          "like_count": 1814,
+          "listed_count": 0,
+          "media_count": 340,
+          "tweet_count": 3092
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

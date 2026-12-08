@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112372271587495936",
+        "3_2112372279065870336"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2112372285932015927",
+    "created_at": "2026-10-20T02:36:13.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T03:36:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112372285932015927"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/s5dCBRui4z",
+          "end": 103,
+          "expanded_url": "https://x.com/fcjdfb/status/2112372285932015927/photo/1",
+          "media_key": "3_2112372271587495936",
+          "start": 80,
+          "url": "https://t.co/s5dCBRui4z"
+        },
+        {
+          "display_url": "pic.x.com/s5dCBRui4z",
+          "end": 103,
+          "expanded_url": "https://x.com/fcjdfb/status/2112372285932015927/photo/1",
+          "media_key": "3_2112372279065870336",
+          "start": 80,
+          "url": "https://t.co/s5dCBRui4z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112372285932015927",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112372271587495936"
+      },
+      {
+        "media_key": "3_2112372279065870336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "别说，这个便民找药还是挺好用的\n我终于知道哪里有哌甲酯了，关键是医院离我不远。我怎么没想到呢 哈哈哈哈哈哈\n还有这个雌二醇最低16块钱售价都能查到，我要进货了 https://t.co/s5dCBRui4z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2112372271587495936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCnY6FbkAAV_l0.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2112372279065870336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCnZV8agAAjpoq.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112372271587495936",
+            "3_2112372279065870336"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2112372285932015927",
+        "created_at": "2026-10-20T02:36:13.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112372285932015927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s5dCBRui4z",
+              "end": 103,
+              "expanded_url": "https://x.com/fcjdfb/status/2112372285932015927/photo/1",
+              "media_key": "3_2112372271587495936",
+              "start": 80,
+              "url": "https://t.co/s5dCBRui4z"
+            },
+            {
+              "display_url": "pic.x.com/s5dCBRui4z",
+              "end": 103,
+              "expanded_url": "https://x.com/fcjdfb/status/2112372285932015927/photo/1",
+              "media_key": "3_2112372279065870336",
+              "start": 80,
+              "url": "https://t.co/s5dCBRui4z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112372285932015927",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112372271587495936"
+          },
+          {
+            "media_key": "3_2112372279065870336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "别说，这个便民找药还是挺好用的\n我终于知道哪里有哌甲酯了，关键是医院离我不远。我怎么没想到呢 哈哈哈哈哈哈\n还有这个雌二醇最低16块钱售价都能查到，我要进货了 https://t.co/s5dCBRui4z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2112372285932015927",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 388,
+          "following_count": 57,
+          "like_count": 1558,
+          "listed_count": 0,
+          "media_count": 245,
+          "tweet_count": 2377
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

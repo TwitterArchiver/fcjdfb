@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124613185202471040",
+    "created_at": "2026-11-22T21:17:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T22:17:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124613185202471040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1821070140487954432",
+          "start": 3,
+          "username": "roroko99"
+        },
+        {
+          "end": 26,
+          "id": "1295993948926746625",
+          "start": 14,
+          "username": "Sunset_mite"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124613185202471040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124462585902964760",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @roroko99: @Sunset_mite 人家要是真跑美国了傻逼们又不乐意了……现在已经一堆人想办法通过论证kimi本身就是骗钱炒作公司来证明骂她的合理性了🥱哪怕是最讨厌网戒学校的笔电男大，面对里面关着跨性别的时候，也会说「这就不奇怪了，跨➗早该栓栓了」。看见女装男…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124613185202471040",
+        "created_at": "2026-11-22T21:17:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124613185202471040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1821070140487954432",
+              "start": 3,
+              "username": "roroko99"
+            },
+            {
+              "end": 26,
+              "id": "1295993948926746625",
+              "start": 14,
+              "username": "Sunset_mite"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124613185202471040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124462585902964760",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @roroko99: @Sunset_mite 人家要是真跑美国了傻逼们又不乐意了……现在已经一堆人想办法通过论证kimi本身就是骗钱炒作公司来证明骂她的合理性了🥱哪怕是最讨厌网戒学校的笔电男大，面对里面关着跨性别的时候，也会说「这就不奇怪了，跨➗早该栓栓了」。看见女装男…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1821070140487954432",
+        "conversation_id": "2124306390709862899",
+        "created_at": "2026-11-22T11:18:45.000Z",
+        "display_text_range": [
+          13,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:18:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124462585902964760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1295993948926746625",
+              "start": 0,
+              "username": "Sunset_mite"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124462585902964760",
+        "in_reply_to_user_id": "1295993948926746625",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1094,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124306390709862899",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sunset_mite 人家要是真跑美国了傻逼们又不乐意了……现在已经一堆人想办法通过论证kimi本身就是骗钱炒作公司来证明骂她的合理性了🥱哪怕是最讨厌网戒学校的笔电男大，面对里面关着跨性别的时候，也会说「这就不奇怪了，跨➗早该栓栓了」。看见女装男会兴奋骚扰但是真看见跨就该骂了。不对国内互联网环境抱任何期待"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124613185202471040",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 52,
+          "like_count": 2092,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3554
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T06:25:44.000Z",
+        "description": "◂Ⓘ▸ them。07。\nSerin或者阿九。\n中/日ok。\n并非纯良。负能量警告⚠️碎碎念💧\n我很好相处但是不要跳脸惹我^^\n如果你会辩论我可以和你对线，但是没逻辑的垃圾话就别浪费我时间了^^\n昵称来自很喜欢的一本小说📚\n上锁的账号发评论看不见。\n里号@rororo761",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 137,
+                "start": 127,
+                "username": "rororo761"
+              }
+            ]
+          }
+        },
+        "id": "1821070140487954432",
+        "is_identity_verified": false,
+        "location": "幻想鄉",
+        "most_recent_tweet_id": "2124512318256243196",
+        "name": "上野川凛",
+        "pinned_tweet_id": "2037917733145444589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821070140487954432/1786982736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095417094661877760/BQ9F-9QQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 755,
+          "like_count": 21319,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "roroko99",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-19T08:00:23.000Z",
+        "description": "话少，不怎么上推||持证上岗🏳️‍⚧️||愿各位都能被温柔以待",
+        "id": "1295993948926746625",
+        "is_identity_verified": false,
+        "location": "在你的心里*wink*",
+        "most_recent_tweet_id": "2124449205192479034",
+        "name": "mite一枚",
+        "pinned_tweet_id": "1462582603190390792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1295993948926746625/1607254943",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1352198153663963138/kmspuHGq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1948,
+          "following_count": 655,
+          "like_count": 2297,
+          "listed_count": 4,
+          "media_count": 180,
+          "tweet_count": 2349
+        },
+        "url": "",
+        "username": "Sunset_mite",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

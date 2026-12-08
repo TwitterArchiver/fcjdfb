@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124446542103007415",
+    "created_at": "2026-11-22T20:40:10.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T21:40:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124603868764123414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 23,
+          "expanded_url": "https://x.com/fcjdfb/status/2124590421817065690",
+          "start": 0,
+          "url": "https://t.co/3UtihnEGIP"
+        },
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2124590421817065690",
+          "start": 24,
+          "url": "https://t.co/UXZh9DVU8r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124603868764123414",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124590421817065690",
+        "type": "quoted"
+      },
+      {
+        "id": "2124446542103007415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/3UtihnEGIP https://t.co/UXZh9DVU8r"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 902,
+        "media_key": "3_2124446507806146560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuM19IawAAB6dd.jpg",
+        "width": 1172
+      },
+      {
+        "height": 2131,
+        "media_key": "3_2124446516404494336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuM2dKbIAAjmFu.jpg",
+        "width": 1215
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2124446524667228160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuM278acAAKFXX.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2050,
+        "media_key": "3_2124446532846100480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuM3aaaIAAGioM.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124446542103007415",
+        "created_at": "2026-11-22T20:40:10.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:40:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124603868764123414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 23,
+              "expanded_url": "https://x.com/fcjdfb/status/2124590421817065690",
+              "start": 0,
+              "url": "https://t.co/3UtihnEGIP"
+            },
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2124590421817065690",
+              "start": 24,
+              "url": "https://t.co/UXZh9DVU8r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124603868764123414",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124590421817065690",
+            "type": "quoted"
+          },
+          {
+            "id": "2124446542103007415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/3UtihnEGIP https://t.co/UXZh9DVU8r"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124446507806146560",
+            "3_2124446516404494336",
+            "3_2124446524667228160",
+            "3_2124446532846100480"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124446542103007415",
+        "created_at": "2026-11-22T10:15:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124446542103007415"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SwGfQBJDbE",
+              "end": 31,
+              "expanded_url": "https://x.com/fcjdfb/status/2124446542103007415/photo/1",
+              "media_key": "3_2124446507806146560",
+              "start": 8,
+              "url": "https://t.co/SwGfQBJDbE"
+            },
+            {
+              "display_url": "pic.x.com/SwGfQBJDbE",
+              "end": 31,
+              "expanded_url": "https://x.com/fcjdfb/status/2124446542103007415/photo/2",
+              "media_key": "3_2124446516404494336",
+              "start": 8,
+              "url": "https://t.co/SwGfQBJDbE"
+            },
+            {
+              "display_url": "pic.x.com/SwGfQBJDbE",
+              "end": 31,
+              "expanded_url": "https://x.com/fcjdfb/status/2124446542103007415/photo/3",
+              "media_key": "3_2124446524667228160",
+              "start": 8,
+              "url": "https://t.co/SwGfQBJDbE"
+            },
+            {
+              "display_url": "pic.x.com/SwGfQBJDbE",
+              "end": 31,
+              "expanded_url": "https://x.com/fcjdfb/status/2124446542103007415/photo/4",
+              "media_key": "3_2124446532846100480",
+              "start": 8,
+              "url": "https://t.co/SwGfQBJDbE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124446542103007415",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124446507806146560"
+          },
+          {
+            "media_key": "3_2124446516404494336"
+          },
+          {
+            "media_key": "3_2124446524667228160"
+          },
+          {
+            "media_key": "3_2124446532846100480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 29683,
+          "like_count": 249,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "出圈如出葬😭😭 https://t.co/SwGfQBJDbE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124590421817065690",
+        "created_at": "2026-11-22T19:46:44.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:46:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124590421817065690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124590421817065690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我说笔电男大能不能滚出推啊\n每次想有一群上一个全球广泛社媒就为「裤裆」和平常看不到的什么就想笑啊\n不花10万块做srs就不配得到社会正式认可是吗 脱产拿家一两千一月啥也不劳动嗯打游戏啥都不干手里过一万了吗\n这个时候又说跨是小众不了解无罪了，一边在正经性少数下评头论足一边去舔大多靠性癖缺爱的所谓「男娘」「女装大佬」是吗\n这个时候这类群体又不小众了？还是小头知道了解啥啊\n你笔电最可能归宿就是大专「学」啥也不学嗯玩出去找一个跟志愿完全不匹配的无聊工作拿着几千几年才有一笔毫无负担可以拿去耍用的「十万」\n到最后成中登上一些吃瓜群继续对跨性少数评头论足 能不能找到愿意跟你相爱终生的对象都不好说😁"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 311,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我说笔电男大能不能滚出推啊\n每次想有一群上一个全球广泛社媒就为「裤裆」和平常看不到的什么就想笑啊\n不花10万块做srs就不配得到社会正式认可是吗 脱产拿家一两千一月啥也不劳动嗯打游戏啥都不干手里过一万了吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124603868764123414",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 850,
+          "following_count": 52,
+          "like_count": 2090,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3548
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

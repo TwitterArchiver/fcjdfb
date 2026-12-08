@@ -1,0 +1,112 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2116343328237404607",
+    "created_at": "2026-10-31T01:35:43.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T02:35:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116343328237404607"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116343328237404607",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "杨女士这事我很难说咋看\n一方面别人也不是想设门槛不是\n主要还是国内这情况医院也怕闹\n别人赵博医生人也还不错\n\n但这技术也确实别人独有的，你跟别人闹别人不想跟你做也是有可能的不是\n有点两败俱伤了\n\n我觉得医院做做样子让被人闹就顺着取消其实挺好\n这样被家里阻拦的患者也能做\n医院也能说不是不设限\n可惜医保的不会管这些了你给我儿子做了就是那个"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "杨女士这事我很难说咋看\n一方面别人也不是想设门槛不是\n主要还是国内这情况医院也怕闹\n别人赵博医生人也还不错\n\n但这技术也确实别人独有的，你跟别人闹别人不想跟你做也是有可能的不是\n有点两败俱伤了\n\n我觉得医院做做样子让被人闹就顺着取消其实挺好\n这样被家里阻拦的患者也能做\n医院也能说不是不设限"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2116343328237404607",
+        "created_at": "2026-10-31T01:35:43.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116343328237404607"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116343328237404607",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "杨女士这事我很难说咋看\n一方面别人也不是想设门槛不是\n主要还是国内这情况医院也怕闹\n别人赵博医生人也还不错\n\n但这技术也确实别人独有的，你跟别人闹别人不想跟你做也是有可能的不是\n有点两败俱伤了\n\n我觉得医院做做样子让被人闹就顺着取消其实挺好\n这样被家里阻拦的患者也能做\n医院也能说不是不设限\n可惜医保的不会管这些了你给我儿子做了就是那个"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "杨女士这事我很难说咋看\n一方面别人也不是想设门槛不是\n主要还是国内这情况医院也怕闹\n别人赵博医生人也还不错\n\n但这技术也确实别人独有的，你跟别人闹别人不想跟你做也是有可能的不是\n有点两败俱伤了\n\n我觉得医院做做样子让被人闹就顺着取消其实挺好\n这样被家里阻拦的患者也能做\n医院也能说不是不设限"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2116343328237404607",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 433,
+          "following_count": 57,
+          "like_count": 1600,
+          "listed_count": 0,
+          "media_count": 296,
+          "tweet_count": 2723
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

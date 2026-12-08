@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117334196037529600"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117334202538742081",
+    "created_at": "2026-11-02T19:13:06.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T20:13:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117334202538742081"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ls7588NrLH",
+          "end": 77,
+          "expanded_url": "https://x.com/fcjdfb/status/2117334202538742081/photo/1",
+          "media_key": "3_2117334196037529600",
+          "start": 54,
+          "url": "https://t.co/ls7588NrLH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117334202538742081",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117334196037529600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "所以你们怎么取关我了...\n我看了下4天前我就直播玩了游戏也没干啥啊。🥲所以你们能不能跟我说说都是什么问题 https://t.co/ls7588NrLH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 630,
+        "media_key": "3_2117334196037529600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJIO7GasAAMkiU.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117334196037529600"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117334202538742081",
+        "created_at": "2026-11-02T19:13:06.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:13:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117334202538742081"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ls7588NrLH",
+              "end": 77,
+              "expanded_url": "https://x.com/fcjdfb/status/2117334202538742081/photo/1",
+              "media_key": "3_2117334196037529600",
+              "start": 54,
+              "url": "https://t.co/ls7588NrLH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117334202538742081",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117334196037529600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "所以你们怎么取关我了...\n我看了下4天前我就直播玩了游戏也没干啥啊。🥲所以你们能不能跟我说说都是什么问题 https://t.co/ls7588NrLH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117334202538742081",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 57,
+          "like_count": 1618,
+          "listed_count": 0,
+          "media_count": 307,
+          "tweet_count": 2785
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

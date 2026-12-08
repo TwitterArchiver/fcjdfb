@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117689283838628060",
+    "created_at": "2026-11-03T18:44:04.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T19:44:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117689283838628060"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nanami_mua/sta…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/nanami_mua/status/2117491070758244802",
+          "start": 19,
+          "url": "https://t.co/b8vtayDFGj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117689283838628060",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117491070758244802",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我为了看前因后果自负去看了好几个贴子 https://t.co/b8vtayDFGj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117689283838628060",
+        "created_at": "2026-11-03T18:44:04.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:44:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117689283838628060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nanami_mua/sta…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/nanami_mua/status/2117491070758244802",
+              "start": 19,
+              "url": "https://t.co/b8vtayDFGj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117689283838628060",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117491070758244802",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我为了看前因后果自负去看了好几个贴子 https://t.co/b8vtayDFGj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1360522586317348865",
+        "conversation_id": "2117491070758244802",
+        "created_at": "2026-11-03T05:36:27.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:36:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117491070758244802"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nanami_mua/sta…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/nanami_mua/status/2117490516690665482",
+              "start": 38,
+              "url": "https://t.co/5jA6m11fE5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117491070758244802",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 841,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117490516690665482",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "换言之我不接受顶着男性的身体享受着男性的第一性征却要求别人把ta当做女性的 https://t.co/5jA6m11fE5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117689283838628060",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 46,
+          "like_count": 1627,
+          "listed_count": 0,
+          "media_count": 313,
+          "tweet_count": 2811
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-13T09:34:08.000Z",
+        "description": "这里是帆 小幽灵喵～🩵🩷🤍MtX&Non-Binary(she/they)🍥HRT 2025.1.11/思觉失调💊/经常发癫/偶尔键政/互联网生物/好姐姐 @barutan8964 @Magpieneko/好朋友😺 @YuChengBuChiYu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 78,
+                "username": "barutan8964"
+              },
+              {
+                "end": 102,
+                "start": 91,
+                "username": "Magpieneko"
+              },
+              {
+                "end": 123,
+                "start": 108,
+                "username": "YuChengBuChiYu"
+              }
+            ]
+          }
+        },
+        "id": "1360522586317348865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117623439712510394",
+        "name": "Nanameow～",
+        "pinned_tweet_id": "2104863945928618103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360522586317348865/1764742642",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004949115835494400/OuSLocac_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1588,
+          "following_count": 546,
+          "like_count": 100819,
+          "listed_count": 8,
+          "media_count": 1032,
+          "tweet_count": 14441
+        },
+        "url": "",
+        "username": "nanami_mua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

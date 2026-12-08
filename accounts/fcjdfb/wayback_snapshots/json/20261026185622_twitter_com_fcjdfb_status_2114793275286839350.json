@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2114793275286839350",
+    "created_at": "2026-10-26T18:56:22.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T19:56:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114793275286839350"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "b23.tv/SKHxWYX",
+          "end": 76,
+          "expanded_url": "https://b23.tv/SKHxWYX",
+          "start": 53,
+          "status": 200,
+          "unwound_url": "https://www.bilibili.com/video/BV1f1nG6QECE/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=playlist.playlist-detail.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=1e1bfc1b-97da-4a95-a89a-46486fa2d024&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793040971&unique_k=SKHxWYX&up_id=17978684",
+          "url": "https://t.co/XeIB40dlu6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114793275286839350",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "推一下\n\n【两个跨性别，交换了一次人生经历。｜跨儿对谈（上）【白雨霏】我国学历性别变更第一人-哔哩哔哩】 https://t.co/XeIB40dlu6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2114793275286839350",
+        "created_at": "2026-10-26T18:56:22.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114793275286839350"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "b23.tv/SKHxWYX",
+              "end": 76,
+              "expanded_url": "https://b23.tv/SKHxWYX",
+              "start": 53,
+              "status": 200,
+              "unwound_url": "https://www.bilibili.com/video/BV1f1nG6QECE/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=playlist.playlist-detail.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=1e1bfc1b-97da-4a95-a89a-46486fa2d024&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793040971&unique_k=SKHxWYX&up_id=17978684",
+              "url": "https://t.co/XeIB40dlu6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114793275286839350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "推一下\n\n【两个跨性别，交换了一次人生经历。｜跨儿对谈（上）【白雨霏】我国学历性别变更第一人-哔哩哔哩】 https://t.co/XeIB40dlu6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2114793275286839350",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 425,
+          "following_count": 57,
+          "like_count": 1585,
+          "listed_count": 0,
+          "media_count": 285,
+          "tweet_count": 2627
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111988662317764609",
+        "3_2111988780110618624",
+        "3_2111989276493938688",
+        "3_2111989522552717312"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111989577661796423",
+    "created_at": "2026-10-19T01:15:28.000Z",
+    "display_text_range": [
+      0,
+      150
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T02:15:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111989577661796423"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/n0D1fLbCP5",
+          "end": 174,
+          "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+          "media_key": "3_2111988662317764609",
+          "start": 151,
+          "url": "https://t.co/n0D1fLbCP5"
+        },
+        {
+          "display_url": "pic.x.com/n0D1fLbCP5",
+          "end": 174,
+          "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+          "media_key": "3_2111988780110618624",
+          "start": 151,
+          "url": "https://t.co/n0D1fLbCP5"
+        },
+        {
+          "display_url": "pic.x.com/n0D1fLbCP5",
+          "end": 174,
+          "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+          "media_key": "3_2111989276493938688",
+          "start": 151,
+          "url": "https://t.co/n0D1fLbCP5"
+        },
+        {
+          "display_url": "pic.x.com/n0D1fLbCP5",
+          "end": 174,
+          "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+          "media_key": "3_2111989522552717312",
+          "start": 151,
+          "url": "https://t.co/n0D1fLbCP5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111989577661796423",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111988662317764609"
+      },
+      {
+        "media_key": "3_2111988780110618624"
+      },
+      {
+        "media_key": "3_2111989276493938688"
+      },
+      {
+        "media_key": "3_2111989522552717312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token 密度的文本流文件。来解决平常询问grok关于账号时面临数据量不全的问题\n\n同时可以混合其他来源：安装浏览器插件来抓取自己推文，收藏和点赞的帖子。以及粉丝关注列表。出于完整性考虑包括编辑和删除贴子（可以删除）\n\n支持将数据保存到云端后阅读器直接从云端获取数据并下载到本地，不需要本地保存依旧可以使用。可以填入自己的云端地址（目前仅支持github格式）   并且阅读器支持上传和更新仓库\n\n支持靠获取到的完整数据来生成推特朋友圈，解决常规搜索引擎抓取到的朋友圈生成数据量较近无法精准展示的问题 \n支持对全部数据的搜索，填入关键词或按日期 \n\n同时尤为重要一点，从互联网档案馆下载数据以及导出等均可以在阅读器内图形化界面完成。支持非联网选项下仅处理本地文件不进行网络\n\nai生成文本在不同数据量下区别对比    后半段特定制提示词由寻问grok给出测验提示词\n\n分析我的推文、个人资料和互动，并回答以下内容： 性别： 性取向： 年龄： 心理年龄： 爱好： 智商： 大五类人格： 形容我的形容词： 5 个最喜欢的事物： 5 个不喜欢的事物： 补充分析（尽量基于长期内容）： 内容主题的演变过程 情绪与焦虑的主要来源及变化 在社群中的发言风格与互动模式 是否存在明显矛盾或前后不一致的地方 对我当前阶段的客观评价（优点与潜在问题） （用中文）\n\n具体答复结果在文章末尾，考虑到观看过长\n\n扩展插件名称：X Tweet Local Backup 在edge和chorm扩展商店上架  \nRelease v2.2.0 · cjydfb/x-tweet-backup-reader\n\n其实我就是想给自己贴子保存以及询问ai做的，其他功能都是为了这顿醋包的这个饺子朋友圈数据收集"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token https://t.co/n0D1fLbCP5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2111988662317764609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9Kf6MaUAEH1NG.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2111988780110618624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9KmxAaoAAVQtT.jpg",
+        "width": 1216
+      },
+      {
+        "height": 1862,
+        "media_key": "3_2111989276493938688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9LDqLbAAAfqHt.jpg",
+        "width": 1680
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2111989522552717312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9LR-0aAAAhRkp.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111988662317764609",
+            "3_2111988780110618624",
+            "3_2111989276493938688",
+            "3_2111989522552717312"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111989577661796423",
+        "created_at": "2026-10-19T01:15:28.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111989577661796423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111988662317764609",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111988780110618624",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111989276493938688",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111989522552717312",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111989577661796423",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111988662317764609"
+          },
+          {
+            "media_key": "3_2111988780110618624"
+          },
+          {
+            "media_key": "3_2111989276493938688"
+          },
+          {
+            "media_key": "3_2111989522552717312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token 密度的文本流文件。来解决平常询问grok关于账号时面临数据量不全的问题\n\n同时可以混合其他来源：安装浏览器插件来抓取自己推文，收藏和点赞的帖子。以及粉丝关注列表。出于完整性考虑包括编辑和删除贴子（可以删除）\n\n支持将数据保存到云端后阅读器直接从云端获取数据并下载到本地，不需要本地保存依旧可以使用。可以填入自己的云端地址（目前仅支持github格式）   并且阅读器支持上传和更新仓库\n\n支持靠获取到的完整数据来生成推特朋友圈，解决常规搜索引擎抓取到的朋友圈生成数据量较近无法精准展示的问题 \n支持对全部数据的搜索，填入关键词或按日期 \n\n同时尤为重要一点，从互联网档案馆下载数据以及导出等均可以在阅读器内图形化界面完成。支持非联网选项下仅处理本地文件不进行网络\n\nai生成文本在不同数据量下区别对比    后半段特定制提示词由寻问grok给出测验提示词\n\n分析我的推文、个人资料和互动，并回答以下内容： 性别： 性取向： 年龄： 心理年龄： 爱好： 智商： 大五类人格： 形容我的形容词： 5 个最喜欢的事物： 5 个不喜欢的事物： 补充分析（尽量基于长期内容）： 内容主题的演变过程 情绪与焦虑的主要来源及变化 在社群中的发言风格与互动模式 是否存在明显矛盾或前后不一致的地方 对我当前阶段的客观评价（优点与潜在问题） （用中文）\n\n具体答复结果在文章末尾，考虑到观看过长\n\n扩展插件名称：X Tweet Local Backup 在edge和chorm扩展商店上架  \nRelease v2.2.0 · cjydfb/x-tweet-backup-reader\n\n其实我就是想给自己贴子保存以及询问ai做的，其他功能都是为了这顿醋包的这个饺子朋友圈数据收集"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token https://t.co/n0D1fLbCP5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111989577661796423",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 377,
+          "following_count": 57,
+          "like_count": 1554,
+          "listed_count": 0,
+          "media_count": 242,
+          "tweet_count": 2346
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

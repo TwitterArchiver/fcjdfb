@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107406731982819328",
+        "3_2107406740103077888",
+        "3_2107406747535343616",
+        "3_2107406755286360065"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107299452390375456",
+    "created_at": "2026-10-06T09:45:00.000Z",
+    "display_text_range": [
+      13,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:45:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107406761577877906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2051733383965704201",
+          "start": 0,
+          "username": "Lynra114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BWnrB8e5MO",
+          "end": 109,
+          "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+          "media_key": "3_2107406731982819328",
+          "start": 86,
+          "url": "https://t.co/BWnrB8e5MO"
+        },
+        {
+          "display_url": "pic.x.com/BWnrB8e5MO",
+          "end": 109,
+          "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+          "media_key": "3_2107406740103077888",
+          "start": 86,
+          "url": "https://t.co/BWnrB8e5MO"
+        },
+        {
+          "display_url": "pic.x.com/BWnrB8e5MO",
+          "end": 109,
+          "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+          "media_key": "3_2107406747535343616",
+          "start": 86,
+          "url": "https://t.co/BWnrB8e5MO"
+        },
+        {
+          "display_url": "pic.x.com/BWnrB8e5MO",
+          "end": 109,
+          "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+          "media_key": "3_2107406755286360065",
+          "start": 86,
+          "url": "https://t.co/BWnrB8e5MO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107406761577877906",
+    "in_reply_to_user_id": "2051733383965704201",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107406731982819328"
+      },
+      {
+        "media_key": "3_2107406740103077888"
+      },
+      {
+        "media_key": "3_2107406747535343616"
+      },
+      {
+        "media_key": "3_2107406755286360065"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107392745291878666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lynra114514 你录下来他们员工咋说外加明确拒办理由然后问一下员工号不就好了\n2022好像出了一个新内部文件限制1618办理，但貌似违反法律规定过不了银监那一关 https://t.co/BWnrB8e5MO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1707,
+        "media_key": "3_2107406731982819328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8DQdkaUAARjsC.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2107406740103077888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8DQ70boAAy-ur.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2107406747535343616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8DRXgbAAAAnXE.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2107406755286360065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8DR0YaIAEcvYq.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107406731982819328",
+            "3_2107406740103077888",
+            "3_2107406747535343616",
+            "3_2107406755286360065"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107299452390375456",
+        "created_at": "2026-10-06T09:45:00.000Z",
+        "display_text_range": [
+          13,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107406761577877906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2051733383965704201",
+              "start": 0,
+              "username": "Lynra114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BWnrB8e5MO",
+              "end": 109,
+              "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+              "media_key": "3_2107406731982819328",
+              "start": 86,
+              "url": "https://t.co/BWnrB8e5MO"
+            },
+            {
+              "display_url": "pic.x.com/BWnrB8e5MO",
+              "end": 109,
+              "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+              "media_key": "3_2107406740103077888",
+              "start": 86,
+              "url": "https://t.co/BWnrB8e5MO"
+            },
+            {
+              "display_url": "pic.x.com/BWnrB8e5MO",
+              "end": 109,
+              "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+              "media_key": "3_2107406747535343616",
+              "start": 86,
+              "url": "https://t.co/BWnrB8e5MO"
+            },
+            {
+              "display_url": "pic.x.com/BWnrB8e5MO",
+              "end": 109,
+              "expanded_url": "https://x.com/fcjdfb/status/2107406761577877906/photo/1",
+              "media_key": "3_2107406755286360065",
+              "start": 86,
+              "url": "https://t.co/BWnrB8e5MO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107406761577877906",
+        "in_reply_to_user_id": "2051733383965704201",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107406731982819328"
+          },
+          {
+            "media_key": "3_2107406740103077888"
+          },
+          {
+            "media_key": "3_2107406747535343616"
+          },
+          {
+            "media_key": "3_2107406755286360065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107392745291878666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lynra114514 你录下来他们员工咋说外加明确拒办理由然后问一下员工号不就好了\n2022好像出了一个新内部文件限制1618办理，但貌似违反法律规定过不了银监那一关 https://t.co/BWnrB8e5MO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2051733383965704201",
+        "conversation_id": "2107299452390375456",
+        "created_at": "2026-10-06T08:49:18.000Z",
+        "display_text_range": [
+          8,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T09:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107392745291878666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107392745291878666",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107377874822947244",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 是的。。。我也有看到社区出示证明顺利办理的，工行还和我说是民法典更新的，我还有看到硬刚成功的，但是就光六大行来说，员工态度是很差的，所以我宁愿办招行。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107406761577877906",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 70,
+          "like_count": 1207,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 1905
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-05T18:39:15.000Z",
+        "description": "小号 @Lynra123 ，这里是Zerna泽晟。是男生（真是吗（？，可以交朋友，友跨。｜银河璀璨夜未央，星河长明照心房｜QQ3885780218",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "Lynra123"
+              }
+            ]
+          }
+        },
+        "id": "2051733383965704201",
+        "is_identity_verified": false,
+        "location": "宜兴市图书馆",
+        "most_recent_tweet_id": "2107392745291878666",
+        "name": "Zerna泽晟",
+        "pinned_tweet_id": "2106379935946584122",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2051733383965704201/1778006987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106332533428547584/6kEv87wX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 359,
+          "like_count": 4140,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1005
+        },
+        "url": "",
+        "username": "Lynra114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

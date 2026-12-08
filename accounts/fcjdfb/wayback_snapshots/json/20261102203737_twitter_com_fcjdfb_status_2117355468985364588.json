@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117228901516853605",
+    "created_at": "2026-11-02T20:37:37.000Z",
+    "display_text_range": [
+      16,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T21:37:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117355468985364588"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1529658600649539584",
+          "start": 0,
+          "username": "DrSunan2022422"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117355468985364588",
+    "in_reply_to_user_id": "1529658600649539584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117339354331009368",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DrSunan2022422 因为我rls\n不宁腿综合征膝盖内无明状痒这样\n所以我需要加巴喷丁和普瑞治疗\n普瑞药效可以比较及时\n加巴设计的给药峰值要几小时后\n所以我突然有情况的情况下必须来点普瑞\n然后被恶心到了\n还不像他们od的可以换药o\n我都不可以"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117228901516853605",
+        "created_at": "2026-11-02T20:37:37.000Z",
+        "display_text_range": [
+          16,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:37:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117355468985364588"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1529658600649539584",
+              "start": 0,
+              "username": "DrSunan2022422"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117355468985364588",
+        "in_reply_to_user_id": "1529658600649539584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117339354331009368",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DrSunan2022422 因为我rls\n不宁腿综合征膝盖内无明状痒这样\n所以我需要加巴喷丁和普瑞治疗\n普瑞药效可以比较及时\n加巴设计的给药峰值要几小时后\n所以我突然有情况的情况下必须来点普瑞\n然后被恶心到了\n还不像他们od的可以换药o\n我都不可以"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1529658600649539584",
+        "conversation_id": "2117228901516853605",
+        "created_at": "2026-11-02T19:33:34.000Z",
+        "display_text_range": [
+          8,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:33:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117339354331009368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117339354331009368",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117228901516853605",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 此为何意啊宝宝😨😇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117355468985364588",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 48,
+          "like_count": 1623,
+          "listed_count": 0,
+          "media_count": 307,
+          "tweet_count": 2792
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-26T03:00:24.000Z",
+        "description": "现役已过期jk/土豆地雷系/喜欢油豆腐的赛博狐狸 | 要素过多啥都能聊 | 似乎是女同（纯种ppl？| 日语英语学习中 |睿智的P社玩家｜看到有趣的人会回关｜最闹麻的主任@CnDiode｜里号@DrSunan_SCP 只过熟人，会发日常照",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 85,
+                "username": "CnDiode"
+              },
+              {
+                "end": 108,
+                "start": 96,
+                "username": "DrSunan_SCP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4UuaJG8eYodjO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4UuaJG8eYodjOTRl",
+                "start": 0,
+                "url": "https://t.co/chVB6fcrGa"
+              }
+            ]
+          }
+        },
+        "id": "1529658600649539584",
+        "is_identity_verified": false,
+        "location": "SCP基金会中国分部34号站点",
+        "most_recent_tweet_id": "2117339354331009368",
+        "name": "SCP-Dr.Sunan🐾",
+        "pinned_tweet_id": "1977929373727834336",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529658600649539584/1657876570",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1530385867826556928/p_rx1WWI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3892,
+          "following_count": 1077,
+          "like_count": 70530,
+          "listed_count": 12,
+          "media_count": 383,
+          "tweet_count": 7540
+        },
+        "url": "https://t.co/chVB6fcrGa",
+        "username": "DrSunan2022422",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

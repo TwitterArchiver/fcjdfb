@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124540413436719116",
+    "created_at": "2026-11-22T21:32:12.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T22:32:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124616964069118358"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2044319134326964224",
+          "start": 0,
+          "username": "Axeria8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124616964069118358",
+    "in_reply_to_user_id": "2044319134326964224",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124540413436719116",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Axeria8964 🤣"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124540413436719116",
+        "created_at": "2026-11-22T21:32:12.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124616964069118358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2044319134326964224",
+              "start": 0,
+              "username": "Axeria8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124616964069118358",
+        "in_reply_to_user_id": "2044319134326964224",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124540413436719116",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Axeria8964 🤣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044319134326964224",
+        "conversation_id": "2124540413436719116",
+        "created_at": "2026-11-22T16:28:01.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:28:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124540413436719116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/axeria8964/sta…",
+              "end": 94,
+              "expanded_url": "https://twitter.com/axeria8964/status/2124539904374018546",
+              "start": 71,
+              "url": "https://t.co/TfRNFSrTdf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124540413436719116",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1653,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124539904374018546",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "这又回到那个经典笑话了：\n\nQ：“我支持香港人六大诉求！”\nA：“你是个港独！汉奸！”\nQ：“戳啦，这怎么港独了”\nA：“六大诉求是什么？” https://t.co/TfRNFSrTdf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124616964069118358",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 52,
+          "like_count": 2095,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3559
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T07:37:25.000Z",
+        "description": "“全ては一つの幸福に集約された。今日という日は人類が真の幸福へ舵を切った輝かしい歴史の転換である”\n\n小号@xldmtx\n儿子@tw1lighting",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 53,
+                "username": "xldmtx"
+              },
+              {
+                "end": 75,
+                "start": 63,
+                "username": "tw1lighting"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/pYdrb2uDT",
+                "end": 23,
+                "expanded_url": "https://discord.gg/pYdrb2uDT",
+                "start": 0,
+                "url": "https://t.co/cRxTMrV2xU"
+              }
+            ]
+          }
+        },
+        "id": "2044319134326964224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124541837298040890",
+        "name": "翎",
+        "pinned_tweet_id": "2116148266970788181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044319134326964224/1793337361",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124178583509954560/isqilCIB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 641,
+          "following_count": 583,
+          "like_count": 42115,
+          "listed_count": 5,
+          "media_count": 790,
+          "tweet_count": 5853
+        },
+        "url": "https://t.co/cRxTMrV2xU",
+        "username": "Axeria8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

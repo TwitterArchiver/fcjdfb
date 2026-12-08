@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119788283886817471",
+    "created_at": "2026-11-10T01:49:31.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T02:49:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119970679336661301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2055478292732694528",
+          "start": 0,
+          "username": "cyeezzzhfx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119970679336661301",
+    "in_reply_to_user_id": "2055478292732694528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119788283886817471",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cyeezzzhfx 干回十年前了给我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119788283886817471",
+        "created_at": "2026-11-10T01:49:31.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:49:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119970679336661301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2055478292732694528",
+              "start": 0,
+              "username": "cyeezzzhfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119970679336661301",
+        "in_reply_to_user_id": "2055478292732694528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119788283886817471",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cyeezzzhfx 干回十年前了给我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055478292732694528",
+        "conversation_id": "2119788283886817471",
+        "created_at": "2026-11-09T13:44:45.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:44:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119788283886817471"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119788283886817471",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "聊聊男娘文化，以及这些称谓背后的含义。\n\n很多人分不清男娘、伪娘、女装大佬、CD和TS，其实它们并不完全是一回事。\n\n伪娘更多活跃于ACG二次元文化，常用来形容女性化的男性角色；男娘则更多出现在现实网络社群中，强调男性的女性化表达。\n\nCD侧重异性装扮，而TS通常涉及跨性别身份。它们背后涉及不同的文化语境，也不能简单混为一谈。\n\n还有一个重要区别：生理性别、性别表达和性别认同是不同概念。喜欢女性化打扮，不代表一定想改变自己的性别。\n\n我认为，男娘文化不应该只被当成一种外貌标签。它也反映了审美多样性，以及人们对传统性别刻板印象的突破。\n\n穿什么、怎样表达自己，应该由自己决定，而不是由社会规定。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 4095,
+          "like_count": 68,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "聊聊男娘文化，以及这些称谓背后的含义。\n\n很多人分不清男娘、伪娘、女装大佬、CD和TS，其实它们并不完全是一回事。\n\n伪娘更多活跃于ACG二次元文化，常用来形容女性化的男性角色；男娘则更多出现在现实网络社群中，强调男性的女性化表达。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119970679336661301",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 49,
+          "like_count": 1845,
+          "listed_count": 0,
+          "media_count": 351,
+          "tweet_count": 3201
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T02:40:31.000Z",
+        "description": "🐱 10后不知名高中生 INTJ半个心理医生/精神心理安慰\n📚 偷偷升级英语｜🤖 探索AI｜📈 金融新手村\n不做大佬，先做自己的主角喵！",
+        "id": "2055478292732694528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119967373637923029",
+        "name": "Silas Ye🍥",
+        "pinned_tweet_id": "2119118807826636842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055478292732694528/1785222360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107084608022171648/qzM7R3wk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5908,
+          "following_count": 6238,
+          "like_count": 24360,
+          "listed_count": 4,
+          "media_count": 170,
+          "tweet_count": 19515
+        },
+        "url": "",
+        "username": "cyeezzzhfx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

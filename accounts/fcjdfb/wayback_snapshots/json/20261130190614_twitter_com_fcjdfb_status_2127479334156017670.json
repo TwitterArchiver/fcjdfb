@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2127479334156017670",
+    "created_at": "2026-11-30T19:06:14.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:06:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127479334156017670"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 33,
+          "id": "1720665183188922368",
+          "start": 28,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/E1ysium__/stat…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/E1ysium__/status/2127368438847025555",
+          "start": 34,
+          "url": "https://t.co/mE66oOfSY4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127479334156017670",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127368438847025555",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "据我的所有推文, 从1到100, 我的男娘指数是多少?\n@grok https://t.co/mE66oOfSY4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2127479334156017670",
+        "created_at": "2026-11-30T19:06:14.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:06:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127479334156017670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1720665183188922368",
+              "start": 28,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/E1ysium__/stat…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/E1ysium__/status/2127368438847025555",
+              "start": 34,
+              "url": "https://t.co/mE66oOfSY4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127479334156017670",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127368438847025555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "据我的所有推文, 从1到100, 我的男娘指数是多少?\n@grok https://t.co/mE66oOfSY4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1893109107034574848",
+        "conversation_id": "2127368438847025555",
+        "created_at": "2026-11-30T11:45:35.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:45:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127368438847025555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1720665183188922368",
+              "start": 28,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/kisaragi_momoe…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/kisaragi_momoe/status/2127085389966082305",
+              "start": 34,
+              "url": "https://t.co/aJ7oMXmBIE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127368438847025555",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 88,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127085389966082305",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "据我的所有推文, 从1到100, 我的男娘指数是多少?\n@grok https://t.co/aJ7oMXmBIE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2127479334156017670",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 52,
+          "like_count": 2232,
+          "listed_count": 0,
+          "media_count": 422,
+          "tweet_count": 3702
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T01:22:49.000Z",
+        "description": "高中生/萌新kiger/mc/sensei\n简/繁/Eng\n有什么烦心事欢迎找我倾诉\n欢迎互fo聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kewen.moe",
+                "end": 23,
+                "expanded_url": "http://kewen.moe",
+                "start": 0,
+                "url": "https://t.co/kkQMQI6voL"
+              }
+            ]
+          }
+        },
+        "id": "1893109107034574848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127445949538844959",
+        "name": "🧊🥥Wei Zhi",
+        "pinned_tweet_id": "2122236069404098742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893109107034574848/1788456272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118607095578963968/ClSuVYRf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 329,
+          "like_count": 2228,
+          "listed_count": 0,
+          "media_count": 326,
+          "tweet_count": 2311
+        },
+        "url": "https://t.co/kkQMQI6voL",
+        "username": "E1ysium__",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127479350765261044",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9465395,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8314,
+          "media_count": 4121287,
+          "tweet_count": 153473189
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117663827743629312",
+        "3_2117663835754725376",
+        "3_2117663844298547200",
+        "3_2117663852536213504"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117663860287262988",
+    "created_at": "2026-11-03T17:03:03.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:03:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117663860287262988"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/B8TPRSFL1f",
+          "end": 160,
+          "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+          "media_key": "3_2117663827743629312",
+          "start": 137,
+          "url": "https://t.co/B8TPRSFL1f"
+        },
+        {
+          "display_url": "pic.x.com/B8TPRSFL1f",
+          "end": 160,
+          "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+          "media_key": "3_2117663835754725376",
+          "start": 137,
+          "url": "https://t.co/B8TPRSFL1f"
+        },
+        {
+          "display_url": "pic.x.com/B8TPRSFL1f",
+          "end": 160,
+          "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+          "media_key": "3_2117663844298547200",
+          "start": 137,
+          "url": "https://t.co/B8TPRSFL1f"
+        },
+        {
+          "display_url": "pic.x.com/B8TPRSFL1f",
+          "end": 160,
+          "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+          "media_key": "3_2117663852536213504",
+          "start": 137,
+          "url": "https://t.co/B8TPRSFL1f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117663860287262988",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117663827743629312"
+      },
+      {
+        "media_key": "3_2117663835754725376"
+      },
+      {
+        "media_key": "3_2117663844298547200"
+      },
+      {
+        "media_key": "3_2117663852536213504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "看体验高端管家的视频\n说几句几句\n1.总管家不会干这种擦东西等低端活\n2.高净值（老钱）第三排是绝对不能坐人的\n3.一般服务随行人员随行另车\n4.总管家说不下厨的\n5.随行陪同人员是在不引入注目的地方隐形化服务，备好东西\n6.拿酒不能拿杯肚，会粘指纹而且体温会破坏红酒风味\n7.拿酒一般是拿杯柄，其实怎么拿包容度很高。但不会拿这么过于下面，扭捏不稳会导致。\n8.如果拿下面就为了酒能倒越多什么江湖话喊麦，除了闹钟暴发户没人要比酒量考靠这样\n9.前面的合影给谁服务过像微商\n10.如果因为雇主就是网红和需要拍摄就这样你也别做了。low完了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "看体验高端管家的视频\n说几句几句\n1.总管家不会干这种擦东西等低端活\n2.高净值（老钱）第三排是绝对不能坐人的\n3.一般服务随行人员随行另车\n4.总管家说不下厨的\n5.随行陪同人员是在不引入注目的地方隐形化服务，备好东西\n6.拿酒不能拿杯肚，会粘指纹而且体温会破坏红酒风味 https://t.co/B8TPRSFL1f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2117663827743629312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWN0CA5aYAA-8TF.jpg",
+        "width": 2163
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2117663835754725376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWN0CevaAAAqDp3.jpg",
+        "width": 2163
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2117663844298547200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWN0C-kaYAASC3c.jpg",
+        "width": 2163
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2117663852536213504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWN0DdQbMAAIC96.jpg",
+        "width": 2163
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117663827743629312",
+            "3_2117663835754725376",
+            "3_2117663844298547200",
+            "3_2117663852536213504"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117663860287262988",
+        "created_at": "2026-11-03T17:03:03.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:03:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117663860287262988"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B8TPRSFL1f",
+              "end": 160,
+              "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+              "media_key": "3_2117663827743629312",
+              "start": 137,
+              "url": "https://t.co/B8TPRSFL1f"
+            },
+            {
+              "display_url": "pic.x.com/B8TPRSFL1f",
+              "end": 160,
+              "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+              "media_key": "3_2117663835754725376",
+              "start": 137,
+              "url": "https://t.co/B8TPRSFL1f"
+            },
+            {
+              "display_url": "pic.x.com/B8TPRSFL1f",
+              "end": 160,
+              "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+              "media_key": "3_2117663844298547200",
+              "start": 137,
+              "url": "https://t.co/B8TPRSFL1f"
+            },
+            {
+              "display_url": "pic.x.com/B8TPRSFL1f",
+              "end": 160,
+              "expanded_url": "https://x.com/fcjdfb/status/2117663860287262988/photo/1",
+              "media_key": "3_2117663852536213504",
+              "start": 137,
+              "url": "https://t.co/B8TPRSFL1f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117663860287262988",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117663827743629312"
+          },
+          {
+            "media_key": "3_2117663835754725376"
+          },
+          {
+            "media_key": "3_2117663844298547200"
+          },
+          {
+            "media_key": "3_2117663852536213504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "看体验高端管家的视频\n说几句几句\n1.总管家不会干这种擦东西等低端活\n2.高净值（老钱）第三排是绝对不能坐人的\n3.一般服务随行人员随行另车\n4.总管家说不下厨的\n5.随行陪同人员是在不引入注目的地方隐形化服务，备好东西\n6.拿酒不能拿杯肚，会粘指纹而且体温会破坏红酒风味\n7.拿酒一般是拿杯柄，其实怎么拿包容度很高。但不会拿这么过于下面，扭捏不稳会导致。\n8.如果拿下面就为了酒能倒越多什么江湖话喊麦，除了闹钟暴发户没人要比酒量考靠这样\n9.前面的合影给谁服务过像微商\n10.如果因为雇主就是网红和需要拍摄就这样你也别做了。low完了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看体验高端管家的视频\n说几句几句\n1.总管家不会干这种擦东西等低端活\n2.高净值（老钱）第三排是绝对不能坐人的\n3.一般服务随行人员随行另车\n4.总管家说不下厨的\n5.随行陪同人员是在不引入注目的地方隐形化服务，备好东西\n6.拿酒不能拿杯肚，会粘指纹而且体温会破坏红酒风味 https://t.co/B8TPRSFL1f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117663860287262988",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 46,
+          "like_count": 1626,
+          "listed_count": 0,
+          "media_count": 312,
+          "tweet_count": 2808
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

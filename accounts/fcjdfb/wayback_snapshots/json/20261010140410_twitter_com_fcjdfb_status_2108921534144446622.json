@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108921508798357504",
+        "3_2108921518327799809",
+        "3_2108921525802057729"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2108921534144446622",
+    "created_at": "2026-10-10T14:04:10.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:04:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108921534144446622"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3dwyCtIS6Y",
+          "end": 130,
+          "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+          "media_key": "3_2108921508798357504",
+          "start": 107,
+          "url": "https://t.co/3dwyCtIS6Y"
+        },
+        {
+          "display_url": "pic.x.com/3dwyCtIS6Y",
+          "end": 130,
+          "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+          "media_key": "3_2108921518327799809",
+          "start": 107,
+          "url": "https://t.co/3dwyCtIS6Y"
+        },
+        {
+          "display_url": "pic.x.com/3dwyCtIS6Y",
+          "end": 130,
+          "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+          "media_key": "3_2108921525802057729",
+          "start": 107,
+          "url": "https://t.co/3dwyCtIS6Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108921534144446622",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108921508798357504"
+      },
+      {
+        "media_key": "3_2108921518327799809"
+      },
+      {
+        "media_key": "3_2108921525802057729"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "突然想起来，我有一堆几十年前的跨儿当时社群资料\n拿来研究和分析还是挺有意思  绝大多数内容现已经不太具有参考意义。尤为感受到的一点是初期探索时候对于健康的评估是极其重要的一点，但现在的跨儿们并不是很在意这一点了。\n很大一个原因可能是千禧年初期伴随着减寿论等各种外界攻击以及医学尚不明确的情况下选择激素治疗确实需要莫大的勇气和承受能力\n而如今跨儿的医学探索边界已经逐渐完善\n不过有意思的是，这种\"不在意\"可能也有代价。早期社群因为每一个决定都经过反复思考，反而形成了很强的互助网络和对自身身体的深度认知；现在路径顺滑了，有些年轻跨对身体的觉察和社群内部的传承反而变淡了。\n现代年轻人已经越来越不在意这些了也算是一个大背景社会变化吧"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "突然想起来，我有一堆几十年前的跨儿当时社群资料\n拿来研究和分析还是挺有意思  绝大多数内容现已经不太具有参考意义。尤为感受到的一点是初期探索时候对于健康的评估是极其重要的一点，但现在的跨儿们并不是很在意这一点了。 https://t.co/3dwyCtIS6Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2108921508798357504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURk8E8bYAA863Z.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2108921518327799809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURk8ocbIAEo9i-.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2108921525802057729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURk9ESbQAEynod.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108921508798357504",
+            "3_2108921518327799809",
+            "3_2108921525802057729"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2108921534144446622",
+        "created_at": "2026-10-10T14:04:10.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:04:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108921534144446622"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3dwyCtIS6Y",
+              "end": 130,
+              "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+              "media_key": "3_2108921508798357504",
+              "start": 107,
+              "url": "https://t.co/3dwyCtIS6Y"
+            },
+            {
+              "display_url": "pic.x.com/3dwyCtIS6Y",
+              "end": 130,
+              "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+              "media_key": "3_2108921518327799809",
+              "start": 107,
+              "url": "https://t.co/3dwyCtIS6Y"
+            },
+            {
+              "display_url": "pic.x.com/3dwyCtIS6Y",
+              "end": 130,
+              "expanded_url": "https://x.com/fcjdfb/status/2108921534144446622/photo/1",
+              "media_key": "3_2108921525802057729",
+              "start": 107,
+              "url": "https://t.co/3dwyCtIS6Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108921534144446622",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108921508798357504"
+          },
+          {
+            "media_key": "3_2108921518327799809"
+          },
+          {
+            "media_key": "3_2108921525802057729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "突然想起来，我有一堆几十年前的跨儿当时社群资料\n拿来研究和分析还是挺有意思  绝大多数内容现已经不太具有参考意义。尤为感受到的一点是初期探索时候对于健康的评估是极其重要的一点，但现在的跨儿们并不是很在意这一点了。\n很大一个原因可能是千禧年初期伴随着减寿论等各种外界攻击以及医学尚不明确的情况下选择激素治疗确实需要莫大的勇气和承受能力\n而如今跨儿的医学探索边界已经逐渐完善\n不过有意思的是，这种\"不在意\"可能也有代价。早期社群因为每一个决定都经过反复思考，反而形成了很强的互助网络和对自身身体的深度认知；现在路径顺滑了，有些年轻跨对身体的觉察和社群内部的传承反而变淡了。\n现代年轻人已经越来越不在意这些了也算是一个大背景社会变化吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然想起来，我有一堆几十年前的跨儿当时社群资料\n拿来研究和分析还是挺有意思  绝大多数内容现已经不太具有参考意义。尤为感受到的一点是初期探索时候对于健康的评估是极其重要的一点，但现在的跨儿们并不是很在意这一点了。 https://t.co/3dwyCtIS6Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108921534144446622",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 73,
+          "like_count": 1324,
+          "listed_count": 0,
+          "media_count": 215,
+          "tweet_count": 2017
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

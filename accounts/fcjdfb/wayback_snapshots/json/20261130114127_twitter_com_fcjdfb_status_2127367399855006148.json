@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127241904417046528"
+      ],
+      "media_source_tweet_id": [
+        "2127241916073009305"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2127367399855006148",
+    "created_at": "2026-11-30T11:41:27.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:41:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127367399855006148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1943276379451330563",
+          "start": 3,
+          "username": "MingQiSJDY"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5XOeRsqAQA",
+          "end": 71,
+          "expanded_url": "https://x.com/MingQiSJDY/status/2127241916073009305/photo/1",
+          "media_key": "3_2127241904417046528",
+          "start": 48,
+          "url": "https://t.co/5XOeRsqAQA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127367399855006148",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127241904417046528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127241916073009305",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MingQiSJDY: 问: 如何担任屠同吧老大？\n答: 文科高考复读368分即可() https://t.co/5XOeRsqAQA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2127241904417046528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV7PdAagAAkOSd.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127241904417046528"
+          ],
+          "media_source_tweet_id": [
+            "2127241916073009305"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2127367399855006148",
+        "created_at": "2026-11-30T11:41:27.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127367399855006148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1943276379451330563",
+              "start": 3,
+              "username": "MingQiSJDY"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5XOeRsqAQA",
+              "end": 71,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2127241916073009305/photo/1",
+              "media_key": "3_2127241904417046528",
+              "start": 48,
+              "url": "https://t.co/5XOeRsqAQA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127367399855006148",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127241904417046528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127241916073009305",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MingQiSJDY: 问: 如何担任屠同吧老大？\n答: 文科高考复读368分即可() https://t.co/5XOeRsqAQA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127241904417046528"
+          ]
+        },
+        "author_id": "1943276379451330563",
+        "conversation_id": "2127241916073009305",
+        "created_at": "2026-11-30T03:22:49.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:22:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127241916073009305"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5XOeRsqAQA",
+              "end": 55,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2127241916073009305/photo/1",
+              "media_key": "3_2127241904417046528",
+              "start": 32,
+              "url": "https://t.co/5XOeRsqAQA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127241916073009305",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127241904417046528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 8224,
+          "like_count": 119,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "问: 如何担任屠同吧老大？\n答: 文科高考复读368分即可() https://t.co/5XOeRsqAQA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2127367399855006148",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 52,
+          "like_count": 2201,
+          "listed_count": 0,
+          "media_count": 418,
+          "tweet_count": 3677
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 躁狂转双相\n神秘的地雷系恶俗人妖...\n被骂了会哭，所以很礼貌\n(狗维词条本人描述多是谣言，勿信!!!)\n小号@LgbtEsuERC\n爱师@Lonestar6072\n姐妹@xiaosuda567\n姐妹@Furin_Suki",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "LgbtEsuERC"
+              },
+              {
+                "end": 126,
+                "start": 113,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "xiaosuda567"
+              },
+              {
+                "end": 155,
+                "start": 144,
+                "username": "Furin_Suki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2127366363152805998",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795743532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126128588345036800/sb_bxs49_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 774,
+          "following_count": 569,
+          "like_count": 535,
+          "listed_count": 2,
+          "media_count": 65,
+          "tweet_count": 327
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

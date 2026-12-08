@@ -1,0 +1,194 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110527237661556736",
+        "3_2110527244716412928"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2110527256070430799",
+    "created_at": "2026-10-15T00:24:44.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T01:24:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110527256070430799"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LUeP7Dl41d",
+          "end": 125,
+          "expanded_url": "https://x.com/fcjdfb/status/2110527256070430799/photo/1",
+          "media_key": "3_2110527237661556736",
+          "start": 102,
+          "url": "https://t.co/LUeP7Dl41d"
+        },
+        {
+          "display_url": "pic.x.com/LUeP7Dl41d",
+          "end": 125,
+          "expanded_url": "https://x.com/fcjdfb/status/2110527256070430799/photo/1",
+          "media_key": "3_2110527244716412928",
+          "start": 102,
+          "url": "https://t.co/LUeP7Dl41d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110527256070430799",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110527237661556736"
+      },
+      {
+        "media_key": "3_2110527244716412928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "监听真不能干多\n这几天去看了一下片子顺便把羊蹄山打通关了\n混音后期补录实在太明显，你又不是在没法还原耳查的设备上看的。混的什么听的一清二楚\n羊蹄山玩的时候也极其明显几个叹音是用的以前音频混响时候也没修正\n尤其批评某些二游之类一耳朵录音棚出来还直接端上来了，所有对白都是在正前方不觉得有问题吗\n看生化危机时候也是拍摄大概方式都一清二楚\n想去贾樟柯导演在嘎纳电影节接受采访的时候了，电影越拍越多确实会在很多时候失去当观众看电影的乐趣了。没法代入"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "监听真不能干多\n这几天去看了一下片子顺便把羊蹄山打通关了\n混音后期补录实在太明显，你又不是在没法还原耳查的设备上看的。混的什么听的一清二楚\n羊蹄山玩的时候也极其明显几个叹音是用的以前音频混响时候也没修正 https://t.co/LUeP7Dl41d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 471,
+        "media_key": "3_2110527237661556736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUoZVzGagAAqorp.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2110527244716412928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUoZWNYbEAAgJd6.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110527237661556736",
+            "3_2110527244716412928"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2110527256070430799",
+        "created_at": "2026-10-15T00:24:44.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:24:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110527256070430799"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LUeP7Dl41d",
+              "end": 125,
+              "expanded_url": "https://x.com/fcjdfb/status/2110527256070430799/photo/1",
+              "media_key": "3_2110527237661556736",
+              "start": 102,
+              "url": "https://t.co/LUeP7Dl41d"
+            },
+            {
+              "display_url": "pic.x.com/LUeP7Dl41d",
+              "end": 125,
+              "expanded_url": "https://x.com/fcjdfb/status/2110527256070430799/photo/1",
+              "media_key": "3_2110527244716412928",
+              "start": 102,
+              "url": "https://t.co/LUeP7Dl41d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110527256070430799",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110527237661556736"
+          },
+          {
+            "media_key": "3_2110527244716412928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "监听真不能干多\n这几天去看了一下片子顺便把羊蹄山打通关了\n混音后期补录实在太明显，你又不是在没法还原耳查的设备上看的。混的什么听的一清二楚\n羊蹄山玩的时候也极其明显几个叹音是用的以前音频混响时候也没修正\n尤其批评某些二游之类一耳朵录音棚出来还直接端上来了，所有对白都是在正前方不觉得有问题吗\n看生化危机时候也是拍摄大概方式都一清二楚\n想去贾樟柯导演在嘎纳电影节接受采访的时候了，电影越拍越多确实会在很多时候失去当观众看电影的乐趣了。没法代入"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "监听真不能干多\n这几天去看了一下片子顺便把羊蹄山打通关了\n混音后期补录实在太明显，你又不是在没法还原耳查的设备上看的。混的什么听的一清二楚\n羊蹄山玩的时候也极其明显几个叹音是用的以前音频混响时候也没修正 https://t.co/LUeP7Dl41d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110527256070430799",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 63,
+          "like_count": 1512,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 2151
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

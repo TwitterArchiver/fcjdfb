@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109255120684978177"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2109255131216879751",
+    "created_at": "2026-10-11T12:09:46.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:08:32.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109254823896084550",
+      "2109255131216879751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cp2vdxxY0F",
+          "end": 73,
+          "expanded_url": "https://x.com/fcjdfb/status/2109255131216879751/photo/1",
+          "media_key": "3_2109255120684978177",
+          "start": 50,
+          "url": "https://t.co/cp2vdxxY0F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109255131216879751",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109255120684978177"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "古早历史资料一篇\n关于ts，ag，cd的区别\n大家怎么都这么对夏士莲感兴趣我发点老社群资料吧\nTS\n（易性癖）是指原本为男性或女性，由于长时间地按异性生活导致心理人格的变化，或从小就有这种心理，进而经手术改变性别或者想改变。。而在医学上，无论变性与否，想改变自己生理性别的人，都称之为易性者。易性指从心理上否定自己的性别，认为自己的性别与外生殖器的性别相反，而要求变换生理的性别特征。故又称变换性别癖或性别转换症，属于性别身份识别障碍。\n\nAG\n（幻想变性性兴奋理论）异性恋的男变女易性人(生理是男性，喜欢女性，希望自己也成为女性)的性欲源于自己是女人的想法。\nag心理分为两类：\n\na、自恋类：\n\nSRS后成为了自己期望中的理想女性，对成为女性的自己着迷并性兴奋、对以女性身份生活感到性兴奋、对女性的自己能吸引别人而性兴奋等等。\n\n其中也包括对女性生活的向往、对扮演女性角色感到刺激、对女性美的崇拜等因素，这些因素同样能引起性兴奋。\n\nb、自虐类：\n\nSRS后假想自己是被迫成为女性的，被迫按照女性方式生活、被迫穿女装、化妆、被迫SRS、被迫和男性**等等。\n\n而这正是被虐欲望里最高级别的形式之一，即永久性身体改造，而与肢体切断、永久性拘束具等肉体拘束不同的是，这种不限制身体自由的形式更类似灵魂拘束，用\n女性的外壳来永久禁锢男性的灵魂（或是用非人类的外壳禁锢人类的灵魂），从而使当事人时刻处于被虐状态而获得快感（通常意识上的快感更多）。\n\n而这两者都是在保持当事人男性内在的同时借由获得女性身体而得到身心的满足，这点的确和Ray所说的“困在男人身体里的男人”相符。\n\nCD\n（变装）它通常是指男性或女性通过穿着异性的服装和模仿异性的谈吐、举止等获得一种特别的满足感，是一种影响力渐渐扩大的非主流社会群体\n大部分cd是男心或者偏向男心或者中性心理的说\n存在部分女心或者偏女心cd"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "古早历史资料一篇\n关于ts，ag，cd的区别\n大家怎么都这么对夏士莲感兴趣我发点老社群资料吧\nTS https://t.co/cp2vdxxY0F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2072,
+        "media_key": "3_2109254810520416256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWUEynacAApEPJ.jpg",
+        "width": 1215
+      },
+      {
+        "height": 2072,
+        "media_key": "3_2109255120684978177",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWUW2EaEAEsBCN.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109254810520416256"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2109254823896084550",
+        "created_at": "2026-10-11T12:08:32.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:08:32.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109254823896084550",
+          "2109255131216879751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GEnXbmn0C1",
+              "end": 70,
+              "expanded_url": "https://x.com/fcjdfb/status/2109254823896084550/photo/1",
+              "media_key": "3_2109254810520416256",
+              "start": 47,
+              "url": "https://t.co/GEnXbmn0C1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109254823896084550",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109254810520416256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "古早历史资料一篇\n关于ts，ag，cd的区别\n大家怎么都这么对夏士莲感兴趣我发点老社群资料吧 https://t.co/GEnXbmn0C1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109255120684978177"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2109255131216879751",
+        "created_at": "2026-10-11T12:09:46.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:08:32.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109254823896084550",
+          "2109255131216879751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cp2vdxxY0F",
+              "end": 73,
+              "expanded_url": "https://x.com/fcjdfb/status/2109255131216879751/photo/1",
+              "media_key": "3_2109255120684978177",
+              "start": 50,
+              "url": "https://t.co/cp2vdxxY0F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109255131216879751",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109255120684978177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "古早历史资料一篇\n关于ts，ag，cd的区别\n大家怎么都这么对夏士莲感兴趣我发点老社群资料吧\nTS\n（易性癖）是指原本为男性或女性，由于长时间地按异性生活导致心理人格的变化，或从小就有这种心理，进而经手术改变性别或者想改变。。而在医学上，无论变性与否，想改变自己生理性别的人，都称之为易性者。易性指从心理上否定自己的性别，认为自己的性别与外生殖器的性别相反，而要求变换生理的性别特征。故又称变换性别癖或性别转换症，属于性别身份识别障碍。\n\nAG\n（幻想变性性兴奋理论）异性恋的男变女易性人(生理是男性，喜欢女性，希望自己也成为女性)的性欲源于自己是女人的想法。\nag心理分为两类：\n\na、自恋类：\n\nSRS后成为了自己期望中的理想女性，对成为女性的自己着迷并性兴奋、对以女性身份生活感到性兴奋、对女性的自己能吸引别人而性兴奋等等。\n\n其中也包括对女性生活的向往、对扮演女性角色感到刺激、对女性美的崇拜等因素，这些因素同样能引起性兴奋。\n\nb、自虐类：\n\nSRS后假想自己是被迫成为女性的，被迫按照女性方式生活、被迫穿女装、化妆、被迫SRS、被迫和男性**等等。\n\n而这正是被虐欲望里最高级别的形式之一，即永久性身体改造，而与肢体切断、永久性拘束具等肉体拘束不同的是，这种不限制身体自由的形式更类似灵魂拘束，用\n女性的外壳来永久禁锢男性的灵魂（或是用非人类的外壳禁锢人类的灵魂），从而使当事人时刻处于被虐状态而获得快感（通常意识上的快感更多）。\n\n而这两者都是在保持当事人男性内在的同时借由获得女性身体而得到身心的满足，这点的确和Ray所说的“困在男人身体里的男人”相符。\n\nCD\n（变装）它通常是指男性或女性通过穿着异性的服装和模仿异性的谈吐、举止等获得一种特别的满足感，是一种影响力渐渐扩大的非主流社会群体\n大部分cd是男心或者偏向男心或者中性心理的说\n存在部分女心或者偏女心cd"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "古早历史资料一篇\n关于ts，ag，cd的区别\n大家怎么都这么对夏士莲感兴趣我发点老社群资料吧\nTS https://t.co/cp2vdxxY0F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2109255131216879751",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 65,
+          "like_count": 1400,
+          "listed_count": 0,
+          "media_count": 223,
+          "tweet_count": 2068
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

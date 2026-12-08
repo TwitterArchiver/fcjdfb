@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2126267900902142033",
+    "created_at": "2026-11-27T17:01:12.000Z",
+    "display_text_range": [
+      26,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:01:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126360705767211062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "968853651996295168",
+          "start": 0,
+          "username": "ForevEeYOunGg"
+        },
+        {
+          "end": 25,
+          "id": "908483814447607808",
+          "start": 15,
+          "username": "DrFuturo_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126360705767211062",
+    "in_reply_to_user_id": "968853651996295168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126302227681976399",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ForevEeYOunGg @DrFuturo_ r星何时承诺过同步上pc了？\n这就伤害pc感情？🤣🤣🤣\n就r星那泄漏个位数先别伤害r星吧差不多\n自说自话喜欢又自顾自被伤害是吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2126267900902142033",
+        "created_at": "2026-11-27T17:01:12.000Z",
+        "display_text_range": [
+          26,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126360705767211062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "968853651996295168",
+              "start": 0,
+              "username": "ForevEeYOunGg"
+            },
+            {
+              "end": 25,
+              "id": "908483814447607808",
+              "start": 15,
+              "username": "DrFuturo_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126360705767211062",
+        "in_reply_to_user_id": "968853651996295168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126302227681976399",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ForevEeYOunGg @DrFuturo_ r星何时承诺过同步上pc了？\n这就伤害pc感情？🤣🤣🤣\n就r星那泄漏个位数先别伤害r星吧差不多\n自说自话喜欢又自顾自被伤害是吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "968853651996295168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027048851",
+              "name": "Xbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "10027048851",
+              "name": "Xbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027048851",
+              "name": "Xbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          }
+        ],
+        "conversation_id": "2126267900902142033",
+        "created_at": "2026-11-27T13:08:50.000Z",
+        "display_text_range": [
+          11,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126302227681976399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "908483814447607808",
+              "start": 0,
+              "username": "DrFuturo_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126302227681976399",
+        "in_reply_to_user_id": "908483814447607808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1264,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126267900902142033",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DrFuturo_ PC玩家有没有给R星钱？2026年了，还在搞限时独占公然歧视PC，GTA终究是一个全平台游戏，又不是任天堂那种完全独占游戏，任天堂的粉丝可以出来骂PC盗版，R星的粉丝不配🤣\n我知道PC端给R星的钱确实不如PS和XBOX，但钱终归是钱\n在R星拒绝同步登陆PC后已经伤害过一次PC玩家了，不会有更坏的结果"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2126360705767211062",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 53,
+          "like_count": 2151,
+          "listed_count": 0,
+          "media_count": 411,
+          "tweet_count": 3645
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-28T14:21:25.000Z",
+        "description": "",
+        "id": "968853651996295168",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2126349381574246463",
+        "name": "正在使用沙鹰的Niko本人",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114115142111866880/vdaUKWf7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 4,
+          "like_count": 36,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 404
+        },
+        "url": "",
+        "username": "ForevEeYOunGg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-15T00:13:14.000Z",
+        "description": "Sci-fi Game Dev | UE5 | C++ | Futurist | Music Artist @extraterramusic | Author of 'Convergence 2045' | e/acc France",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 54,
+                "username": "extraterramusic"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/DrFuturo",
+                "end": 23,
+                "expanded_url": "https://github.com/DrFuturo",
+                "start": 0,
+                "url": "https://t.co/RM5xo6u5b5"
+              }
+            ]
+          }
+        },
+        "id": "908483814447607808",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2126342837599871235",
+        "name": "Dr Futuro - e/acc",
+        "pinned_tweet_id": "2106177111467741558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/908483814447607808/1571228502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597618244893958147/9njrQlTu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3304,
+          "following_count": 956,
+          "like_count": 20131,
+          "listed_count": 41,
+          "media_count": 1004,
+          "tweet_count": 9991
+        },
+        "url": "https://t.co/RM5xo6u5b5",
+        "username": "DrFuturo_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

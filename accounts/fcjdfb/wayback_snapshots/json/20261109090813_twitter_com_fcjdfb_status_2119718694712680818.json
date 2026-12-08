@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119718694712680818",
+    "created_at": "2026-11-09T09:08:13.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:08:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119718694712680818"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1802585105635987456",
+          "start": 3,
+          "username": "leptophobya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119718694712680818",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 472
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119501570350198855",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @leptophobya: mulher trans nao eh femboy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119718694712680818",
+        "created_at": "2026-11-09T09:08:13.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119718694712680818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1802585105635987456",
+              "start": 3,
+              "username": "leptophobya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119718694712680818",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 472
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119501570350198855",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @leptophobya: mulher trans nao eh femboy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802585105635987456",
+        "conversation_id": "2119501570350198855",
+        "created_at": "2026-11-08T18:45:27.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T19:45:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119501570350198855"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119501570350198855",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 19537,
+          "like_count": 2892,
+          "quote_count": 15,
+          "reply_count": 26,
+          "retweet_count": 472
+        },
+        "reply_settings": "following",
+        "text": "mulher trans nao eh femboy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119718694712680818",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 49,
+          "like_count": 1829,
+          "listed_count": 0,
+          "media_count": 343,
+          "tweet_count": 3140
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T06:13:08.000Z",
+        "description": "tenho hiperfoco em @F1 ⭐️💍 Ela/Dela",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 19,
+                "username": "F1"
+              }
+            ]
+          }
+        },
+        "id": "1802585105635987456",
+        "is_identity_verified": false,
+        "location": "PR 🏳️‍🌈",
+        "most_recent_tweet_id": "2119669141527298486",
+        "name": "samy 🏳️‍⚧️",
+        "pinned_tweet_id": "2116287978695950412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802585105635987456/1793755005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117786157031313408/jALry-vh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 796,
+          "like_count": 14308,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 513
+        },
+        "url": "",
+        "username": "leptophobya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108494001896878080"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108494019777245571",
+    "created_at": "2026-10-09T09:45:22.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T10:45:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108494019777245571"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BbzqaM9Doo",
+          "end": 137,
+          "expanded_url": "https://x.com/fcjdfb/status/2108494019777245571/photo/1",
+          "media_key": "3_2108494001896878080",
+          "start": 114,
+          "url": "https://t.co/BbzqaM9Doo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108494019777245571",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108494001896878080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "来回龙观了\n奇怪了我的asd（待）诊断为何这张纸没写，应该让医生加进去的\n到底哪个司马的卫健委人把开精二精一每次都要签字这个出生东西加上去的，害得我这次开不到药还要下一次\n目前就是喹硫平，达利雷声，思诺斯，劳拉西泮，抗抑郁没定\n我操你们马，你们想管od可以不要干预正常患者就诊行不行。司马了你们这些人"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "来回龙观了\n奇怪了我的asd（待）诊断为何这张纸没写，应该让医生加进去的\n到底哪个司马的卫健委人把开精二精一每次都要签字这个出生东西加上去的，害得我这次开不到药还要下一次\n目前就是喹硫平，达利雷声，思诺斯，劳拉西泮，抗抑郁没定 https://t.co/BbzqaM9Doo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2108494001896878080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULgH5oa8AAsn7m.jpg",
+        "width": 1296
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108494001896878080"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108494019777245571",
+        "created_at": "2026-10-09T09:45:22.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:45:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108494019777245571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BbzqaM9Doo",
+              "end": 137,
+              "expanded_url": "https://x.com/fcjdfb/status/2108494019777245571/photo/1",
+              "media_key": "3_2108494001896878080",
+              "start": 114,
+              "url": "https://t.co/BbzqaM9Doo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108494019777245571",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108494001896878080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "来回龙观了\n奇怪了我的asd（待）诊断为何这张纸没写，应该让医生加进去的\n到底哪个司马的卫健委人把开精二精一每次都要签字这个出生东西加上去的，害得我这次开不到药还要下一次\n目前就是喹硫平，达利雷声，思诺斯，劳拉西泮，抗抑郁没定\n我操你们马，你们想管od可以不要干预正常患者就诊行不行。司马了你们这些人"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "来回龙观了\n奇怪了我的asd（待）诊断为何这张纸没写，应该让医生加进去的\n到底哪个司马的卫健委人把开精二精一每次都要签字这个出生东西加上去的，害得我这次开不到药还要下一次\n目前就是喹硫平，达利雷声，思诺斯，劳拉西泮，抗抑郁没定 https://t.co/BbzqaM9Doo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108494019777245571",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 72,
+          "like_count": 1276,
+          "listed_count": 0,
+          "media_count": 213,
+          "tweet_count": 1989
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

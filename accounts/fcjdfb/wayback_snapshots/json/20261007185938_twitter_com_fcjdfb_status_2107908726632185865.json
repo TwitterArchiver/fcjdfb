@@ -1,0 +1,112 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107908726632185865",
+    "created_at": "2026-10-07T18:59:38.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T19:59:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107908726632185865"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107908726632185865",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我觉得推特这种类型平台尤为让我感兴趣喜欢的一点是：\n推特我是真的会因为喜欢某个人发言风格思路和某个点以及ta后续的发展感兴趣而点关注\n对于如youtube又或贴吧reddit和小红书tiktok这些我刷到了某个人的视频/贴我觉得有意思我也不太会去关注某个人。他只是这一条视频做的还算让人感兴趣不是他所有视频和频道账号都让我感兴趣\n贴更是尤其是，我只需要打开相关社群板块就行了。关注某个板块然后刷板块的新帖子，我也不太会特别关注某具体的人。哪怕真的会让我感受到我能了解到某个具体的人，那也不是在这个平台早已换平台不换人了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我觉得推特这种类型平台尤为让我感兴趣喜欢的一点是：\n推特我是真的会因为喜欢某个人发言风格思路和某个点以及ta后续的发展感兴趣而点关注"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107908726632185865",
+        "created_at": "2026-10-07T18:59:38.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T19:59:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107908726632185865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107908726632185865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我觉得推特这种类型平台尤为让我感兴趣喜欢的一点是：\n推特我是真的会因为喜欢某个人发言风格思路和某个点以及ta后续的发展感兴趣而点关注\n对于如youtube又或贴吧reddit和小红书tiktok这些我刷到了某个人的视频/贴我觉得有意思我也不太会去关注某个人。他只是这一条视频做的还算让人感兴趣不是他所有视频和频道账号都让我感兴趣\n贴更是尤其是，我只需要打开相关社群板块就行了。关注某个板块然后刷板块的新帖子，我也不太会特别关注某具体的人。哪怕真的会让我感受到我能了解到某个具体的人，那也不是在这个平台早已换平台不换人了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得推特这种类型平台尤为让我感兴趣喜欢的一点是：\n推特我是真的会因为喜欢某个人发言风格思路和某个点以及ta后续的发展感兴趣而点关注"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107908726632185865",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 71,
+          "like_count": 1228,
+          "listed_count": 0,
+          "media_count": 210,
+          "tweet_count": 1944
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

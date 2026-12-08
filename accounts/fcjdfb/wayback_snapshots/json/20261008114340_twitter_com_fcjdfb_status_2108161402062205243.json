@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108121042254524449",
+    "created_at": "2026-10-08T11:43:40.000Z",
+    "display_text_range": [
+      30,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:43:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108161402062205243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1378376814389694468",
+          "start": 0,
+          "username": "McFlurry_1222"
+        },
+        {
+          "end": 29,
+          "id": "2069160672672546816",
+          "start": 15,
+          "username": "BlackCrow1966"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108161402062205243",
+    "in_reply_to_user_id": "1378376814389694468",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "对，我现在已经十分想跟ts这个词切割了不会去主动使用和避免。在国内的语境下就是一个审视和凝视的词。用到ts这个词要么是黄片要么是歧视凝视性对于跨性别群体的称呼。纯粹就是看动物园审视动物\n我以前还缺乏了解srs手术的时候，互联网不发达外加未网络流出时想了解只能出柜有大改变后去医院询问（我记忆中应该是这样）\n我最后就只能在黄片网站去试图搜索相关手术效果，mtf跨女这些词汇基本没有结果甚至包括trans这个词。基本所有相关都打得ts标签让我感到很不适纯粹是凝视和猎奇"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108151038641586377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@McFlurry_1222 @BlackCrow1966 对，我现在已经十分想跟ts这个词切割了不会去主动使用和避免。在国内的语境下就是一个审视和凝视的词。用到ts这个词要么是黄片要么是歧视凝视性对于跨性别群体的称呼。纯粹就是看动物园审视动物"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108121042254524449",
+        "created_at": "2026-10-08T11:43:40.000Z",
+        "display_text_range": [
+          30,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:43:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108161402062205243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1378376814389694468",
+              "start": 0,
+              "username": "McFlurry_1222"
+            },
+            {
+              "end": 29,
+              "id": "2069160672672546816",
+              "start": 15,
+              "username": "BlackCrow1966"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108161402062205243",
+        "in_reply_to_user_id": "1378376814389694468",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "对，我现在已经十分想跟ts这个词切割了不会去主动使用和避免。在国内的语境下就是一个审视和凝视的词。用到ts这个词要么是黄片要么是歧视凝视性对于跨性别群体的称呼。纯粹就是看动物园审视动物\n我以前还缺乏了解srs手术的时候，互联网不发达外加未网络流出时想了解只能出柜有大改变后去医院询问（我记忆中应该是这样）\n我最后就只能在黄片网站去试图搜索相关手术效果，mtf跨女这些词汇基本没有结果甚至包括trans这个词。基本所有相关都打得ts标签让我感到很不适纯粹是凝视和猎奇"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108151038641586377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@McFlurry_1222 @BlackCrow1966 对，我现在已经十分想跟ts这个词切割了不会去主动使用和避免。在国内的语境下就是一个审视和凝视的词。用到ts这个词要么是黄片要么是歧视凝视性对于跨性别群体的称呼。纯粹就是看动物园审视动物"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1378376814389694468",
+        "conversation_id": "2108121042254524449",
+        "created_at": "2026-10-08T11:02:29.000Z",
+        "display_text_range": [
+          15,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108151038641586377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2069160672672546816",
+              "start": 0,
+              "username": "BlackCrow1966"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108151038641586377",
+        "in_reply_to_user_id": "2069160672672546816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108149427844342068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BlackCrow1966 我在一个群里看到她们对自己的称呼还是TS或是“其实我只是服药的男性”，而且她们对社群的意识很淡薄，这也有可能是因为20-30年前互联网不发达的缘故，没有形成相关的认识。当然这只是一个QQ群里的剪影，样本数据太少，只能当做一个不是很有效的参考来看。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108161402062205243",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 72,
+          "like_count": 1255,
+          "listed_count": 0,
+          "media_count": 211,
+          "tweet_count": 1965
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-03T16:00:47.000Z",
+        "description": "八宫巡担当，中英OK\nBi🏳️‍🌈/Enby/They Them",
+        "id": "1378376814389694468",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108154929953321055",
+        "name": "可乐麦旋风",
+        "pinned_tweet_id": "2106901473691086951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1378376814389694468/1790357152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106537335420760065/JkEmRJI1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 700,
+          "following_count": 7246,
+          "like_count": 185396,
+          "listed_count": 3,
+          "media_count": 830,
+          "tweet_count": 30921
+        },
+        "url": "",
+        "username": "McFlurry_1222",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T20:50:56.000Z",
+        "description": "We go on hurting each other",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/blackcrow1917",
+                "end": 23,
+                "expanded_url": "http://t.me/blackcrow1917",
+                "start": 0,
+                "url": "https://t.co/vMj4wbILEU"
+              }
+            ]
+          }
+        },
+        "id": "2069160672672546816",
+        "is_identity_verified": false,
+        "location": "梅州",
+        "most_recent_tweet_id": "2108154915294187780",
+        "name": "胃烧书🍥",
+        "pinned_tweet_id": "2091424273349193934",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069160672672546816/1791185946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101391930638942209/5VZ4C__l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 1261,
+          "like_count": 20955,
+          "listed_count": 2,
+          "media_count": 176,
+          "tweet_count": 3433
+        },
+        "url": "https://t.co/vMj4wbILEU",
+        "username": "BlackCrow1966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

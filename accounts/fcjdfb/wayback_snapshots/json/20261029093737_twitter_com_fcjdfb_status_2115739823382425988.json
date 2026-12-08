@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115739823382425988",
+    "created_at": "2026-10-29T09:37:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:37:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115739823382425988"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1797535583096733696",
+          "start": 3,
+          "username": "LoneStar6072"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115739823382425988",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115637274868318646",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LoneStar6072: 我已向联合国儿童权利委员会递交了我朋友做的中国跨性别现状调查数据文件，他因为这个事被晶了，所以只能我去做。\n中文版是他发给我的原文件，我翻译之后做了个英文版并发给委员会\n我认为这件事必须要有人去做，哪怕为此跌的粉碎。 https://t.co…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115637213824421888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVxA1juaEAAEaSi.jpg",
+        "width": 942
+      },
+      {
+        "height": 454,
+        "media_key": "3_2115637213832851456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVxA1jwasAAHKYo.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115637213820223488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVxA1jtaAAAFJxj.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115637213849681920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVxA1j0bgAAngoz.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115739823382425988",
+        "created_at": "2026-10-29T09:37:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:37:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115739823382425988"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1797535583096733696",
+              "start": 3,
+              "username": "LoneStar6072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115739823382425988",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115637274868318646",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LoneStar6072: 我已向联合国儿童权利委员会递交了我朋友做的中国跨性别现状调查数据文件，他因为这个事被晶了，所以只能我去做。\n中文版是他发给我的原文件，我翻译之后做了个英文版并发给委员会\n我认为这件事必须要有人去做，哪怕为此跌的粉碎。 https://t.co…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115637213824421888",
+            "3_2115637213832851456",
+            "3_2115637213820223488",
+            "3_2115637213849681920"
+          ]
+        },
+        "author_id": "1797535583096733696",
+        "conversation_id": "2115637274868318646",
+        "created_at": "2026-10-29T02:50:07.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115637274868318646"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sc5npn2KTU",
+              "end": 132,
+              "expanded_url": "https://x.com/LoneStar6072/status/2115637274868318646/photo/1",
+              "media_key": "3_2115637213824421888",
+              "start": 109,
+              "url": "https://t.co/Sc5npn2KTU"
+            },
+            {
+              "display_url": "pic.x.com/Sc5npn2KTU",
+              "end": 132,
+              "expanded_url": "https://x.com/LoneStar6072/status/2115637274868318646/photo/1",
+              "media_key": "3_2115637213832851456",
+              "start": 109,
+              "url": "https://t.co/Sc5npn2KTU"
+            },
+            {
+              "display_url": "pic.x.com/Sc5npn2KTU",
+              "end": 132,
+              "expanded_url": "https://x.com/LoneStar6072/status/2115637274868318646/photo/1",
+              "media_key": "3_2115637213820223488",
+              "start": 109,
+              "url": "https://t.co/Sc5npn2KTU"
+            },
+            {
+              "display_url": "pic.x.com/Sc5npn2KTU",
+              "end": 132,
+              "expanded_url": "https://x.com/LoneStar6072/status/2115637274868318646/photo/1",
+              "media_key": "3_2115637213849681920",
+              "start": 109,
+              "url": "https://t.co/Sc5npn2KTU"
+            },
+            {
+              "display_url": "x.com/poca2381/statu…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/poca2381/status/2115158850311692600",
+              "start": 133,
+              "url": "https://t.co/B5cBvTgcWH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115637274868318646",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115637213824421888"
+          },
+          {
+            "media_key": "3_2115637213832851456"
+          },
+          {
+            "media_key": "3_2115637213820223488"
+          },
+          {
+            "media_key": "3_2115637213849681920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1501,
+          "like_count": 75,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115158850311692600",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我已向联合国儿童权利委员会递交了我朋友做的中国跨性别现状调查数据文件，他因为这个事被晶了，所以只能我去做。\n中文版是他发给我的原文件，我翻译之后做了个英文版并发给委员会\n我认为这件事必须要有人去做，哪怕为此跌的粉碎。 https://t.co/Sc5npn2KTU https://t.co/B5cBvTgcWH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2115739823382425988",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115096862869139456/uPU2LMz9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 429,
+          "following_count": 56,
+          "like_count": 1589,
+          "listed_count": 0,
+          "media_count": 291,
+          "tweet_count": 2653
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-03T07:47:52.000Z",
+        "description": "為平權事業奮鬥終生.\n18｜無證含糖跨女🏳️‍⚧️/同類可fo｜是一隻仙鶴🎋\nHRT💊24.10.6-至今 牆內同名平權up主\n毒舌｜攝影｜日常｜喜歡ボカロ｜喜歡劍道/弓道\n夢想是當一名P主！\n一般通過尼龍萌新\n姐姐@sengonzen24174\n妹妹@SakuraAmesaki\n小徒弟@MingQiSJDY",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 108,
+                "username": "sengonzen24174"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "SakuraAmesaki"
+              },
+              {
+                "end": 155,
+                "start": 144,
+                "username": "MingQiSJDY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu",
+                "end": 23,
+                "expanded_url": "https://t.me/ERCesu",
+                "start": 0,
+                "url": "https://t.co/b28IHo92Th"
+              }
+            ]
+          }
+        },
+        "id": "1797535583096733696",
+        "is_identity_verified": false,
+        "location": "白粧都",
+        "most_recent_tweet_id": "2115658721913454676",
+        "name": "陽春 葵🌻",
+        "pinned_tweet_id": "2104446295180296233",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797535583096733696/1779970363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110377717497827329/yz2UazBZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 619,
+          "following_count": 374,
+          "like_count": 3474,
+          "listed_count": 2,
+          "media_count": 159,
+          "tweet_count": 662
+        },
+        "url": "https://t.co/b28IHo92Th",
+        "username": "LoneStar6072",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128530828942782472"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128531038737776684",
+    "created_at": "2026-12-03T16:45:20.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:45:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128531038737776684"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "原租客急走，家具全送！关于网传幸福里404室传言系不实信息，已核验可正常入住。",
+          "display_url": "anjia-zufang.pages.dev/#/house/h404",
+          "end": 36,
+          "expanded_url": "https://anjia-zufang.pages.dev/#/house/h404",
+          "images": [
+            {
+              "height": 1086,
+              "url": "https://pbs.twimg.com/news_img/2126524542499901440/ZLmrQUtV?format=jpg&name=orig",
+              "width": 1448
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2126524542499901440/ZLmrQUtV?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 13,
+          "status": 200,
+          "title": "【同城急租】两室一厅只要444元/月？房东急租拎包入住",
+          "unwound_url": "https://anjia-zufang.pages.dev/#/house/h404",
+          "url": "https://t.co/AfW9pxrPg9"
+        },
+        {
+          "display_url": "pic.x.com/7iwcoOahrS",
+          "end": 60,
+          "expanded_url": "https://x.com/fcjdfb/status/2128531038737776684/photo/1",
+          "media_key": "3_2128530828942782472",
+          "start": 37,
+          "url": "https://t.co/7iwcoOahrS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128531038737776684",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128530828942782472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "跟林莫玩某人推荐网页游戏\nhttps://t.co/AfW9pxrPg9 https://t.co/7iwcoOahrS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1872,
+        "media_key": "3_2128530828942782472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoPgvCaMAgrgK_.jpg",
+        "width": 3431
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128530828942782472"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128531038737776684",
+        "created_at": "2026-12-03T16:45:20.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:45:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128531038737776684"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "原租客急走，家具全送！关于网传幸福里404室传言系不实信息，已核验可正常入住。",
+              "display_url": "anjia-zufang.pages.dev/#/house/h404",
+              "end": 36,
+              "expanded_url": "https://anjia-zufang.pages.dev/#/house/h404",
+              "images": [
+                {
+                  "height": 1086,
+                  "url": "https://pbs.twimg.com/news_img/2126524542499901440/ZLmrQUtV?format=jpg&name=orig",
+                  "width": 1448
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126524542499901440/ZLmrQUtV?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 13,
+              "status": 200,
+              "title": "【同城急租】两室一厅只要444元/月？房东急租拎包入住",
+              "unwound_url": "https://anjia-zufang.pages.dev/#/house/h404",
+              "url": "https://t.co/AfW9pxrPg9"
+            },
+            {
+              "display_url": "pic.x.com/7iwcoOahrS",
+              "end": 60,
+              "expanded_url": "https://x.com/fcjdfb/status/2128531038737776684/photo/1",
+              "media_key": "3_2128530828942782472",
+              "start": 37,
+              "url": "https://t.co/7iwcoOahrS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128531038737776684",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128530828942782472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跟林莫玩某人推荐网页游戏\nhttps://t.co/AfW9pxrPg9 https://t.co/7iwcoOahrS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2128531038737776684",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 53,
+          "like_count": 2327,
+          "listed_count": 0,
+          "media_count": 437,
+          "tweet_count": 3786
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

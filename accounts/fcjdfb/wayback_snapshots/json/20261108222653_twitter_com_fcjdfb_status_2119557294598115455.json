@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2119557294598115455",
+    "created_at": "2026-11-08T22:26:53.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T23:26:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119557294598115455"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Weixinart/stat…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/Weixinart/status/2119223775610753505",
+          "start": 3,
+          "url": "https://t.co/do3RMSFjgZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119557294598115455",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119223775610753505",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "修了 https://t.co/do3RMSFjgZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1498,
+        "media_key": "3_2119223772347523072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWj-yvZWYAAn_s_.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2119557294598115455",
+        "created_at": "2026-11-08T22:26:53.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T23:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119557294598115455"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Weixinart/stat…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/Weixinart/status/2119223775610753505",
+              "start": 3,
+              "url": "https://t.co/do3RMSFjgZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119557294598115455",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119223775610753505",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "修了 https://t.co/do3RMSFjgZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119223772347523072"
+          ]
+        },
+        "author_id": "1287258532027478016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2119223775610753505",
+        "created_at": "2026-11-08T00:21:36.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:21:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119223775610753505"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dycy1cXT5o",
+              "end": 144,
+              "expanded_url": "https://x.com/Weixinart/status/2119223775610753505/photo/1",
+              "media_key": "3_2119223772347523072",
+              "start": 121,
+              "url": "https://t.co/Dycy1cXT5o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119223775610753505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119223772347523072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 44277,
+          "like_count": 859,
+          "quote_count": 15,
+          "reply_count": 53,
+          "retweet_count": 94
+        },
+        "reply_settings": "everyone",
+        "text": "马斯克小人善变：2018年特斯拉对LGBTQ+包容性得满分，发帖庆祝。MAGA网友喷特斯拉搞政治正确，马斯克直接怼回去：“你们看我们搞LGBT不爽就别买车啊”。但他转型MAGA后就变成“我一直反对这个，甚至为救回孩子买了推特” 。@谷大白话 https://t.co/Dycy1cXT5o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119557294598115455",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 48,
+          "like_count": 1814,
+          "listed_count": 0,
+          "media_count": 340,
+          "tweet_count": 3095
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-26T05:29:51.000Z",
+        "description": "画者/自俄乌战争开战，日记体数码绘画《乌克兰·每一天》持续进行中#Ukraineeveryday https://t.co/t9Xmr8wnAz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "umma.umich.edu/exhibitions/20…",
+                "end": 72,
+                "expanded_url": "https://umma.umich.edu/exhibitions/2016/xu-weixin-monumental-portraits",
+                "start": 49,
+                "url": "https://t.co/t9Xmr8wnAz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xuweixinart.com",
+                "end": 23,
+                "expanded_url": "http://www.xuweixinart.com/",
+                "start": 0,
+                "url": "https://t.co/Ai05rmgZuj"
+              }
+            ]
+          }
+        },
+        "id": "1287258532027478016",
+        "is_identity_verified": false,
+        "location": "New York, NY",
+        "most_recent_tweet_id": "2119477161526694187",
+        "name": "weixinart",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1287258532027478016/1667914290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062293711233372160/nmVth_kQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41309,
+          "following_count": 1472,
+          "like_count": 99144,
+          "listed_count": 148,
+          "media_count": 10355,
+          "tweet_count": 29242
+        },
+        "url": "https://t.co/Ai05rmgZuj",
+        "username": "Weixinart",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

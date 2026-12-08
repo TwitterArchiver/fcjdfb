@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111718721349964107",
+    "created_at": "2026-10-18T18:21:58.000Z",
+    "display_text_range": [
+      25,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T19:21:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111885515310182649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1498687249768194057",
+          "start": 0,
+          "username": "Optron_x"
+        },
+        {
+          "end": 24,
+          "id": "1664627530425352192",
+          "start": 10,
+          "username": "MGlimpze26770"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111885515310182649",
+    "in_reply_to_user_id": "1498687249768194057",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111881414878843285",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Optron_x @MGlimpze26770 补凝聚更说明存在缺陷啊，无非还是修修补补。何谈尊重，谷值监测的先决条件是激素水平必须进入稳态。七天的所谓数据量完全没有参考意义。实在难评对临床医学的尊重"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T18:21:58.000Z",
+        "display_text_range": [
+          25,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111885515310182649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1498687249768194057",
+              "start": 0,
+              "username": "Optron_x"
+            },
+            {
+              "end": 24,
+              "id": "1664627530425352192",
+              "start": 10,
+              "username": "MGlimpze26770"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111885515310182649",
+        "in_reply_to_user_id": "1498687249768194057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111881414878843285",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Optron_x @MGlimpze26770 补凝聚更说明存在缺陷啊，无非还是修修补补。何谈尊重，谷值监测的先决条件是激素水平必须进入稳态。七天的所谓数据量完全没有参考意义。实在难评对临床医学的尊重"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498687249768194057",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T18:05:40.000Z",
+        "display_text_range": [
+          23,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:05:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111881414878843285"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 22,
+              "id": "1664627530425352192",
+              "start": 8,
+              "username": "MGlimpze26770"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111881414878843285",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111879756866371678",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb @MGlimpze26770 你说的改变不了医学事实是指？我说的典型用法和你说的不冲突，但是有些方面与为了安全等原因规定的严谨的用法不完全符合，但是也达到了一定的效果。临床实践永远是大于理论的。取谷值监测是对复杂代谢与内分泌系统的尊重而不是弄个人脑想简单的数学模型上去。不够的话补补凝胶。这个是很早的practice了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111885515310182649",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 368,
+          "following_count": 57,
+          "like_count": 1553,
+          "listed_count": 0,
+          "media_count": 240,
+          "tweet_count": 2327
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-01T15:51:38.000Z",
+        "description": "QUARTZ",
+        "id": "1498687249768194057",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111884803377361115",
+        "name": "Optron",
+        "pinned_tweet_id": "1820205825358762180",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1789459005531987968/JdA_AKS4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 778,
+          "following_count": 4641,
+          "like_count": 37062,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 4338
+        },
+        "url": "",
+        "username": "Optron_x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-02T13:38:36.000Z",
+        "description": "some shades of grey with burgundy",
+        "id": "1664627530425352192",
+        "is_identity_verified": false,
+        "location": "yacht in Xi'an",
+        "most_recent_tweet_id": "2111884698477809911",
+        "name": "Mizty_Glimpze",
+        "pinned_tweet_id": "1823045493007810875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1664627530425352192/1685714852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1664634188371197954/SkghuZI6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 403,
+          "like_count": 9444,
+          "listed_count": 2,
+          "media_count": 872,
+          "tweet_count": 8278
+        },
+        "url": "",
+        "username": "MGlimpze26770",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

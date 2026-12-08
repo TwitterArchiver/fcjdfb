@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2123686886388683024",
+    "created_at": "2026-11-20T07:56:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:56:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123686886388683024"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1894548093905084416",
+          "start": 3,
+          "username": "oooodjdjd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123686886388683024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1007
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122996575160914305",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @oooodjdjd: 面试官： 你好，来面试的是吧？\n\n黄仁勋： 是的，面试官，我叫黄仁勋。\n\n面试官： 什么学历啊？\n\n黄仁勋： 本科毕业于美国俄勒冈州立大学，硕士读的是斯坦福大学。\n\n面试官： 你这本科是个双非啊，研究生还读了个民办，你这学历不太行啊。之前在哪工作过…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1508,
+        "media_key": "3_2122996557025001472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZmHtjaQAAW0Xc.jpg",
+        "width": 1314
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2123686886388683024",
+        "created_at": "2026-11-20T07:56:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:56:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123686886388683024"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1894548093905084416",
+              "start": 3,
+              "username": "oooodjdjd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123686886388683024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1007
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122996575160914305",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @oooodjdjd: 面试官： 你好，来面试的是吧？\n\n黄仁勋： 是的，面试官，我叫黄仁勋。\n\n面试官： 什么学历啊？\n\n黄仁勋： 本科毕业于美国俄勒冈州立大学，硕士读的是斯坦福大学。\n\n面试官： 你这本科是个双非啊，研究生还读了个民办，你这学历不太行啊。之前在哪工作过…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122996557025001472"
+          ]
+        },
+        "author_id": "1894548093905084416",
+        "conversation_id": "2122996575160914305",
+        "created_at": "2026-11-18T10:13:21.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:13:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122996575160914305"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gG1E4M3p4z",
+              "end": 172,
+              "expanded_url": "https://x.com/oooodjdjd/status/2122996575160914305/photo/1",
+              "media_key": "3_2122996557025001472",
+              "start": 149,
+              "url": "https://t.co/gG1E4M3p4z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122996575160914305",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122996557025001472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "面试官： 你好，来面试的是吧？\n\n黄仁勋： 是的，面试官，我叫黄仁勋。\n\n面试官： 什么学历啊？\n\n黄仁勋： 本科毕业于美国俄勒冈州立大学，硕士读的是斯坦福大学。\n\n面试官： 你这本科是个双非啊，研究生还读了个民办，你这学历不太行啊。之前在哪工作过？\n\n黄仁勋： 我1993年的时候创立了英伟达。\n\n面试官： 你创业过呀？那你这稳定性也不太行啊。你还有什么项目经历吗？\n\n黄仁勋： 呃，我们公司的显卡推动了全球AI算力的发展。\n\n面试官： 那你具体负责了哪个板块？\n\n黄仁勋： 我负责的是整体战略和技术路线。\n\n面试官： 哦，那就是光指挥不干活是吧？行，缺乏项目经验呗。\n\n黄仁勋： 我主要是负责公司的管理和发展。\n\n面试官： 那你有什么核心竞争力呢？\n\n黄仁勋： 我把英伟达做成了全球最有价值的科技公司之一。\n\n面试官： 但平台大不代表你个人能力强啊。\n\n黄仁勋： 但是公司是我创立的。\n\n面试官： 创业经历我们一般不算作正式的工作经历。那你会什么软件啊？\n\n黄仁勋： 呃，CUDA和AI计算架构……\n\n面试官： Excel和PPT会吗？\n\n黄仁勋： 不太熟悉。\n\n面试官： 哦，那就是基础办公能力也不行。那会喝酒吗？\n\n黄仁勋： 呃，不会。\n\n面试官： 那就是不懂人情世故。你抗压能力怎么样啊？\n\n黄仁勋： 我经历过公司濒临破产，也经历过几次行业危机。\n\n面试官： 那一天工作12小时能接受吗？\n\n黄仁勋： 好吧，那咱们有双休吗？\n\n面试官： 这个有的，我们一个月休两天。\n\n黄仁勋： 那薪资怎么样？\n\n面试官： 试用期3500，不交社保，转正4000，有五险没一金。\n\n黄仁勋： 我之前的薪资不是这个水平……唉，算了。\n\n面试官： 行，那你还有什么问题吗？没有问题的话，你可以走了。\n\n黄仁勋： 那我这是被录取了吗？\n\n面试官： 啊，没有啊，你没有通过我们公司的面试。\n\n黄仁勋： 为什么？\n\n面试官： 你今年多大了？\n\n黄仁勋： 63岁。\n\n面试官： 哦，我们公司是不招35岁以上的人的，你太老了。\n\n黄仁勋： 那你叫我来面试干嘛？\n\n面试官： 谁让你穿个皮衣装年轻啊？我看你那简历照片，还以为那满头白毛是染的呢。白耽误我这么久时间！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1893,
+          "impression_count": 1794670,
+          "like_count": 11009,
+          "quote_count": 88,
+          "reply_count": 145,
+          "retweet_count": 1007
+        },
+        "reply_settings": "everyone",
+        "text": "面试官： 你好，来面试的是吧？\n\n黄仁勋： 是的，面试官，我叫黄仁勋。\n\n面试官： 什么学历啊？\n\n黄仁勋： 本科毕业于美国俄勒冈州立大学，硕士读的是斯坦福大学。\n\n面试官： 你这本科是个双非啊，研究生还读了个民办，你这学历不太行啊。之前在哪工作过？\n\n黄仁勋： 我1993年的时候创立了英伟达。 https://t.co/gG1E4M3p4z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123686886388683024",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 51,
+          "like_count": 2032,
+          "listed_count": 0,
+          "media_count": 392,
+          "tweet_count": 3492
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-26T00:40:49.000Z",
+        "description": "深耕AI/web3领域猎头 欢迎甲方和顶级求职者投递简历合作\n简历投递路口：私信orTG：@oooodjdjd\nmeme付费代打：高质量岗位推送私人群，求职知识库，深度简历优化，入行职业咨询，模拟面试，AI/web3求职陪跑\n\n🐱meme喜欢用莫名其妙的视角解释 AI·商业·求职",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 45,
+                "username": "oooodjdjd"
+              }
+            ]
+          }
+        },
+        "id": "1894548093905084416",
+        "is_identity_verified": false,
+        "location": "Canyon Rim, UT",
+        "most_recent_tweet_id": "2123677745939206625",
+        "name": "meme",
+        "pinned_tweet_id": "2101278585407324533",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894548093905084416/1775381024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949422290019790848/6cIshmX2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24426,
+          "following_count": 633,
+          "like_count": 13842,
+          "listed_count": 80,
+          "media_count": 1651,
+          "tweet_count": 8438
+        },
+        "url": "",
+        "username": "oooodjdjd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

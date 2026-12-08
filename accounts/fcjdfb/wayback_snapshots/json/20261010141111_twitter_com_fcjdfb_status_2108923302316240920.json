@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108923302316240920",
+    "created_at": "2026-10-10T14:11:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:11:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108923302316240920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2037909112055300096",
+          "start": 3,
+          "username": "QueerLawWatchCN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108923302316240920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108840304925098133",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QueerLawWatchCN: 跨国镇压成为人权理事会本届焦点：首份国别报告指向俄罗斯，多国点名中国🇺🇳🇷🇺🇨🇳🇭🇰🏳️‍🌈\n\n2026年9月7日至10月7日，联合国人权理事会（Human Rights Council）第63届会议在日内瓦举行。“跨国镇压”（tran…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108923302316240920",
+        "created_at": "2026-10-10T14:11:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:11:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108923302316240920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2037909112055300096",
+              "start": 3,
+              "username": "QueerLawWatchCN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108923302316240920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108840304925098133",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QueerLawWatchCN: 跨国镇压成为人权理事会本届焦点：首份国别报告指向俄罗斯，多国点名中国🇺🇳🇷🇺🇨🇳🇭🇰🏳️‍🌈\n\n2026年9月7日至10月7日，联合国人权理事会（Human Rights Council）第63届会议在日内瓦举行。“跨国镇压”（tran…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037909112055300096",
+        "conversation_id": "2108840304925098133",
+        "created_at": "2026-10-10T08:41:23.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108840304925098133"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108840304925098133",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "webtv.un.org/en/asset/k1x/k…",
+                "end": 1218,
+                "expanded_url": "https://webtv.un.org/en/asset/k1x/k1xsbqaq6r",
+                "start": 1195,
+                "url": "https://t.co/XAOwldXvwi"
+              },
+              {
+                "display_url": "webtv.un.org/en/asset/k1q/k…",
+                "end": 1242,
+                "expanded_url": "https://webtv.un.org/en/asset/k1q/k1qoz9ohtr",
+                "start": 1219,
+                "url": "https://t.co/68paBEF8XJ"
+              },
+              {
+                "display_url": "webtv.un.org/en/asset/k13/k…",
+                "end": 1266,
+                "expanded_url": "https://webtv.un.org/en/asset/k13/k133exifib",
+                "start": 1243,
+                "url": "https://t.co/gVkj7Sr3lF"
+              }
+            ]
+          },
+          "text": "跨国镇压成为人权理事会本届焦点：首份国别报告指向俄罗斯，多国点名中国🇺🇳🇷🇺🇨🇳🇭🇰🏳️‍🌈\n\n2026年9月7日至10月7日，联合国人权理事会（Human Rights Council）第63届会议在日内瓦举行。“跨国镇压”（transnational repression）成为多场对话的共同主题，指的是一国政府越过国界，追究和恐吓身在他国的批评者。任意拘留问题工作组（Working Group on Arbitrary Detention）把它定为年度报告的专题，俄罗斯人权状况特别报告员提交了联合国第一份针对单一国家的跨国镇压报告，秘书长关于报复问题的年度报告也引出多国对中国的点名。\n\n9月15日，工作组副主席向理事会介绍，跨国镇压有三类手段：绑架、移交和强制遣返等人身手段；缺席审判、引渡请求、国际刑警组织红色通报和剥夺国籍等法律手段，这一类目前增长最快；以及间谍软件、黑客攻击等数字手段。工作组还指出，一国够不着批评者本人时，就在国内逮捕其亲属，这些亲属实际上成了人质。工作组表示，执行这类引渡请求的国家会成为任意拘留的参与方，要求各国对引渡设置司法审查、遵守不推回原则，并认真审查红色通报。\n\n9月21日，俄罗斯人权状况特别报告员 Mariana Katzarova 提交报告《无处安全：把恐惧统治输出到境外》（Nowhere is Safe: Exporting the Rule of Fear Beyond Borders）。报告依据近400起个案，缺席判决从2022年的4起增至2025年的157起。她举例说，2019年格鲁吉亚公民 Zelimkhan Khangoshvili 在柏林被枪杀，德国法院认定凶手受俄罗斯政府指令行事；国际刑警组织监督机构2024年审查的涉俄案件中，约半数被认定不合规。她还指出，俄罗斯最高法院2023年把“国际LGBT运动”认定为极端组织，这一认定会跟随当事人到境外。她建议各国依普遍管辖权调查此类案件，并对责任人实施定向制裁。\n\n9月23日至24日讨论秘书长报复问题报告时，英国表示，报告显示中国的跨国镇压仍在继续，包括针对香港民主活动人士刘珈汶（Carmen Lau）。澳大利亚代表加拿大、澳大利亚和新西兰，对中国“包括在境外”报复人权捍卫者表示深切关注。德国表示，即使在日内瓦，人权捍卫者也因发声而被监视和恐吓。亚洲人权与发展论坛（FORUM-ASIA）提到中国人权律师卢思位被老挝遣返中国一案。一名流亡的香港民主活动人士通过视频发言说，自己被悬赏100万港元，70岁的父亲正在狱中。\n\n中国代表在答辩中表示，香港事务纯属中国内政，有关人员被起诉或审判“并非因为其与联合国合作，而是因为其行为触犯了法律”，并称人权卫士的标签“不是免死金牌”。白俄罗斯和朝鲜在对话中为俄罗斯辩护，称特别报告员的报告出于政治目的。\n\n会议录像：\nhttps://t.co/XAOwldXvwi\nhttps://t.co/68paBEF8XJ\nhttps://t.co/gVkj7Sr3lF"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1328,
+          "like_count": 39,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "跨国镇压成为人权理事会本届焦点：首份国别报告指向俄罗斯，多国点名中国🇺🇳🇷🇺🇨🇳🇭🇰🏳️‍🌈\n\n2026年9月7日至10月7日，联合国人权理事会（Human Rights Council）第63届会议在日内瓦举行。“跨国镇压”（transnational"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108923302316240920",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 73,
+          "like_count": 1324,
+          "listed_count": 0,
+          "media_count": 215,
+          "tweet_count": 2018
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:08:39.000Z",
+        "description": "这里是阿冬。\n联系/投稿请私信或邮箱📮queerlawwatchcn@gmail.com\n关注全球LGBTQ运动经验和法律实践🏳️‍🌈🏳️‍⚧️，为关注中国的LGBTQ行动者提供他山之石。\ntracking queer law & policy globally | personal",
+        "id": "2037909112055300096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108840304925098133",
+        "name": "阿冬的酷儿法律观察",
+        "pinned_tweet_id": "2068670204628910335",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037909112055300096/1774712007",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047360437906182144/TuWas3GX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2679,
+          "following_count": 1416,
+          "like_count": 1565,
+          "listed_count": 7,
+          "media_count": 51,
+          "tweet_count": 478
+        },
+        "url": "",
+        "username": "QueerLawWatchCN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

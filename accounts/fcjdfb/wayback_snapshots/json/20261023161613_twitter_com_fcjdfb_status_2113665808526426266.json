@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113665792629985280"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2113665808526426266",
+    "created_at": "2026-10-23T16:16:13.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T17:16:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113665808526426266"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FbX0PufAhv",
+          "end": 167,
+          "expanded_url": "https://x.com/fcjdfb/status/2113665808526426266/photo/1",
+          "media_key": "3_2113665792629985280",
+          "start": 144,
+          "url": "https://t.co/FbX0PufAhv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113665808526426266",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113665792629985280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "草\n为何这几天订酒店人这么多\n这也不是啥旅游旺季也没啥事吧\n然后到我住酒店的时候仅剩套房了\n别说这打光和装修还是可以的\n依旧爱华住会tv    华住会简直是最理工男的一群人  你以为酒店客房是玩游戏呢  往里面放不同品质家具乱摆npc满意度就上来了是吧  而且华住会越高档酒店就家具越好 太抽象了这些人\n我只能说这老板就是不懂住宿 实在好奇那么多钱平常住些什么 \n不行把设计团队退了    一个老生常谈的问题华住会灯光过白不够柔这事竟然没人意识到吗？？？\n你装修可以用料低但是外在也不能差啊，你哪怕纯科技墙面但不能难看啊不是"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "草\n为何这几天订酒店人这么多\n这也不是啥旅游旺季也没啥事吧\n然后到我住酒店的时候仅剩套房了\n别说这打光和装修还是可以的\n依旧爱华住会tv    华住会简直是最理工男的一群人  你以为酒店客房是玩游戏呢  往里面放不同品质家具乱摆npc满意度就上来了是吧  而且华住会越高档酒店就家具越好 https://t.co/FbX0PufAhv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3414,
+        "media_key": "3_2113665792629985280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU_1vea0AA9yjD.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113665792629985280"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2113665808526426266",
+        "created_at": "2026-10-23T16:16:13.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:16:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113665808526426266"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FbX0PufAhv",
+              "end": 167,
+              "expanded_url": "https://x.com/fcjdfb/status/2113665808526426266/photo/1",
+              "media_key": "3_2113665792629985280",
+              "start": 144,
+              "url": "https://t.co/FbX0PufAhv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113665808526426266",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113665792629985280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "草\n为何这几天订酒店人这么多\n这也不是啥旅游旺季也没啥事吧\n然后到我住酒店的时候仅剩套房了\n别说这打光和装修还是可以的\n依旧爱华住会tv    华住会简直是最理工男的一群人  你以为酒店客房是玩游戏呢  往里面放不同品质家具乱摆npc满意度就上来了是吧  而且华住会越高档酒店就家具越好 太抽象了这些人\n我只能说这老板就是不懂住宿 实在好奇那么多钱平常住些什么 \n不行把设计团队退了    一个老生常谈的问题华住会灯光过白不够柔这事竟然没人意识到吗？？？\n你装修可以用料低但是外在也不能差啊，你哪怕纯科技墙面但不能难看啊不是"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "草\n为何这几天订酒店人这么多\n这也不是啥旅游旺季也没啥事吧\n然后到我住酒店的时候仅剩套房了\n别说这打光和装修还是可以的\n依旧爱华住会tv    华住会简直是最理工男的一群人  你以为酒店客房是玩游戏呢  往里面放不同品质家具乱摆npc满意度就上来了是吧  而且华住会越高档酒店就家具越好 https://t.co/FbX0PufAhv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2113665808526426266",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 56,
+          "like_count": 1577,
+          "listed_count": 0,
+          "media_count": 269,
+          "tweet_count": 2516
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

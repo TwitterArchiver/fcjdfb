@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118404687359848697",
+    "created_at": "2026-11-05T18:06:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T19:06:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118404687359848697"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1684032926542069760",
+          "start": 3,
+          "username": "eazymoney888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118404687359848697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 115
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118205129312928223",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eazymoney888: TikTok CEO 周受资查了后台数据，扒掉了所有 AI 搞钱博主的底裤：\n\n现在做 AI 视频的人，比看的人都多，播放量占比连个位数都不到。\n\n一群人每天闷头研究提示词、批量起号，结果全在自嗨，沦为卖课佬的韭菜。… https://t.c…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 87600,
+        "height": 1920,
+        "media_key": "13_2118204273494577152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118204273494577152/img/E3UdUt1UpjH1CpRU.jpg",
+        "public_metrics": {
+          "view_count": 87659
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118204273494577152/vid/avc1/1080x1920/ULj4fR1mB-8YS6IT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118204273494577152/vid/avc1/720x1280/YObTG3OLD86YIBU8.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118204273494577152/vid/avc1/480x852/m_kTCvtOYvAEWsDA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118204273494577152/pl/heEOR0zzBvPQ2_GN.m3u8?v=dd8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118204273494577152/vid/avc1/320x568/Z_NW-9KxJJRw66BH.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118404687359848697",
+        "created_at": "2026-11-05T18:06:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T19:06:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118404687359848697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1684032926542069760",
+              "start": 3,
+              "username": "eazymoney888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118404687359848697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 115
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118205129312928223",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eazymoney888: TikTok CEO 周受资查了后台数据，扒掉了所有 AI 搞钱博主的底裤：\n\n现在做 AI 视频的人，比看的人都多，播放量占比连个位数都不到。\n\n一群人每天闷头研究提示词、批量起号，结果全在自嗨，沦为卖课佬的韭菜。… https://t.c…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118204273494577152"
+          ]
+        },
+        "author_id": "1684032926542069760",
+        "conversation_id": "2118205129312928223",
+        "created_at": "2026-11-05T04:53:51.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118205129312928223"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4MYt2UZNBI",
+              "end": 132,
+              "expanded_url": "https://x.com/eazymoney888/status/2118205129312928223/video/1",
+              "media_key": "13_2118204273494577152",
+              "start": 109,
+              "url": "https://t.co/4MYt2UZNBI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118205129312928223",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118204273494577152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "TikTok CEO 周受资查了后台数据，扒掉了所有 AI 搞钱博主的底裤：\n\n现在做 AI 视频的人，比看的人都多，播放量占比连个位数都不到。\n\n一群人每天闷头研究提示词、批量起号，结果全在自嗨，沦为卖课佬的韭菜。\n\n搞钱最怕的就是拿战术上的勤奋，掩盖方向上的脑残。平台算法和观众兜里的钱都不傻，大家刷手机想看的是活生生的人和真实的情绪，不是毫无灵魂的电子垃圾。\n\n现在满街都是 AI 合成脸，敢露脸、敢讲真话、哪怕带点瑕疵的真人，反而成了最稀缺的印钞机。\n\n醒醒吧，别再幻想靠全自动 AI 躺赚了。你手里的号现在是在批量生产电子垃圾，还是真刀真枪做真人 IP？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 596,
+          "impression_count": 167257,
+          "like_count": 840,
+          "quote_count": 18,
+          "reply_count": 100,
+          "retweet_count": 115
+        },
+        "reply_settings": "everyone",
+        "text": "TikTok CEO 周受资查了后台数据，扒掉了所有 AI 搞钱博主的底裤：\n\n现在做 AI 视频的人，比看的人都多，播放量占比连个位数都不到。\n\n一群人每天闷头研究提示词、批量起号，结果全在自嗨，沦为卖课佬的韭菜。 https://t.co/4MYt2UZNBI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118404687359848697",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 441,
+          "following_count": 49,
+          "like_count": 1643,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 2914
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T02:48:44.000Z",
+        "description": "法学生→科技创业者 → AI 时代第一批受益者（资产 A8）\n关注 AI、科技与商业正在发生的变化（搞钱xHustle）\n分享趋势、公司、产品，以及背后的商业逻辑 \nBuilding 长青科技｜长期主义｜爱财惜命｜开源复利\n\nAI · Business · Finance · Philosophy · Life⁠",
+        "id": "1684032926542069760",
+        "is_identity_verified": false,
+        "location": "San Jose, California, USA",
+        "most_recent_tweet_id": "2118365674884235342",
+        "name": "周周聊搞钱",
+        "pinned_tweet_id": "2118355756248666235",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684032926542069760/1786986729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089399841625653248/Ygfb6xm3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7554,
+          "following_count": 6621,
+          "like_count": 7109,
+          "listed_count": 8,
+          "media_count": 253,
+          "tweet_count": 7553
+        },
+        "url": "",
+        "username": "eazymoney888",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

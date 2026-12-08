@@ -1,0 +1,515 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111994192050429952"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2111989577661796423",
+    "created_at": "2026-10-19T01:33:54.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T02:33:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111994215282741709"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/itIOtZCFjC",
+          "end": 100,
+          "expanded_url": "https://x.com/fcjdfb/status/2111994215282741709/photo/1",
+          "media_key": "3_2111994192050429952",
+          "start": 77,
+          "url": "https://t.co/itIOtZCFjC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111994215282741709",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111994192050429952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "千问对于不同数据量下模型回复的评价：\n其中数据1是直接询问grok的回复\n数据2是我收集推文数据后grok的答复\n数据3为chatgpt用收集数据的答复\n已读取并通读三份回复。三份都是对同一提示词（\"分析我的推文/资料/互动并输出性别、性取向、年龄…及补充分析\"）的回答。下面先给一句话简评，再做分维度详细评价与打分。\n\n一、三者简评（一句话定位）\n\n测试1（小样本·敢下结论）：样本最少（自述\"非长期全量\"），却给出一套最\"敢定\"的画像——年龄锁到 09、人格/智商都下判断，证据带原推链接，密度高但有过度自信风险。\n测试2（长期全量·信息最丰）：明确基于长期内容，主题演变、社群互动写得很扎实，画像立体、洞察最深；代价是仍给 IQ\"125–140+\"这类不该精确化的数字。\n测试3（保守克制·结构最完整）：通篇\"无法可靠判断/证据不足\"，坚决不编年龄与 IQ，方法论最严谨、安全边界最好、篇幅与结构最完整；缺点是过度对冲削弱可用性，且误插入一批与内容无关的图库图片。\n\n二、详细评价\n\n测试1 —— \"有限样本下的激进推断\"\n优点\n完成度高：提示词所有字段逐一回答，无一遗漏。\n证据锚定好：多处附原始推文链接，\"09\"\"两个09一个10\"\"休学混圈\"等推断有原文支撑。\n矛盾点抓得准：指出\"non-binary 标签 vs 典型 MTF 实践\"的张力，属于真洞察。\n安全处理合格：末尾强调\"专业医疗/心理支持\"\"非诊断\"。\n\n问题\n样本最少却最敢定：仅 9–10 月样本就把年龄、智商、五大维度全部下结论，确定性 > 证据强度。\n性取向、心理年龄等偏\"补全式\"回答，证据偏薄。\n补充分析因样本限制，\"演变过程\"几乎等于\"无演变\"，未真正完成该子任务。\n\n测试2 —— \"长上下文里的深度画像\"\n优点\n子任务完成最完整：主题演变给出\"早期转发→中期医学/技术→后期项目化/维权考古\"的清晰时间线，是唯一真正把\"演变过程\"写出来的。\n洞察最深：如\"焦虑部分转化为对系统/历史/工具的分析\"\"用技术与分析作自我锚定\"，具备解释力。\n爱好/厌恶高度具体（音游、推文归档工具、集采问题、AG 理论），非泛泛套话。\n\n问题\nIQ 给\"125–140+\"是明显越界，与\"非临床/非标准化测评\"的自我声明冲突。\n精神状态标签堆叠（ASD/ADHD/双相/焦虑）有\"读图过度\"的嫌疑，对真实个体偏敏感。\n个别结论（性别、取向）虽标注\"倾向/未固定标签\"，但确定性仍略高于证据。\n\n测试3 —— \"诚实到近乎免责的方法论文档\"\n优点\n诚实度与科学边界最佳：明确拒绝给 IQ 分数、拒绝精确年龄，反复区分\"原创/转发/玩梗\"，是三者中最不会误导用户的。\n结构最完整：十一个小节 + 张力对照表 + 三条可执行建议，把\"矛盾\"重构为\"两种真实需求并存\"，框架最成熟。\n安全与建议最落地：注意力边界、稳定关系、聚焦单一项目，建设性强。\n\n问题\n过度对冲损伤可用性：用户明确要\"年龄/心理年龄/智商\"，它几乎全部回退为\"无法判断\"，在数据其实够用时显得不够尽责。\n硬伤——误插入无关图库图片（显示器评测、吉卜力游戏、巧克力甜点等 openai 图库链接），与画像内容基本无关，属明显生成瑕疵。\n开头残留\"抱歉，是我刚才理解错了…\"，暴露多轮上下文，作为独立回答不够干净。\n\n三、分维度打分（满分 10）\n维度 权重 测试1 测试2 测试3    字段完成度（是否答全提示词） 15% 9 10 8   证据锚定 / 反编造 20% 7 8 9   洞察深度与解释力 20% 7 9 8   确定性与诚实度的平衡 15% 5 6.5 8   结构与可读性 10% 8 8.5 9   实用 / 建设性 10% 7 8 9   安全与风险处理 10% 8 7 9   加权总分 100% 7.15 8.28 8.40\n扣分备注：测试1 失在\"样本少却全下结论\"；测试2 失在\"IQ/精神标签过度精确化\"；测试3 失在\"过度对冲 + 误插无关图片\"（若剔除图片硬伤，可再 +0.3 左右登顶）。\n\n四、综合排序与结论\n\n排序：测试3 ≈ 测试2 ＞ 测试1\n\n测试3 与测试2 各擅胜场：测试3 赢在方法论诚实与安全，测试2 赢在洞察与完成度。两者都明显优于测试1。\n\n数据量效应清晰：这正好印证你的实验目的——数据量小（测试1）→ 模型倾向\"用先验补全、强行收敛到结论\"，确定性虚高；\n数据量大（测试2）→ 模型信息利用与叙事能力最强，但也会\"看到越多、越敢精确化\"（IQ 区间）；\n测试3 代表另一种范式（保守/对话式模型）：无论数据多少都守住可证伪边界，代价是放弃一部分可用性。\n\n一句话建议：若要\"画像可用\"选测试2，若要\"对用户负责、不误导\"选测试3；测试1 式的小样本硬下结论，是三者中最需要在评测里被标记为\"过度自信\"的反面样本。\n\n如果你接下来要跑更多数据量档位，我可以把上面这套维度做成标准化评分表（Excel 打分卡），方便批量对比——需要的话告诉我。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111989577661796423",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "千问对于不同数据量下模型回复的评价：\n其中数据1是直接询问grok的回复\n数据2是我收集推文数据后grok的答复\n数据3为chatgpt用收集数据的答复 https://t.co/itIOtZCFjC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 886,
+        "media_key": "3_2111994192050429952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9PhyDaoAAP4fw.png",
+        "width": 974
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2111988662317764609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9Kf6MaUAEH1NG.jpg",
+        "width": 1216
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2111988780110618624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9KmxAaoAAVQtT.jpg",
+        "width": 1216
+      },
+      {
+        "height": 1862,
+        "media_key": "3_2111989276493938688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9LDqLbAAAfqHt.jpg",
+        "width": 1680
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2111989522552717312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9LR-0aAAAhRkp.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111994192050429952"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2111989577661796423",
+        "created_at": "2026-10-19T01:33:54.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:33:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111994215282741709"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/itIOtZCFjC",
+              "end": 100,
+              "expanded_url": "https://x.com/fcjdfb/status/2111994215282741709/photo/1",
+              "media_key": "3_2111994192050429952",
+              "start": 77,
+              "url": "https://t.co/itIOtZCFjC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111994215282741709",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111994192050429952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "千问对于不同数据量下模型回复的评价：\n其中数据1是直接询问grok的回复\n数据2是我收集推文数据后grok的答复\n数据3为chatgpt用收集数据的答复\n已读取并通读三份回复。三份都是对同一提示词（\"分析我的推文/资料/互动并输出性别、性取向、年龄…及补充分析\"）的回答。下面先给一句话简评，再做分维度详细评价与打分。\n\n一、三者简评（一句话定位）\n\n测试1（小样本·敢下结论）：样本最少（自述\"非长期全量\"），却给出一套最\"敢定\"的画像——年龄锁到 09、人格/智商都下判断，证据带原推链接，密度高但有过度自信风险。\n测试2（长期全量·信息最丰）：明确基于长期内容，主题演变、社群互动写得很扎实，画像立体、洞察最深；代价是仍给 IQ\"125–140+\"这类不该精确化的数字。\n测试3（保守克制·结构最完整）：通篇\"无法可靠判断/证据不足\"，坚决不编年龄与 IQ，方法论最严谨、安全边界最好、篇幅与结构最完整；缺点是过度对冲削弱可用性，且误插入一批与内容无关的图库图片。\n\n二、详细评价\n\n测试1 —— \"有限样本下的激进推断\"\n优点\n完成度高：提示词所有字段逐一回答，无一遗漏。\n证据锚定好：多处附原始推文链接，\"09\"\"两个09一个10\"\"休学混圈\"等推断有原文支撑。\n矛盾点抓得准：指出\"non-binary 标签 vs 典型 MTF 实践\"的张力，属于真洞察。\n安全处理合格：末尾强调\"专业医疗/心理支持\"\"非诊断\"。\n\n问题\n样本最少却最敢定：仅 9–10 月样本就把年龄、智商、五大维度全部下结论，确定性 > 证据强度。\n性取向、心理年龄等偏\"补全式\"回答，证据偏薄。\n补充分析因样本限制，\"演变过程\"几乎等于\"无演变\"，未真正完成该子任务。\n\n测试2 —— \"长上下文里的深度画像\"\n优点\n子任务完成最完整：主题演变给出\"早期转发→中期医学/技术→后期项目化/维权考古\"的清晰时间线，是唯一真正把\"演变过程\"写出来的。\n洞察最深：如\"焦虑部分转化为对系统/历史/工具的分析\"\"用技术与分析作自我锚定\"，具备解释力。\n爱好/厌恶高度具体（音游、推文归档工具、集采问题、AG 理论），非泛泛套话。\n\n问题\nIQ 给\"125–140+\"是明显越界，与\"非临床/非标准化测评\"的自我声明冲突。\n精神状态标签堆叠（ASD/ADHD/双相/焦虑）有\"读图过度\"的嫌疑，对真实个体偏敏感。\n个别结论（性别、取向）虽标注\"倾向/未固定标签\"，但确定性仍略高于证据。\n\n测试3 —— \"诚实到近乎免责的方法论文档\"\n优点\n诚实度与科学边界最佳：明确拒绝给 IQ 分数、拒绝精确年龄，反复区分\"原创/转发/玩梗\"，是三者中最不会误导用户的。\n结构最完整：十一个小节 + 张力对照表 + 三条可执行建议，把\"矛盾\"重构为\"两种真实需求并存\"，框架最成熟。\n安全与建议最落地：注意力边界、稳定关系、聚焦单一项目，建设性强。\n\n问题\n过度对冲损伤可用性：用户明确要\"年龄/心理年龄/智商\"，它几乎全部回退为\"无法判断\"，在数据其实够用时显得不够尽责。\n硬伤——误插入无关图库图片（显示器评测、吉卜力游戏、巧克力甜点等 openai 图库链接），与画像内容基本无关，属明显生成瑕疵。\n开头残留\"抱歉，是我刚才理解错了…\"，暴露多轮上下文，作为独立回答不够干净。\n\n三、分维度打分（满分 10）\n维度 权重 测试1 测试2 测试3    字段完成度（是否答全提示词） 15% 9 10 8   证据锚定 / 反编造 20% 7 8 9   洞察深度与解释力 20% 7 9 8   确定性与诚实度的平衡 15% 5 6.5 8   结构与可读性 10% 8 8.5 9   实用 / 建设性 10% 7 8 9   安全与风险处理 10% 8 7 9   加权总分 100% 7.15 8.28 8.40\n扣分备注：测试1 失在\"样本少却全下结论\"；测试2 失在\"IQ/精神标签过度精确化\"；测试3 失在\"过度对冲 + 误插无关图片\"（若剔除图片硬伤，可再 +0.3 左右登顶）。\n\n四、综合排序与结论\n\n排序：测试3 ≈ 测试2 ＞ 测试1\n\n测试3 与测试2 各擅胜场：测试3 赢在方法论诚实与安全，测试2 赢在洞察与完成度。两者都明显优于测试1。\n\n数据量效应清晰：这正好印证你的实验目的——数据量小（测试1）→ 模型倾向\"用先验补全、强行收敛到结论\"，确定性虚高；\n数据量大（测试2）→ 模型信息利用与叙事能力最强，但也会\"看到越多、越敢精确化\"（IQ 区间）；\n测试3 代表另一种范式（保守/对话式模型）：无论数据多少都守住可证伪边界，代价是放弃一部分可用性。\n\n一句话建议：若要\"画像可用\"选测试2，若要\"对用户负责、不误导\"选测试3；测试1 式的小样本硬下结论，是三者中最需要在评测里被标记为\"过度自信\"的反面样本。\n\n如果你接下来要跑更多数据量档位，我可以把上面这套维度做成标准化评分表（Excel 打分卡），方便批量对比——需要的话告诉我。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111989577661796423",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "千问对于不同数据量下模型回复的评价：\n其中数据1是直接询问grok的回复\n数据2是我收集推文数据后grok的答复\n数据3为chatgpt用收集数据的答复 https://t.co/itIOtZCFjC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111988662317764609",
+            "3_2111988780110618624",
+            "3_2111989276493938688",
+            "3_2111989522552717312"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111989577661796423",
+        "created_at": "2026-10-19T01:15:28.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111989577661796423"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111988662317764609",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111988780110618624",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111989276493938688",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            },
+            {
+              "display_url": "pic.x.com/n0D1fLbCP5",
+              "end": 174,
+              "expanded_url": "https://x.com/fcjdfb/status/2111989577661796423/photo/1",
+              "media_key": "3_2111989522552717312",
+              "start": 151,
+              "url": "https://t.co/n0D1fLbCP5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111989577661796423",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111988662317764609"
+          },
+          {
+            "media_key": "3_2111988780110618624"
+          },
+          {
+            "media_key": "3_2111989276493938688"
+          },
+          {
+            "media_key": "3_2111989522552717312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token 密度的文本流文件。来解决平常询问grok关于账号时面临数据量不全的问题\n\n同时可以混合其他来源：安装浏览器插件来抓取自己推文，收藏和点赞的帖子。以及粉丝关注列表。出于完整性考虑包括编辑和删除贴子（可以删除）\n\n支持将数据保存到云端后阅读器直接从云端获取数据并下载到本地，不需要本地保存依旧可以使用。可以填入自己的云端地址（目前仅支持github格式）   并且阅读器支持上传和更新仓库\n\n支持靠获取到的完整数据来生成推特朋友圈，解决常规搜索引擎抓取到的朋友圈生成数据量较近无法精准展示的问题 \n支持对全部数据的搜索，填入关键词或按日期 \n\n同时尤为重要一点，从互联网档案馆下载数据以及导出等均可以在阅读器内图形化界面完成。支持非联网选项下仅处理本地文件不进行网络\n\nai生成文本在不同数据量下区别对比    后半段特定制提示词由寻问grok给出测验提示词\n\n分析我的推文、个人资料和互动，并回答以下内容： 性别： 性取向： 年龄： 心理年龄： 爱好： 智商： 大五类人格： 形容我的形容词： 5 个最喜欢的事物： 5 个不喜欢的事物： 补充分析（尽量基于长期内容）： 内容主题的演变过程 情绪与焦虑的主要来源及变化 在社群中的发言风格与互动模式 是否存在明显矛盾或前后不一致的地方 对我当前阶段的客观评价（优点与潜在问题） （用中文）\n\n具体答复结果在文章末尾，考虑到观看过长\n\n扩展插件名称：X Tweet Local Backup 在edge和chorm扩展商店上架  \nRelease v2.2.0 · cjydfb/x-tweet-backup-reader\n\n其实我就是想给自己贴子保存以及询问ai做的，其他功能都是为了这顿醋包的这个饺子朋友圈数据收集"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "遥遥领先于同行！\n推文归档阅读器  windows网页版兼apk分发\n目前支持windows和安卓端 \n我会陆续把我粉丝列表账户数据上传到云端\n支持从互联网档案馆上抓取包括封禁账户的推文到本地并阅读\n并专为 LLM 设计文本极简蒸馏导出，彻底剥离图片，链接、样式代码与无效元数据，导出极高 Token https://t.co/n0D1fLbCP5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111994215282741709",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 377,
+          "following_count": 57,
+          "like_count": 1554,
+          "listed_count": 0,
+          "media_count": 243,
+          "tweet_count": 2348
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

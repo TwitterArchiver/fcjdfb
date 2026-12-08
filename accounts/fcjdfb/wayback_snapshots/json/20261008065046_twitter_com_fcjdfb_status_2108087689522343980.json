@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2108087689522343980",
+    "created_at": "2026-10-08T06:50:46.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T07:50:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108087689522343980"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/XiaoFanawa/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/XiaoFanawa/status/2107509495190712682",
+          "start": 3,
+          "url": "https://t.co/yUzwePhLMD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108087689522343980",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107509495190712682",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我是 https://t.co/yUzwePhLMD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2108087689522343980",
+        "created_at": "2026-10-08T06:50:46.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T07:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108087689522343980"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/XiaoFanawa/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/XiaoFanawa/status/2107509495190712682",
+              "start": 3,
+              "url": "https://t.co/yUzwePhLMD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108087689522343980",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107509495190712682",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是 https://t.co/yUzwePhLMD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1943590246064775168",
+        "conversation_id": "2107509495190712682",
+        "created_at": "2026-10-06T16:33:13.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107509495190712682"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107509495190712682",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 14652,
+          "like_count": 522,
+          "quote_count": 8,
+          "reply_count": 66,
+          "retweet_count": 72
+        },
+        "reply_settings": "everyone",
+        "text": "不自残不od不抽烟不喝酒，就享受最原汁原味的痛苦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108087689522343980",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 72,
+          "like_count": 1247,
+          "listed_count": 0,
+          "media_count": 210,
+          "tweet_count": 1952
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-11T08:36:57.000Z",
+        "description": "",
+        "id": "1943590246064775168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107757412602032515",
+        "name": "原神二班 soft",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943590246064775168/1789960634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201098658693122/FrwXwFWD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 277,
+          "like_count": 7908,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 1061
+        },
+        "url": "",
+        "username": "XiaoFanawa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

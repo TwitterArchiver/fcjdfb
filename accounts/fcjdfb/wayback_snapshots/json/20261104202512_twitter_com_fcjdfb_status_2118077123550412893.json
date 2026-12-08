@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2118077123550412893",
+    "created_at": "2026-11-04T20:25:12.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T21:25:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118077123550412893"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118077123550412893",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我是有点恐（顺直）女\n我算是可以说被搞怕了\n都说顺直顺直有没有可能也包括顺直女啊\n难道许多跨女因为被男的恶心多就没想过世上有许多顺直女？？？\n这些人素质行为比顺直男也好不到哪去，你要是不想惹什么事情避开任何可能有交际的事情\n比如容易被认出指派性别情况去女厕\nsz男让人厌恶sz女是让人畏惧🤮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2118077123550412893",
+        "created_at": "2026-11-04T20:25:12.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T21:25:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118077123550412893"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118077123550412893",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是有点恐（顺直）女\n我算是可以说被搞怕了\n都说顺直顺直有没有可能也包括顺直女啊\n难道许多跨女因为被男的恶心多就没想过世上有许多顺直女？？？\n这些人素质行为比顺直男也好不到哪去，你要是不想惹什么事情避开任何可能有交际的事情\n比如容易被认出指派性别情况去女厕\nsz男让人厌恶sz女是让人畏惧🤮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2118077123550412893",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 438,
+          "following_count": 47,
+          "like_count": 1635,
+          "listed_count": 0,
+          "media_count": 316,
+          "tweet_count": 2865
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

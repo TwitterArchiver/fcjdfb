@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2127327263217926263",
+    "created_at": "2026-11-30T19:27:10.000Z",
+    "display_text_range": [
+      41,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:27:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127484603971899401"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2047433069116719104",
+          "start": 0,
+          "username": "N552AA8"
+        },
+        {
+          "end": 18,
+          "id": "1543753719451242496",
+          "start": 9,
+          "username": "4x_n2ym3"
+        },
+        {
+          "end": 30,
+          "id": "1645828092953231371",
+          "start": 19,
+          "username": "Snow_Xue_3"
+        },
+        {
+          "end": 40,
+          "id": "2070767316229554176",
+          "start": 31,
+          "username": "Cafwwwww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127484603971899401",
+    "in_reply_to_user_id": "2047433069116719104",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127327263217926263",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@N552AA8 @4x_n2ym3 @Snow_Xue_3 @Cafwwwww 想来😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2127327247971524608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXI3GhaIAAzM7h.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2127327263217926263",
+        "created_at": "2026-11-30T19:27:10.000Z",
+        "display_text_range": [
+          41,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127484603971899401"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2047433069116719104",
+              "start": 0,
+              "username": "N552AA8"
+            },
+            {
+              "end": 18,
+              "id": "1543753719451242496",
+              "start": 9,
+              "username": "4x_n2ym3"
+            },
+            {
+              "end": 30,
+              "id": "1645828092953231371",
+              "start": 19,
+              "username": "Snow_Xue_3"
+            },
+            {
+              "end": 40,
+              "id": "2070767316229554176",
+              "start": 31,
+              "username": "Cafwwwww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127484603971899401",
+        "in_reply_to_user_id": "2047433069116719104",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127327263217926263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@N552AA8 @4x_n2ym3 @Snow_Xue_3 @Cafwwwww 想来😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127327247971524608"
+          ]
+        },
+        "author_id": "2047433069116719104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127327263217926263",
+        "created_at": "2026-11-30T09:01:58.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:01:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127327263217926263"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1543753719451242496",
+              "start": 5,
+              "username": "4x_n2ym3"
+            },
+            {
+              "end": 27,
+              "id": "1645828092953231371",
+              "start": 16,
+              "username": "Snow_Xue_3"
+            },
+            {
+              "end": 37,
+              "id": "2047433069116719104",
+              "start": 29,
+              "username": "N552AA8"
+            },
+            {
+              "end": 48,
+              "id": "2070767316229554176",
+              "start": 39,
+              "username": "Cafwwwww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcRQZ2L5ZQ",
+              "end": 72,
+              "expanded_url": "https://x.com/N552AA8/status/2127327263217926263/photo/1",
+              "media_key": "3_2127327247971524608",
+              "start": 49,
+              "url": "https://t.co/LcRQZ2L5ZQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127327263217926263",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127327247971524608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 454,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神秘仪式\n@4x_n2ym3 \n@Snow_Xue_3 \n@N552AA8 \n@Cafwwwww https://t.co/LcRQZ2L5ZQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2127484603971899401",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 52,
+          "like_count": 2232,
+          "listed_count": 0,
+          "media_count": 422,
+          "tweet_count": 3703
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:51:07.000Z",
+        "description": "08/mtf/ENTP-T/ASD/C-PTSD/ADHD/ALevel高二数学高数物理化学心理/双相混合性发作/BPD/重度焦虑/重度失眠/家长不稳定党/hrt：2024-8-25/ 小证：2024-12-15/坐标上海/oder💊/长在春风中，活在药效里！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "n552aa.github.io",
+                "end": 23,
+                "expanded_url": "http://n552aa.github.io",
+                "start": 0,
+                "url": "https://t.co/ugd1wwbKjr"
+              }
+            ]
+          }
+        },
+        "id": "2047433069116719104",
+        "is_identity_verified": false,
+        "location": "参宿四",
+        "most_recent_tweet_id": "2127416010512953836",
+        "name": "N552AA🍥🍜🍣🍕💊🍫（八代目）",
+        "pinned_tweet_id": "2127307545786327353",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047433261555576832/tJJpmxLi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1229,
+          "following_count": 214,
+          "like_count": 791,
+          "listed_count": 3,
+          "media_count": 44,
+          "tweet_count": 374
+        },
+        "url": "https://t.co/ugd1wwbKjr",
+        "username": "N552AA8",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-04T00:29:15.000Z",
+        "description": "赛博社恐/08 沪/性别不明/含糖25.08/目前使用gnrha/明日方舟×arcaea联动享受者 对立厨/maimai新手/chunithm瓶颈/间歇性潜水/99.99%回fo/备用号@�����",
+        "id": "1543753719451242496",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2127391307614347739",
+        "name": "4x.n2ym3_酵素",
+        "pinned_tweet_id": "2100072181577257039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543753719451242496/1765199277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122661037631832064/xZvlfICz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 4019,
+          "like_count": 4674,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1167
+        },
+        "url": "",
+        "username": "4x_n2ym3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-11T16:36:24.000Z",
+        "description": "✝️普瑞巴林重度依赖✝️ \n推友巡回中，私信互fo喵\n 普通的上海入 | Oder | 长发男（mtf？）| 超级大s | 战绩：三刷抢救室 | 持证含糖 | hrt2025.11 🍥 | 生产日期 2010.3.16 | 家暴党（假支持真反对） | 平时发点日常 |",
+        "id": "1645828092953231371",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127481334344081498",
+        "name": "雪🍥",
+        "pinned_tweet_id": "2125309271143502227",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1645828092953231371/1793002725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123747214501842945/yV9JL_8F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 100,
+          "like_count": 2658,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 182
+        },
+        "url": "",
+        "username": "Snow_Xue_3",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T07:14:17.000Z",
+        "description": "17 / 高三 / 上海 / mtf🏳️‍⚧️ / 全栈开发 / 中抑 / 音游 / 摄影 / 互fo私信喵\n老婆：@Xiaoyi_0324\n有凝胶卖",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 58,
+                "username": "Xiaoyi_0324"
+              }
+            ]
+          }
+        },
+        "id": "2070767316229554176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127327565098754534",
+        "name": "Cafwww🍥",
+        "pinned_tweet_id": "2101135428581728310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070767316229554176/1782556132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070769559909629952/Wx-dX3JX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 115,
+          "like_count": 3737,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 620
+        },
+        "url": "",
+        "username": "Cafwwwww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      }
+    ],
+    "conversation_id": "2120331520066175326",
+    "created_at": "2026-11-11T01:43:22.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T02:43:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120331520066175326"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2120331520066175326",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我看下来  觉得fable这种思路没问题吧\n看到有人说梁文锋专注不做专项图形视频训练原因也是这个\n我讲讲我个人的一些专业了解\n无论游戏还是3d动画或者影视行业后期\n几乎走的路径都是小资产各个东西分开来进行制作然后模块化组合。这样模型来程序制作显然是符合工业流程和习惯的。而且这样有很多优势，比如模型只负责模型制作但是管线可以自己需求来，而且部分资产可以选择加还算不加或者加在哪里改动\n视频专项模型就类似于2d作画，整个画面一次固定生产。而且还没有原画之类步骤，就是直接生成了一段连续图。整个画面的所有东西都没法具体来改动，只能继续抽卡或者重新生成，没有任何资源分可以使用\n不过也不是一点优势也没有​，非工业级/轻量级生产比如广告创意、短剧、以及个人独立创作者而言，原本就无力负担昂贵的工业管线制作，要按工业来需要对技术有了解和成熟的团队。端到端抽卡即便可控性差，边际成本在这种情况下反而具有优势。尤其要考虑此场景下的学习难度和掌握耗时"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我看下来  觉得fable这种思路没问题吧\n看到有人说梁文锋专注不做专项图形视频训练原因也是这个\n我讲讲我个人的一些专业了解\n无论游戏还是3d动画或者影视行业后期"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2120331520066175326",
+        "created_at": "2026-11-11T01:43:22.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:43:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120331520066175326"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120331520066175326",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我看下来  觉得fable这种思路没问题吧\n看到有人说梁文锋专注不做专项图形视频训练原因也是这个\n我讲讲我个人的一些专业了解\n无论游戏还是3d动画或者影视行业后期\n几乎走的路径都是小资产各个东西分开来进行制作然后模块化组合。这样模型来程序制作显然是符合工业流程和习惯的。而且这样有很多优势，比如模型只负责模型制作但是管线可以自己需求来，而且部分资产可以选择加还算不加或者加在哪里改动\n视频专项模型就类似于2d作画，整个画面一次固定生产。而且还没有原画之类步骤，就是直接生成了一段连续图。整个画面的所有东西都没法具体来改动，只能继续抽卡或者重新生成，没有任何资源分可以使用\n不过也不是一点优势也没有​，非工业级/轻量级生产比如广告创意、短剧、以及个人独立创作者而言，原本就无力负担昂贵的工业管线制作，要按工业来需要对技术有了解和成熟的团队。端到端抽卡即便可控性差，边际成本在这种情况下反而具有优势。尤其要考虑此场景下的学习难度和掌握耗时"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我看下来  觉得fable这种思路没问题吧\n看到有人说梁文锋专注不做专项图形视频训练原因也是这个\n我讲讲我个人的一些专业了解\n无论游戏还是3d动画或者影视行业后期"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2120331520066175326",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 48,
+          "like_count": 1864,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 3224
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

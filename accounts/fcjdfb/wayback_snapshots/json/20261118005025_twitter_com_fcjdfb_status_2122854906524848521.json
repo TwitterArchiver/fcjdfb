@@ -1,0 +1,197 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122854906524848521",
+    "created_at": "2026-11-18T00:50:25.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:48:25.000Z",
+      "edits_remaining": 3,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122854404261093587",
+      "2122854858080608374",
+      "2122854906524848521"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2122854906524848521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉\n唉这样的恋情现实里根本不存在吧\n或者可能有类似的亲密关系但更像是亲情？而不是带有爱情式的"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122854404261093587",
+        "created_at": "2026-11-18T00:48:25.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:48:25.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122854404261093587",
+          "2122854858080608374",
+          "2122854906524848521"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122854404261093587",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122854858080608374",
+        "created_at": "2026-11-18T00:50:13.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:48:25.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122854404261093587",
+          "2122854858080608374",
+          "2122854906524848521"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122854858080608374",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉\n唉这样的恋情现实里根本不存在吧\n或者可能有类似的亲密关系但更像是亲情？而不是带有恋爱式的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122854906524848521",
+        "created_at": "2026-11-18T00:50:25.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:48:25.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122854404261093587",
+          "2122854858080608374",
+          "2122854906524848521"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122854906524848521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉\n唉这样的恋情现实里根本不存在吧\n或者可能有类似的亲密关系但更像是亲情？而不是带有爱情式的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉真的不是很想「主要还是没空  有空啥都好说」    给人提供情绪价值\n累的半死还基本都是照顾别人\n平常确实没情感需求能这么说吧🤔\n一想到还是很羡慕有的人恋爱关系不需要去为了对方提供情绪价值，还可能双方都能默契到不缺失承诺和安全，已经不需要去考虑维护亲密情的状态\n想想好像很二次元似恋情唉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122854906524848521",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 49,
+          "like_count": 1990,
+          "listed_count": 0,
+          "media_count": 378,
+          "tweet_count": 3413
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108975629777690624",
+        "3_2108975635830063104",
+        "3_2108975641408495616",
+        "3_2108975647540625408"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Drinks",
+          "id": "834828264786898945",
+          "name": "Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Generic Drinks",
+          "id": "834828445238431744",
+          "name": "Generic Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Coffee",
+          "id": "850442647088971776",
+          "name": "Coffee"
+        }
+      }
+    ],
+    "conversation_id": "2108975653328736482",
+    "created_at": "2026-10-10T17:39:13.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T18:39:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108975653328736482"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5EgSjBHS49",
+          "end": 104,
+          "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+          "media_key": "3_2108975629777690624",
+          "start": 81,
+          "url": "https://t.co/5EgSjBHS49"
+        },
+        {
+          "display_url": "pic.x.com/5EgSjBHS49",
+          "end": 104,
+          "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+          "media_key": "3_2108975635830063104",
+          "start": 81,
+          "url": "https://t.co/5EgSjBHS49"
+        },
+        {
+          "display_url": "pic.x.com/5EgSjBHS49",
+          "end": 104,
+          "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+          "media_key": "3_2108975641408495616",
+          "start": 81,
+          "url": "https://t.co/5EgSjBHS49"
+        },
+        {
+          "display_url": "pic.x.com/5EgSjBHS49",
+          "end": 104,
+          "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+          "media_key": "3_2108975647540625408",
+          "start": 81,
+          "url": "https://t.co/5EgSjBHS49"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108975653328736482",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108975629777690624"
+      },
+      {
+        "media_key": "3_2108975635830063104"
+      },
+      {
+        "media_key": "3_2108975641408495616"
+      },
+      {
+        "media_key": "3_2108975647540625408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在北京跟朋友三里屯玩了\n顺利有加店竟然有coffee还能剪头\n这个地方景还行\n朋友给我拍了好几张    索尼直出好看的\n\n剪一次380还不含烫😡给朋友剪哭了避雷 https://t.co/5EgSjBHS49"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2108975629777690624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSWKVTa4AAJtzM.jpg",
+        "width": 1616
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2108975635830063104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSWKr2awAAjF4G.jpg",
+        "width": 1616
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2108975641408495616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSWLAoa4AAXrKh.jpg",
+        "width": 1616
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2108975647540625408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSWLXebwAAN8Vp.jpg",
+        "width": 1616
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108975629777690624",
+            "3_2108975635830063104",
+            "3_2108975641408495616",
+            "3_2108975647540625408"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Coffee",
+              "id": "850442647088971776",
+              "name": "Coffee"
+            }
+          }
+        ],
+        "conversation_id": "2108975653328736482",
+        "created_at": "2026-10-10T17:39:13.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:39:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108975653328736482"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5EgSjBHS49",
+              "end": 104,
+              "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+              "media_key": "3_2108975629777690624",
+              "start": 81,
+              "url": "https://t.co/5EgSjBHS49"
+            },
+            {
+              "display_url": "pic.x.com/5EgSjBHS49",
+              "end": 104,
+              "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+              "media_key": "3_2108975635830063104",
+              "start": 81,
+              "url": "https://t.co/5EgSjBHS49"
+            },
+            {
+              "display_url": "pic.x.com/5EgSjBHS49",
+              "end": 104,
+              "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+              "media_key": "3_2108975641408495616",
+              "start": 81,
+              "url": "https://t.co/5EgSjBHS49"
+            },
+            {
+              "display_url": "pic.x.com/5EgSjBHS49",
+              "end": 104,
+              "expanded_url": "https://x.com/fcjdfb/status/2108975653328736482/photo/1",
+              "media_key": "3_2108975647540625408",
+              "start": 81,
+              "url": "https://t.co/5EgSjBHS49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108975653328736482",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108975629777690624"
+          },
+          {
+            "media_key": "3_2108975635830063104"
+          },
+          {
+            "media_key": "3_2108975641408495616"
+          },
+          {
+            "media_key": "3_2108975647540625408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在北京跟朋友三里屯玩了\n顺利有加店竟然有coffee还能剪头\n这个地方景还行\n朋友给我拍了好几张    索尼直出好看的\n\n剪一次380还不含烫😡给朋友剪哭了避雷 https://t.co/5EgSjBHS49"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108975653328736482",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 73,
+          "like_count": 1349,
+          "listed_count": 0,
+          "media_count": 218,
+          "tweet_count": 2034
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

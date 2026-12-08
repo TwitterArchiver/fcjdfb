@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115972755246207184",
+    "created_at": "2026-10-30T09:57:56.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T10:57:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116107324825973059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1737785359730352128",
+          "start": 0,
+          "username": "yanyanchishenme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116107324825973059",
+    "in_reply_to_user_id": "1737785359730352128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116028106519564385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yanyanchishenme 我试试"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115972755246207184",
+        "created_at": "2026-10-30T09:57:56.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:57:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116107324825973059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1737785359730352128",
+              "start": 0,
+              "username": "yanyanchishenme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116107324825973059",
+        "in_reply_to_user_id": "1737785359730352128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116028106519564385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanyanchishenme 我试试"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1737785359730352128",
+        "conversation_id": "2115972755246207184",
+        "created_at": "2026-10-30T04:43:09.000Z",
+        "display_text_range": [
+          8,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:43:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116028106519564385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116028106519564385",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115972755246207184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 自己氯硝西泮，镇静入眠剂量可能不太够，但是压制低级神经中枢是够够的了，起码白天不会出现莫名其妙的胳膊或者腿抽抽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2116107324825973059",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 57,
+          "like_count": 1597,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 2698
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-21T10:41:55.000Z",
+        "description": "困死了，我要睡大觉\n\n呜呜呜X﹏X，没办法睡大觉了，下半年开始失眠了",
+        "id": "1737785359730352128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116102566769807478",
+        "name": "晏晏今天吃什么",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737785359730352128/1750249418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108432744216997888/1swlyIyc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 914,
+          "like_count": 8292,
+          "listed_count": 0,
+          "media_count": 99,
+          "tweet_count": 457
+        },
+        "url": "",
+        "username": "yanyanchishenme",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

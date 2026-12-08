@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2125181965309788189",
+    "created_at": "2026-11-24T10:57:19.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T11:57:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125181965309788189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2035170126082048000",
+          "start": 3,
+          "username": "BlooodyR"
+        },
+        {
+          "end": 27,
+          "id": "1925037602",
+          "start": 14,
+          "username": "Paamee_Ortiz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125181965309788189",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125128960883179949",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BlooodyR: @Paamee_Ortiz me cagan los huevos estas publicaciones hechas con IA"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2125181965309788189",
+        "created_at": "2026-11-24T10:57:19.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:57:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125181965309788189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2035170126082048000",
+              "start": 3,
+              "username": "BlooodyR"
+            },
+            {
+              "end": 27,
+              "id": "1925037602",
+              "start": 14,
+              "username": "Paamee_Ortiz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125181965309788189",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125128960883179949",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BlooodyR: @Paamee_Ortiz me cagan los huevos estas publicaciones hechas con IA"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035170126082048000",
+        "conversation_id": "2125026319268511915",
+        "created_at": "2026-11-24T07:26:41.000Z",
+        "display_text_range": [
+          14,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:26:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125128960883179949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1925037602",
+              "start": 0,
+              "username": "Paamee_Ortiz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125128960883179949",
+        "in_reply_to_user_id": "1925037602",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44549,
+          "like_count": 110,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125026319268511915",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Paamee_Ortiz me cagan los huevos estas publicaciones hechas con IA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2125181965309788189",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 52,
+          "like_count": 2117,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 3579
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T01:42:52.000Z",
+        "description": "",
+        "id": "2035170126082048000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125128960883179949",
+        "name": "BLOOODY_ROOM",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035170244768276483/UFL_pF-I_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 176,
+          "like_count": 8631,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "BlooodyR",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-01T23:59:48.000Z",
+        "description": "- Ideas y consejos para que puedas cultivar una mentalidad inquebrantable.\n- Red de motivación diaria 🧠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pamelaortiz.substack.com",
+                "end": 23,
+                "expanded_url": "http://pamelaortiz.substack.com",
+                "start": 0,
+                "url": "https://t.co/DJuOq4pMDV"
+              }
+            ]
+          }
+        },
+        "id": "1925037602",
+        "is_identity_verified": true,
+        "location": "Top 1% → ",
+        "most_recent_tweet_id": "2125061140782735424",
+        "name": "Pamela Ortiz",
+        "pinned_tweet_id": "2057266027507925262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1925037602/1790963442",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106079433136230400/J0rfjt_r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19336,
+          "following_count": 965,
+          "like_count": 46210,
+          "listed_count": 40,
+          "media_count": 2538,
+          "tweet_count": 49727
+        },
+        "url": "https://t.co/DJuOq4pMDV",
+        "username": "Paamee_Ortiz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

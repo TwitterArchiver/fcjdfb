@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2126198567308333195",
+    "created_at": "2026-11-27T06:16:55.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T07:16:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126198567308333195"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Maxwell_SCU/st…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/Maxwell_SCU/status/2125968317391507656",
+          "start": 35,
+          "url": "https://t.co/WllMa36I3A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126198567308333195",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125968317391507656",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有点让我想起地心说和日心说\n把ai解代入一下这两个大概就好理解了感觉 https://t.co/WllMa36I3A"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2126198567308333195",
+        "created_at": "2026-11-27T06:16:55.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:16:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126198567308333195"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Maxwell_SCU/st…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/Maxwell_SCU/status/2125968317391507656",
+              "start": 35,
+              "url": "https://t.co/WllMa36I3A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126198567308333195",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125968317391507656",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有点让我想起地心说和日心说\n把ai解代入一下这两个大概就好理解了感觉 https://t.co/WllMa36I3A"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "807587246366859264",
+        "conversation_id": "2125968317391507656",
+        "created_at": "2026-11-26T15:02:00.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:53:55.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125966284404015471",
+          "2125968317391507656"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125968317391507656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "几天前，AI 联手数学家证出黎曼猜想的消息刷屏，但当初放出的 1700 万行 Lean 代码根本没法看——机器连“一个实数不等于 1/2，就必大于或小于 1/2”这种废话都要写几十行。\n\n昨天，团队用 Claude 做了一次极度精简，放出了 30 万行可读版 和 7.6 万行紧凑版。把骨架剥出来后，数学界看清了全貌，也得出一个让人五味杂陈的结论：AI 根本没发明什么“外星数学”，它用的全是我们上个世纪就会的老工具。\n\n1974 年，数学大师德利涅证出了有限域上的黎曼猜想（韦伊猜想），模p运算的多项式对应的特征值模长正好是 sqrt{p}——翻译成零点语言，就是所有非平凡零点的实部都严格等于 1/2。当时大家就发现，多项式和整数在结构上惊人地相似，都能做加减乘，都有唯一的素因子分解，甚至连带余除法（余数定理）都一模一样, 照理说把方法搬过来，黎曼猜想也就破了。\n\n问题是因为整数不是函数，整数没法“求导”。你没法对数字“15”求一阶导数、二阶导数；在整数世界里，各个素数 p 之间的整除性质和实数轴上的大小（绝对值）互不连通，根本拼不出一个统一的几何舞台。\n\n既然整数没有自带“几何舞台”和“求导工具”，AI 也没有去从头改写数学公理（人类像孔涅、望月新一、舒尔茨等大师几十年来都在尝试重构底层几何，工程极其浩大），而是把 20 世纪 70–90 年代就已经成熟的酉群自守形式和 Theta 提升（Theta Lifts） 搬了出来，把整数的大小信息和各个素数的整除信息全塞进这个高维容器里。\n\n用“连锁投影”模拟“求导”：在这个容器里，每一次 Theta 提升都相当于一次降维投影。投影一次没用，投影到3次公式已经是好几百项了。但 Claude 凭借超越人类工作记忆上限的推导能力，把几十上百次 Theta 提升像链条一样精密地串联起来。结果到了第几十步，误差项居然奇迹般地抵消了——在效果上完美等效于“求导”。这个工作后面的解读多半会出一些争议和成果，但是正确错误本身不会有问题了，也就是说，黎曼猜想的确被证明了。\n\n这次的证明，并不是说人类没学到新东西。而是AI 这种“把旧工具极限串联、在裸机上硬搭虚拟机”的组合拳，直接帮人类打通了高维解析约束的盲区，证明了很多所谓的“逻辑死胡同”，其实只是人类算力与记忆力以及精力或者说社会发展程度的上限（数学家穷其一生或者半生也许也能干，问题是万一干失败了没成果，吃饭都成问题。）\n\n人类数学家也在证明黎曼猜想上面构建了大量的东西，他们主要是想通过构建新的结构来完成证明。比如用非交换几何死磕的孔涅、搞凝聚数学的舒尔茨，还有直接构建ABC理论的日本数学家望月新一。因为人们认为黎曼猜想这座大山只能用这些新工具才能搞定。\n\n但是AI 却在另一边用 80 年代的“老式蒸汽机零件”，靠着恐怖的组装精度，直接把黎曼猜想这座终极Boss给推平了。\n\n人类数学家之所以绕开“几十次迭代 Theta 提升”这种路线，往往不是因为想不到，而是本能地触发了生理防御机制。在人类思维里，一条引理如果推导到第 4 步出现几百项耦合误差，大脑的注意力与工作记忆就会过载，直觉会警告你：“这条路太脏了，肯定走不通，换个干净的结构吧。” AI 没有审美洁癖，也没有肾上腺素耗竭。它可以面不改色地在 50 层嵌套的解析不等式中保持零失误追踪。这让人意识到：过去一百年里被人类奉为“神圣直觉”的许多数学品味，很大程度上只是大脑为了规避高维计算复杂度而演化出的省力策略。\n\n一个人类博士生或青年教授，如果赌上十年青春去走一条“不建立新理论、只做超高复杂度旧工具组合”的路线，一旦中间某个估计差了一个因子，就是学术生涯的彻底破产，连教职和经费都保不住。\n\n碳基大脑的“工作记忆天花板”被赤裸裸地羞辱了！\n\n意难平啊意难平。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 566,
+          "impression_count": 161318,
+          "like_count": 1375,
+          "quote_count": 44,
+          "reply_count": 85,
+          "retweet_count": 233
+        },
+        "reply_settings": "everyone",
+        "text": "几天前，AI 联手数学家证出黎曼猜想的消息刷屏，但当初放出的 1700 万行 Lean 代码根本没法看——机器连“一个实数不等于 1/2，就必大于或小于 1/2”这种废话都要写几十行。\n\n昨天，团队用 Claude 做了一次极度精简，放出了 30 万行可读版 和 7.6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2126198567308333195",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 53,
+          "like_count": 2141,
+          "listed_count": 0,
+          "media_count": 409,
+          "tweet_count": 3637
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-10T14:06:18.000Z",
+        "description": "码农，神经生物学，数学爱好者，我老婆炒股很厉害",
+        "id": "807587246366859264",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2126154476608421900",
+        "name": "杀马特宅主",
+        "pinned_tweet_id": "2093892476021182656",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1839325136975175680/T2onDrdU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16363,
+          "following_count": 1263,
+          "like_count": 2748,
+          "listed_count": 113,
+          "media_count": 3159,
+          "tweet_count": 22667
+        },
+        "url": "",
+        "username": "Maxwell_SCU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

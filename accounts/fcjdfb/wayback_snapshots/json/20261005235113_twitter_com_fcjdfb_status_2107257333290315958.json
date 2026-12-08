@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2107140558603084062",
+    "created_at": "2026-10-05T23:51:13.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T00:51:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107257333290315958"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107257333290315958",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107140558603084062",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "逃离拉斯维加斯过于你圈日常导致我看的很没感觉，今天电影都适合那种健全又没有什么水平的人看，个人觉得"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2305,
+        "media_key": "3_2107140548243136512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4RKh3aoAACyk5.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2107140558603084062",
+        "created_at": "2026-10-05T23:51:13.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T00:51:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107257333290315958"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107257333290315958",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107140558603084062",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "逃离拉斯维加斯过于你圈日常导致我看的很没感觉，今天电影都适合那种健全又没有什么水平的人看，个人觉得"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107140548243136512"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2107140558603084062",
+        "created_at": "2026-10-05T16:07:12.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T17:07:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107140558603084062"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aMDRbo9rXP",
+              "end": 132,
+              "expanded_url": "https://x.com/fcjdfb/status/2107140558603084062/photo/1",
+              "media_key": "3_2107140548243136512",
+              "start": 109,
+              "url": "https://t.co/aMDRbo9rXP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107140558603084062",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107140548243136512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "今天电影看完了评价一下\n生活多美好给健全b看得，看标题虽然说是生活多美好让观众意识到。但感觉只有让健全b自我代入自我痛哭而已，真正那些会让人察觉生活痛的不在里面。然后电影里面很多动作和语言很多上世纪糟粕外加男权制压迫\n第二部是安妮霍尔，我觉得很典型例子。电影人眼中的xxx（如精神问题），但其实根本不太不相关跟专业知识。知识分子的那种借用某种宏大或概念的理论不过是把他们排除在安全线之外，所以知识分子一定不会跟自己差不多的人相处融洽。好比影片中希望对象学习，到对线真正实施后又恐惧\n第三个逃离拉斯维加斯，这电影不就是把钱全拿去耍，然后天天喝酒在路跟人看对眼然后约一日情结果发现有情感一起。\n比推友阳光"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 174,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天电影看完了评价一下\n生活多美好给健全b看得，看标题虽然说是生活多美好让观众意识到。但感觉只有让健全b自我代入自我痛哭而已，真正那些会让人察觉生活痛的不在里面。然后电影里面很多动作和语言很多上世纪糟粕外加男权制压迫 https://t.co/aMDRbo9rXP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107257333290315958",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 68,
+          "like_count": 1196,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 1884
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

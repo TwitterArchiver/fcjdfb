@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2128493085172916411",
+    "created_at": "2026-12-03T14:14:31.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:14:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128493085172916411"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DON86908900/st…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/DON86908900/status/2128287292687274339",
+          "start": 3,
+          "url": "https://t.co/cEgR0JOPsf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128493085172916411",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128287292687274339",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🤣🤣 https://t.co/cEgR0JOPsf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2128493085172916411",
+        "created_at": "2026-12-03T14:14:31.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128493085172916411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DON86908900/st…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/DON86908900/status/2128287292687274339",
+              "start": 3,
+              "url": "https://t.co/cEgR0JOPsf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128493085172916411",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128287292687274339",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🤣🤣 https://t.co/cEgR0JOPsf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1398835137693900802",
+        "conversation_id": "2128094327066800400",
+        "created_at": "2026-12-03T00:36:46.000Z",
+        "display_text_range": [
+          11,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:36:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128287292687274339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1398891392718364674",
+              "start": 0,
+              "username": "jianmu123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128287292687274339",
+        "in_reply_to_user_id": "1398891392718364674",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8312,
+          "like_count": 103,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128094327066800400",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jianmu123 我猜你大概没读过大学吧！\n现在中国这个地方，只要你考上大学，哪怕只是个大专。录取之后，开学没报到，当地政府就会找到你家里。如果家长敢扣着你，不让上学。当地政府有的是办法让你家长“同意”。至于学费，助学贷款，贫困帮扶，绝对饿不着你。而且，你不会真以为退休老干部组成的“关工委”是摆设吧！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2128493085172916411",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 53,
+          "like_count": 2319,
+          "listed_count": 0,
+          "media_count": 435,
+          "tweet_count": 3779
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-30T02:54:29.000Z",
+        "description": "精神焕发！",
+        "id": "1398835137693900802",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128336521082343606",
+        "name": "八面玲珑的魔丸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1398835137693900802/1792738862",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1398835270988943362/G_qg1_P2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 206,
+          "like_count": 13,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 457
+        },
+        "url": "",
+        "username": "DON86908900",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-30T06:38:00.000Z",
+        "description": "🗽 人间清醒 · 犀利吐槽\n🏖️ 避坑指南 · 日常洞察 \n💸 趋势机会 · 财富思维",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nextme.one/jianmu123",
+                "end": 23,
+                "expanded_url": "https://nextme.one/jianmu123",
+                "start": 0,
+                "url": "https://t.co/vMbF9CC9Wc"
+              }
+            ]
+          }
+        },
+        "id": "1398891392718364674",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128492701876191538",
+        "name": "萧烟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1398891392718364674/1783659029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069300847440457728/G3bD514G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17937,
+          "following_count": 15590,
+          "like_count": 4081,
+          "listed_count": 22,
+          "media_count": 9,
+          "tweet_count": 9811
+        },
+        "url": "https://t.co/vMbF9CC9Wc",
+        "username": "jianmu123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

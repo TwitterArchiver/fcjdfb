@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111718721349964107",
+    "created_at": "2026-10-18T14:39:01.000Z",
+    "display_text_range": [
+      15,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:39:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111829408642179270"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1664627530425352192",
+          "start": 0,
+          "username": "MGlimpze26770"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111829408642179270",
+    "in_reply_to_user_id": "1664627530425352192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "因为你算的是10mg整打，ev油剂注射的半衰期是3.5到5天。七天药物浓度大概剩1/4。所以实际应该隔4天打2、3mg的ev。\n如果暴力一次多量来勉强7天一次，不符合药物半衰期情况。峰谷落差大和雌激素受体脱敏问题\n但因为安瓿瓶设计问题打一次后是要求报废的，如果按照药物半衰期来打其实成本很高。西林瓶不存在这个问题可以多次抽取。\n日雌我没有灰色渠道购买过，我是按照检索一个月之内的日雌价格相关推文得出的，价格就是500。哪怕400也随便被凝聚贴片乱杀\n信源问题在ev设计之初的论文就有些写原研药核心（先灵）拜尔千禧年前以及who赞助的团队也发过一篇。现在注射模拟器底层设定半衰期就是4天"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111821745334395370",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MGlimpze26770 因为你算的是10mg整打，ev油剂注射的半衰期是3.5到5天。七天药物浓度大概剩1/4。所以实际应该隔4天打2、3mg的ev。\n如果暴力一次多量来勉强7天一次，不符合药物半衰期情况。峰谷落差大和雌激素受体脱敏问题"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T14:39:01.000Z",
+        "display_text_range": [
+          15,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:39:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111829408642179270"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1664627530425352192",
+              "start": 0,
+              "username": "MGlimpze26770"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111829408642179270",
+        "in_reply_to_user_id": "1664627530425352192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "因为你算的是10mg整打，ev油剂注射的半衰期是3.5到5天。七天药物浓度大概剩1/4。所以实际应该隔4天打2、3mg的ev。\n如果暴力一次多量来勉强7天一次，不符合药物半衰期情况。峰谷落差大和雌激素受体脱敏问题\n但因为安瓿瓶设计问题打一次后是要求报废的，如果按照药物半衰期来打其实成本很高。西林瓶不存在这个问题可以多次抽取。\n日雌我没有灰色渠道购买过，我是按照检索一个月之内的日雌价格相关推文得出的，价格就是500。哪怕400也随便被凝聚贴片乱杀\n信源问题在ev设计之初的论文就有些写原研药核心（先灵）拜尔千禧年前以及who赞助的团队也发过一篇。现在注射模拟器底层设定半衰期就是4天"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111821745334395370",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MGlimpze26770 因为你算的是10mg整打，ev油剂注射的半衰期是3.5到5天。七天药物浓度大概剩1/4。所以实际应该隔4天打2、3mg的ev。\n如果暴力一次多量来勉强7天一次，不符合药物半衰期情况。峰谷落差大和雌激素受体脱敏问题"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1664627530425352192",
+        "conversation_id": "2111718721349964107",
+        "created_at": "2026-10-18T14:08:34.000Z",
+        "display_text_range": [
+          8,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111821745334395370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111821745334395370",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111753746887971052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 什么时候日雌要4天注射一次了，我刚刚使用计算器计算了四天注射一次的数值，稳定后谷值700+pg/ml左右峰值更是1000pg/ml，我听说EV的药代动力学曲线可能有变化，那么你有什么新的source吗，另外除了巴西een我很少见见过500元以上的针剂，哪怕日雌最最最夸张也就400出头"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111829408642179270",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 360,
+          "following_count": 57,
+          "like_count": 1549,
+          "listed_count": 0,
+          "media_count": 239,
+          "tweet_count": 2304
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-02T13:38:36.000Z",
+        "description": "some shades of grey with burgundy",
+        "id": "1664627530425352192",
+        "is_identity_verified": false,
+        "location": "yacht in Xi'an",
+        "most_recent_tweet_id": "2111827330020847677",
+        "name": "Mizty_Glimpze",
+        "pinned_tweet_id": "1823045493007810875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1664627530425352192/1685714852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1664634188371197954/SkghuZI6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 403,
+          "like_count": 9442,
+          "listed_count": 2,
+          "media_count": 871,
+          "tweet_count": 8268
+        },
+        "url": "",
+        "username": "MGlimpze26770",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

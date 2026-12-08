@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122653119205253255",
+    "created_at": "2026-11-18T00:37:14.000Z",
+    "display_text_range": [
+      28,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:37:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122851590461882589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1758876738652942336",
+          "start": 0,
+          "username": "Felicia1337"
+        },
+        {
+          "end": 27,
+          "id": "1938537315586244608",
+          "start": 13,
+          "username": "ruoruoruoMing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122851590461882589",
+    "in_reply_to_user_id": "1758876738652942336",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122653119205253255",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Felicia1337 @ruoruoruoMing 唉这是什么play"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122653119205253255",
+        "created_at": "2026-11-18T00:37:14.000Z",
+        "display_text_range": [
+          28,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:37:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122851590461882589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758876738652942336",
+              "start": 0,
+              "username": "Felicia1337"
+            },
+            {
+              "end": 27,
+              "id": "1938537315586244608",
+              "start": 13,
+              "username": "ruoruoruoMing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122851590461882589",
+        "in_reply_to_user_id": "1758876738652942336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122653119205253255",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Felicia1337 @ruoruoruoMing 唉这是什么play"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758876738652942336",
+        "conversation_id": "2122653119205253255",
+        "created_at": "2026-11-17T11:28:35.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:28:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122653119205253255"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 20,
+              "id": "1938537315586244608",
+              "start": 6,
+              "username": "ruoruoruoMing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122653119205253255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 481,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "测试\n本条由@ruoruoruoMing通过账号委派发出"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122851590461882589",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 49,
+          "like_count": 1989,
+          "listed_count": 0,
+          "media_count": 378,
+          "tweet_count": 3410
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-17T15:31:21.000Z",
+        "description": "你知道吗？我没人要哦\n另一个我@Felicia1338",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 15,
+                "username": "Felicia1338"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "user.qzone.qq.com/2917469595",
+                "end": 23,
+                "expanded_url": "http://user.qzone.qq.com/2917469595",
+                "start": 0,
+                "url": "https://t.co/ZbpPyWJQW0"
+              }
+            ]
+          }
+        },
+        "id": "1758876738652942336",
+        "is_identity_verified": false,
+        "location": "PEKING",
+        "most_recent_tweet_id": "2122685538042052778",
+        "name": "AEL282",
+        "pinned_tweet_id": "2109635082948681781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758876738652942336/1793751962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120165196706742272/Z6FjdBHU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1523,
+          "following_count": 1023,
+          "like_count": 99294,
+          "listed_count": 3,
+          "media_count": 388,
+          "tweet_count": 2931
+        },
+        "url": "https://t.co/ZbpPyWJQW0",
+        "username": "Felicia1337",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-27T09:58:21.000Z",
+        "description": "GDUT大一|INFP|十分社恐|交通迷|F1梅奔+法拉利粉|音游|天际线\nmtx?|🏳️‍⚧️友跨|含糖🍥\n互fo喵\n另一个号@feng_sulfone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 64,
+                "username": "feng_sulfone"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo_ming",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo_ming",
+                "start": 0,
+                "url": "https://t.co/1YBPxsvHb8"
+              }
+            ]
+          }
+        },
+        "id": "1938537315586244608",
+        "is_identity_verified": false,
+        "location": "广州/天津",
+        "most_recent_tweet_id": "2122848727211843794",
+        "name": "ruo_Ming",
+        "pinned_tweet_id": "2120126032816882031",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938537315586244608/1772355120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027423783368511488/BkyHZST5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1329,
+          "following_count": 1315,
+          "like_count": 11471,
+          "listed_count": 0,
+          "media_count": 295,
+          "tweet_count": 3323
+        },
+        "url": "https://t.co/1YBPxsvHb8",
+        "username": "ruoruoruoMing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

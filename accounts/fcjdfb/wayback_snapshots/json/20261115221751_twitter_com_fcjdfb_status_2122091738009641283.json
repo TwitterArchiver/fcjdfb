@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122091710876696576",
+        "3_2122091721089765376",
+        "3_2122091730073964544"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122091738009641283",
+    "created_at": "2026-11-15T22:17:51.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T23:17:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122091738009641283"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/tPM99OCLl1",
+          "end": 107,
+          "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/1",
+          "media_key": "3_2122091710876696576",
+          "start": 84,
+          "url": "https://t.co/tPM99OCLl1"
+        },
+        {
+          "display_url": "pic.x.com/tPM99OCLl1",
+          "end": 107,
+          "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/2",
+          "media_key": "3_2122091721089765376",
+          "start": 84,
+          "url": "https://t.co/tPM99OCLl1"
+        },
+        {
+          "display_url": "pic.x.com/tPM99OCLl1",
+          "end": 107,
+          "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/3",
+          "media_key": "3_2122091730073964544",
+          "start": 84,
+          "url": "https://t.co/tPM99OCLl1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122091738009641283",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122091710876696576"
+      },
+      {
+        "media_key": "3_2122091721089765376"
+      },
+      {
+        "media_key": "3_2122091730073964544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "草\n得益于这个前置摄像头像素非常低的缘故    （我用的全面屏）\n然后拍出来会有一点滤镜美颜的效果？\n啊啊啊感觉第二张终于能拍的可爱一点了但是好丑\n然后我线下是丑逼我 https://t.co/tPM99OCLl1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1477,
+        "media_key": "3_2122091710876696576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMvKu-bQAAvcfv.jpg",
+        "width": 1112
+      },
+      {
+        "height": 1486,
+        "media_key": "3_2122091721089765376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMvLVBaUAA5buZ.jpg",
+        "width": 1111
+      },
+      {
+        "height": 1488,
+        "media_key": "3_2122091730073964544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMvL2faUAAboYe.jpg",
+        "width": 1163
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122091710876696576",
+            "3_2122091721089765376",
+            "3_2122091730073964544"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122091738009641283",
+        "created_at": "2026-11-15T22:17:51.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T23:17:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122091738009641283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tPM99OCLl1",
+              "end": 107,
+              "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/1",
+              "media_key": "3_2122091710876696576",
+              "start": 84,
+              "url": "https://t.co/tPM99OCLl1"
+            },
+            {
+              "display_url": "pic.x.com/tPM99OCLl1",
+              "end": 107,
+              "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/2",
+              "media_key": "3_2122091721089765376",
+              "start": 84,
+              "url": "https://t.co/tPM99OCLl1"
+            },
+            {
+              "display_url": "pic.x.com/tPM99OCLl1",
+              "end": 107,
+              "expanded_url": "https://x.com/fcjdfb/status/2122091738009641283/photo/3",
+              "media_key": "3_2122091730073964544",
+              "start": 84,
+              "url": "https://t.co/tPM99OCLl1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122091738009641283",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122091710876696576"
+          },
+          {
+            "media_key": "3_2122091721089765376"
+          },
+          {
+            "media_key": "3_2122091730073964544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "草\n得益于这个前置摄像头像素非常低的缘故    （我用的全面屏）\n然后拍出来会有一点滤镜美颜的效果？\n啊啊啊感觉第二张终于能拍的可爱一点了但是好丑\n然后我线下是丑逼我 https://t.co/tPM99OCLl1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122091738009641283",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 49,
+          "like_count": 1951,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 3354
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115141993798287829",
+    "created_at": "2026-10-27T18:02:03.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T19:02:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115141993798287829"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/YuwenMewo/stat…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/YuwenMewo/status/2114593883632136315",
+          "start": 46,
+          "url": "https://t.co/9eIWMWRand"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115141993798287829",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114593883632136315",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "用王烟洛机场的应该先考虑封推特号的时候会不会因为同一ip连坐大量中推跨友账户一次性被封干净 https://t.co/9eIWMWRand"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114593865965637632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViL6uEaEAA3IuN.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114593865969840128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViL6uFaMAArKaQ.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114593866028662784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViL6uTbwAAdiE1.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114593865974095872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViL6uGbIAAzGSM.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115141993798287829",
+        "created_at": "2026-10-27T18:02:03.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:02:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115141993798287829"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YuwenMewo/stat…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/YuwenMewo/status/2114593883632136315",
+              "start": 46,
+              "url": "https://t.co/9eIWMWRand"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115141993798287829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114593883632136315",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "用王烟洛机场的应该先考虑封推特号的时候会不会因为同一ip连坐大量中推跨友账户一次性被封干净 https://t.co/9eIWMWRand"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114593865965637632",
+            "3_2114593865969840128",
+            "3_2114593866028662784",
+            "3_2114593865974095872"
+          ]
+        },
+        "author_id": "2063957681984225280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114593883632136315",
+        "created_at": "2026-10-26T05:44:03.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:44:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114593883632136315"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 26,
+              "tag": "药娘云"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fGuaat7J0d",
+              "end": 54,
+              "expanded_url": "https://x.com/YuwenMewo/status/2114593883632136315/photo/1",
+              "media_key": "3_2114593865965637632",
+              "start": 31,
+              "url": "https://t.co/fGuaat7J0d"
+            },
+            {
+              "display_url": "pic.x.com/fGuaat7J0d",
+              "end": 54,
+              "expanded_url": "https://x.com/YuwenMewo/status/2114593883632136315/photo/1",
+              "media_key": "3_2114593865969840128",
+              "start": 31,
+              "url": "https://t.co/fGuaat7J0d"
+            },
+            {
+              "display_url": "pic.x.com/fGuaat7J0d",
+              "end": 54,
+              "expanded_url": "https://x.com/YuwenMewo/status/2114593883632136315/photo/1",
+              "media_key": "3_2114593866028662784",
+              "start": 31,
+              "url": "https://t.co/fGuaat7J0d"
+            },
+            {
+              "display_url": "pic.x.com/fGuaat7J0d",
+              "end": 54,
+              "expanded_url": "https://x.com/YuwenMewo/status/2114593883632136315/photo/1",
+              "media_key": "3_2114593865974095872",
+              "start": 31,
+              "url": "https://t.co/fGuaat7J0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114593883632136315",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114593865965637632"
+          },
+          {
+            "media_key": "3_2114593865969840128"
+          },
+          {
+            "media_key": "3_2114593866028662784"
+          },
+          {
+            "media_key": "3_2114593865974095872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 16012,
+          "like_count": 45,
+          "quote_count": 2,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "韩国人买了15年我的机场…\n我日了我能坚持这么久吗\n#药娘云 https://t.co/fGuaat7J0d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2115141993798287829",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115096862869139456/uPU2LMz9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 428,
+          "following_count": 56,
+          "like_count": 1587,
+          "listed_count": 0,
+          "media_count": 289,
+          "tweet_count": 2639
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-08T12:21:21.000Z",
+        "description": "🏳️‍⚧️ MTF ♀ 🎂 10.19 💉 HRT 2025.06.30 🍥 持证含糖\n我的便宜机场：https://t.co/jQlnF3bfYU 1.99R 100g\n✨ 希望变温柔\n我的telegram群：https://t.co/0erYh5g4eD",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "药娘云.com",
+                "end": 74,
+                "expanded_url": "https://xn--9kqv4zdq7a.com",
+                "start": 51,
+                "url": "https://t.co/jQlnF3bfYU"
+              },
+              {
+                "display_url": "t.me/tywgroup",
+                "end": 129,
+                "expanded_url": "https://t.me/tywgroup",
+                "start": 106,
+                "url": "https://t.co/0erYh5g4eD"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "药娘云.com",
+                "end": 23,
+                "expanded_url": "https://xn--9kqv4zdq7a.com/",
+                "start": 0,
+                "url": "https://t.co/iyn2OLbYhX"
+              }
+            ]
+          }
+        },
+        "id": "2063957681984225280",
+        "is_identity_verified": false,
+        "location": "Adelaide",
+        "most_recent_tweet_id": "2115084221526266087",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2115079424370766286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063957681984225280/1781144220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063959820148064256/gZr_9bTC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4160,
+          "following_count": 64,
+          "like_count": 230,
+          "listed_count": 7,
+          "media_count": 915,
+          "tweet_count": 3981
+        },
+        "url": "https://t.co/iyn2OLbYhX",
+        "username": "YuwenMewo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

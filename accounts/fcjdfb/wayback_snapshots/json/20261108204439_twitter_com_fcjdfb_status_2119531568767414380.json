@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119531568767414380",
+    "created_at": "2026-11-08T20:44:39.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T21:44:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119531568767414380"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/You_Takashi/st…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/You_Takashi/status/2119401697219100823",
+          "start": 3,
+          "url": "https://t.co/JINIWDTLpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119531568767414380",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119401697219100823",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "修了 https://t.co/JINIWDTLpo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119531568767414380",
+        "created_at": "2026-11-08T20:44:39.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:44:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119531568767414380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/You_Takashi/st…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/You_Takashi/status/2119401697219100823",
+              "start": 3,
+              "url": "https://t.co/JINIWDTLpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119531568767414380",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119401697219100823",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "修了 https://t.co/JINIWDTLpo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2119392334555349419",
+        "created_at": "2026-11-08T12:08:35.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119401697219100823"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1735894304630124544",
+              "start": 0,
+              "username": "baozilarou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119401697219100823",
+        "in_reply_to_user_id": "1735894304630124544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 280,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119399951075783147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@baozilarou 那个病入膏肓斗不动的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119531568767414380",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 48,
+          "like_count": 1814,
+          "listed_count": 0,
+          "media_count": 339,
+          "tweet_count": 3089
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜Re HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119466404613378361",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3103,
+          "following_count": 47,
+          "like_count": 2009,
+          "listed_count": 3,
+          "media_count": 124,
+          "tweet_count": 1562
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-16T05:27:21.000Z",
+        "description": "是女孩/精神疾病/生理疾病/六到七级疼痛/谢谢你叫我小姑娘/拼不全我",
+        "id": "1735894304630124544",
+        "is_identity_verified": false,
+        "location": "紫光阁",
+        "most_recent_tweet_id": "2119525881035300942",
+        "name": "麦麦子",
+        "pinned_tweet_id": "2119074705655439741",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108795139632357377/YVDNmIYY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 1210,
+          "like_count": 5591,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 388
+        },
+        "url": "",
+        "username": "baozilarou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

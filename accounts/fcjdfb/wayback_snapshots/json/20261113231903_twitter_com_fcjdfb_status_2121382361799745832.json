@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2120885320518623303",
+    "created_at": "2026-11-13T23:19:03.000Z",
+    "display_text_range": [
+      22,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T00:19:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121382361799745832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1576083963713503232",
+          "start": 0,
+          "username": "Whatlimbo"
+        },
+        {
+          "end": 21,
+          "id": "1842497337362612224",
+          "start": 11,
+          "username": "yun090926"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121382361799745832",
+    "in_reply_to_user_id": "1576083963713503232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121243226036462078",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Whatlimbo @yun090926 不会为难吧，医生一般询问主要是帮你走医保\n你说自费户拿着要求检查一般一句都不会问吧？🤔医生主要纠缠问这个就是看能不能套合适疾病医保反正我记得是这样，结果跨老是被问这个很尴尬又不知道该咋回"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2120885320518623303",
+        "created_at": "2026-11-13T23:19:03.000Z",
+        "display_text_range": [
+          22,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T00:19:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121382361799745832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1576083963713503232",
+              "start": 0,
+              "username": "Whatlimbo"
+            },
+            {
+              "end": 21,
+              "id": "1842497337362612224",
+              "start": 11,
+              "username": "yun090926"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121382361799745832",
+        "in_reply_to_user_id": "1576083963713503232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121243226036462078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Whatlimbo @yun090926 不会为难吧，医生一般询问主要是帮你走医保\n你说自费户拿着要求检查一般一句都不会问吧？🤔医生主要纠缠问这个就是看能不能套合适疾病医保反正我记得是这样，结果跨老是被问这个很尴尬又不知道该咋回"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1576083963713503232",
+        "conversation_id": "2120885320518623303",
+        "created_at": "2026-11-13T14:06:10.000Z",
+        "display_text_range": [
+          11,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121243226036462078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1842497337362612224",
+              "start": 0,
+              "username": "yun090926"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121243226036462078",
+        "in_reply_to_user_id": "1842497337362612224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121242703275159577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yun090926 那就内分泌科挂号吧。你可以如实说明也可以说只是想一般性身体检查。医生大多不会为难你的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121382361799745832",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 48,
+          "like_count": 1919,
+          "listed_count": 0,
+          "media_count": 361,
+          "tweet_count": 3294
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-01T05:37:59.000Z",
+        "description": "None.\n也许这是一个分享情绪和性别的账号。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "Whatasiger.XYZ",
+                "end": 23,
+                "expanded_url": "http://Whatasiger.XYZ",
+                "start": 0,
+                "url": "https://t.co/XdFzuqLNUB"
+              }
+            ]
+          }
+        },
+        "id": "1576083963713503232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121376129852539308",
+        "name": "limbo.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1576083963713503232/1780411169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093601604570333184/W3G9njpK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 176,
+          "like_count": 3016,
+          "listed_count": 1,
+          "media_count": 78,
+          "tweet_count": 1546
+        },
+        "url": "https://t.co/XdFzuqLNUB",
+        "username": "Whatlimbo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:31:09.000Z",
+        "description": "|hrt:2026.06.15|172cm.61kg|高二|同类互fo |\n|性格内向|09.9.26|邮箱2094151978@qq.com\nhttps://t.co/mNUkhIiSx8\n不键政!|Q：2094151978|🚪20 同类免\n最爱的妹妹:@Sypshenlipu\n想找对象(要求:同类)\n偶尔会o喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 128,
+                "username": "Sypshenlipu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/yun0926",
+                "end": 95,
+                "expanded_url": "https://ngl.link/yun0926",
+                "start": 72,
+                "url": "https://t.co/mNUkhIiSx8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+z6DiSxDZEx04N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+z6DiSxDZEx04NWY1",
+                "start": 0,
+                "url": "https://t.co/6ImNgJpnzF"
+              }
+            ]
+          }
+        },
+        "id": "1842497337362612224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121242703275159577",
+        "name": "雲🍥🏳️‍⚧",
+        "pinned_tweet_id": "2112550467817603174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1842497337362612224/1788750414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086031805225078784/DN6pGgWj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 361,
+          "like_count": 5209,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 491
+        },
+        "url": "https://t.co/6ImNgJpnzF",
+        "username": "yun090926",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

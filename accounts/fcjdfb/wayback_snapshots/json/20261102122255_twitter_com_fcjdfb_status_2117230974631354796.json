@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117147106834084222",
+    "created_at": "2026-11-02T12:22:55.000Z",
+    "display_text_range": [
+      13,
+      158
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:22:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117230974631354796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2035381835979735040",
+          "start": 0,
+          "username": "xinling2379"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117230974631354796",
+    "in_reply_to_user_id": "2035381835979735040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "长版\n刷推刷到最近关于牢牧（王宇航）的那些争议。\n3月30日的那件事情都被岁月史书成啥了？\n哦，成跨出攻击我们尊贵的王宇航先生了。\n当时的情况是啥？\n有人在温柔的视频下面提建议，小言是因为性别认同从而导致被扭转而自杀，使用男性称呼不妥。\n能否改成中性称呼。\n然后没人理，于是便将内容发至推特\n本来只是正常的提议，但鬼知道是怎么回事。晨曦变得跟疯狗一样，发表各种抽象逆天言论。\n\n然后命令方块带着其他人正常回击。\n随机，晨曦又开始打起了感情牌，说自己也是跨什么什么什么。\n再往后，就是王宇航直接发帖，一边喊着此生再不做跨性别援助。一边发表着极端反跨言论。\n这个时候事情就完全爆了。\n现在王宇航那帮人声称，当时自己经历网暴，但这所谓的网暴是怎么来的，懂得都懂。\n\n后面王宇航及其相关支持者发表了更多惊爆言论。\n就比如自己所做的一切都是为了大局，为了救更多人。\n然后又拿小言死前发的那条推文，当护盾。\n王宇航当时的意思话里话外就一个。\n我们做救助，所以你要对我们感恩戴德。\n那他妈为什么命令方块跟你们完全不一样？\n\n后面道歉也是因为实在顶不住压力，才道歉才尝试去协商。\n而且晨曦当时删帖了，我在那个时候还做了记录。\nHuatoF42103，这个号虽然删了，但不确定记录还在不在，不在我翻云盘\n温柔在事件之后是真的把视频修改了，但事实也证明这一个词汇。\n对视频流量，完全没有任何影响。\n而王宇航当时在争什么呢？\n他认为，修改了就一定会造成流量下滑，造成账号被限流。\n然后还一直扯死者的遗愿，不惜一切代价，顾全大局。\n我去你大爸的傻屌！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117147106834084222",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xinling2379 长版\n刷推刷到最近关于牢牧（王宇航）的那些争议。\n3月30日的那件事情都被岁月史书成啥了？\n哦，成跨出攻击我们尊贵的王宇航先生了。\n当时的情况是啥？\n有人在温柔的视频下面提建议，小言是因为性别认同从而导致被扭转而自杀，使用男性称呼不妥。\n能否改成中性称呼。\n然后没人理，于是便将内容发至推特"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117147106834084222",
+        "created_at": "2026-11-02T12:22:55.000Z",
+        "display_text_range": [
+          13,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:22:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117230974631354796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2035381835979735040",
+              "start": 0,
+              "username": "xinling2379"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117230974631354796",
+        "in_reply_to_user_id": "2035381835979735040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "长版\n刷推刷到最近关于牢牧（王宇航）的那些争议。\n3月30日的那件事情都被岁月史书成啥了？\n哦，成跨出攻击我们尊贵的王宇航先生了。\n当时的情况是啥？\n有人在温柔的视频下面提建议，小言是因为性别认同从而导致被扭转而自杀，使用男性称呼不妥。\n能否改成中性称呼。\n然后没人理，于是便将内容发至推特\n本来只是正常的提议，但鬼知道是怎么回事。晨曦变得跟疯狗一样，发表各种抽象逆天言论。\n\n然后命令方块带着其他人正常回击。\n随机，晨曦又开始打起了感情牌，说自己也是跨什么什么什么。\n再往后，就是王宇航直接发帖，一边喊着此生再不做跨性别援助。一边发表着极端反跨言论。\n这个时候事情就完全爆了。\n现在王宇航那帮人声称，当时自己经历网暴，但这所谓的网暴是怎么来的，懂得都懂。\n\n后面王宇航及其相关支持者发表了更多惊爆言论。\n就比如自己所做的一切都是为了大局，为了救更多人。\n然后又拿小言死前发的那条推文，当护盾。\n王宇航当时的意思话里话外就一个。\n我们做救助，所以你要对我们感恩戴德。\n那他妈为什么命令方块跟你们完全不一样？\n\n后面道歉也是因为实在顶不住压力，才道歉才尝试去协商。\n而且晨曦当时删帖了，我在那个时候还做了记录。\nHuatoF42103，这个号虽然删了，但不确定记录还在不在，不在我翻云盘\n温柔在事件之后是真的把视频修改了，但事实也证明这一个词汇。\n对视频流量，完全没有任何影响。\n而王宇航当时在争什么呢？\n他认为，修改了就一定会造成流量下滑，造成账号被限流。\n然后还一直扯死者的遗愿，不惜一切代价，顾全大局。\n我去你大爸的傻屌！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117147106834084222",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xinling2379 长版\n刷推刷到最近关于牢牧（王宇航）的那些争议。\n3月30日的那件事情都被岁月史书成啥了？\n哦，成跨出攻击我们尊贵的王宇航先生了。\n当时的情况是啥？\n有人在温柔的视频下面提建议，小言是因为性别认同从而导致被扭转而自杀，使用男性称呼不妥。\n能否改成中性称呼。\n然后没人理，于是便将内容发至推特"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035381835979735040",
+        "conversation_id": "2117147106834084222",
+        "created_at": "2026-11-02T06:49:39.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117147106834084222"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117147106834084222",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 408,
+          "like_count": 13,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "刷推刷到最近关于牢牧（王宇航）的那些争议。\n3月30日的那件事情都被岁月史书成啥了？\n哦，成跨出攻击我们尊贵的王宇航先生了。\n当时的情况是啥？\n有人在温柔的视频下面提建议，小言是因为性别认同从而导致被扭转而自杀，使用男性称呼不妥。\n能否改成中性称呼。\n然后没人理，于是便将内容发至推特"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117230974631354796",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 434,
+          "following_count": 56,
+          "like_count": 1613,
+          "listed_count": 0,
+          "media_count": 304,
+          "tweet_count": 2775
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T15:43:51.000Z",
+        "description": "多意识体，有一定创伤，是混合型系统。\n跨女，家长不管党，偶尔写点东西",
+        "id": "2035381835979735040",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2117154162429374477",
+        "name": "花と風",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067495744274305024/CenFcatZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 64,
+          "like_count": 273,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1166
+        },
+        "url": "",
+        "username": "xinling2379",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

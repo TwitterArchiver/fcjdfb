@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124681842892984533",
+    "created_at": "2026-11-23T21:07:10.000Z",
+    "display_text_range": [
+      28,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T22:07:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124973053239259215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1627856311793909767",
+          "start": 0,
+          "username": "Andy0209_"
+        },
+        {
+          "end": 27,
+          "id": "1460373546778169344",
+          "start": 11,
+          "username": "andrew_graves_D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124973053239259215",
+    "in_reply_to_user_id": "1627856311793909767",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124717909562061273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Andy0209_ @andrew_graves_D 不过也可以选择把他们都咬死然后就会恐慌逃命\n这时再进行出手🤣"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124681842892984533",
+        "created_at": "2026-11-23T21:07:10.000Z",
+        "display_text_range": [
+          28,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T22:07:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124973053239259215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1627856311793909767",
+              "start": 0,
+              "username": "Andy0209_"
+            },
+            {
+              "end": 27,
+              "id": "1460373546778169344",
+              "start": 11,
+              "username": "andrew_graves_D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124973053239259215",
+        "in_reply_to_user_id": "1627856311793909767",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124717909562061273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Andy0209_ @andrew_graves_D 不过也可以选择把他们都咬死然后就会恐慌逃命\n这时再进行出手🤣"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1627856311793909767",
+        "conversation_id": "2124681842892984533",
+        "created_at": "2026-11-23T04:13:19.000Z",
+        "display_text_range": [
+          17,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:13:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124717909562061273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1460373546778169344",
+              "start": 0,
+              "username": "andrew_graves_D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124717909562061273",
+        "in_reply_to_user_id": "1460373546778169344",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 98663,
+          "like_count": 842,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124717744553689507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@andrew_graves_D Y encima se golpean entre ellos xD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124973053239259215",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 52,
+          "like_count": 2107,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 3578
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-21T02:23:03.000Z",
+        "description": "17 years old \ncuenta de respaldo: @2_ashley87509 7000Hr en tcoaal steam: https://t.co/VH21IChLpk\nplaystation: Andy0209_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 34,
+                "username": "2_ashley87509"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "steamcommunity.com/profiles/76561…",
+                "end": 96,
+                "expanded_url": "https://steamcommunity.com/profiles/76561199547331415/",
+                "start": 73,
+                "url": "https://t.co/VH21IChLpk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Andyfandetcoa…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@Andyfandetcoaal",
+                "start": 0,
+                "url": "https://t.co/R48aNHKgdr"
+              }
+            ]
+          }
+        },
+        "id": "1627856311793909767",
+        "is_identity_verified": false,
+        "location": "Arizona",
+        "most_recent_tweet_id": "2124968594631233803",
+        "name": "Andy0209_",
+        "pinned_tweet_id": "2113387754734436527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1627856311793909767/1783491668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1936906320159899649/Ml8umUZA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 492,
+          "following_count": 1732,
+          "like_count": 9544,
+          "listed_count": 0,
+          "media_count": 1986,
+          "tweet_count": 11084
+        },
+        "url": "https://t.co/R48aNHKgdr",
+        "username": "Andy0209_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-15T22:26:09.000Z",
+        "description": "💚: buenas mis paredes!! disfruten lo que sub-\n🔪: no subimos nada, ya cállate!!\n💚: ya es demasiado tarde para negarlo a estas alturas...\n🔪: lo que sea...",
+        "id": "1460373546778169344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124912816058442189",
+        "name": "Andy and kishika 💚🔪",
+        "pinned_tweet_id": "2097044727807828240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1460373546778169344/1789969705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101911402868871168/DvQFhnmd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 712,
+          "following_count": 84,
+          "like_count": 14086,
+          "listed_count": 1,
+          "media_count": 3440,
+          "tweet_count": 13034
+        },
+        "url": "",
+        "username": "andrew_graves_D",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

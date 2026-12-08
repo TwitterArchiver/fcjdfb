@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2120285628718027151",
+    "created_at": "2026-11-11T01:01:34.000Z",
+    "display_text_range": [
+      10,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T02:01:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120321000852402619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1894375325934784517",
+          "start": 0,
+          "username": "HongSwor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120321000852402619",
+    "in_reply_to_user_id": "1894375325934784517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我倒还好没有什么占有欲\n但是我觉得我不太会满足别人的亲密需求，承诺可能也只能部分，激情...我觉得我有时候会有有时候没有\n觉得会很伤别人\n而且我自己还很病态虽然不一定会带到恋爱关系里面去\n而且我对于爱情需求很阴晴不定，可能只是一天中的部分时候需要有人陪着，这可能也不一定能延伸成爱情的需求\n好吧就算抛开全部这些我确实需要有一个亲密的人陪着我，此外我可能没什么社交需求至少目前，我对别人的需求又导致了需要高的精准度要求。那这样最后就是我对于喜欢的人极其稀少。那反过来同时还需要对方认可或愿意跟我\n而且可能还需要对方能容忍我，那太不现实了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120316231450517645",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HongSwor 我倒还好没有什么占有欲\n但是我觉得我不太会满足别人的亲密需求，承诺可能也只能部分，激情...我觉得我有时候会有有时候没有\n觉得会很伤别人\n而且我自己还很病态虽然不一定会带到恋爱关系里面去"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2120285628718027151",
+        "created_at": "2026-11-11T01:01:34.000Z",
+        "display_text_range": [
+          10,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120321000852402619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1894375325934784517",
+              "start": 0,
+              "username": "HongSwor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120321000852402619",
+        "in_reply_to_user_id": "1894375325934784517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我倒还好没有什么占有欲\n但是我觉得我不太会满足别人的亲密需求，承诺可能也只能部分，激情...我觉得我有时候会有有时候没有\n觉得会很伤别人\n而且我自己还很病态虽然不一定会带到恋爱关系里面去\n而且我对于爱情需求很阴晴不定，可能只是一天中的部分时候需要有人陪着，这可能也不一定能延伸成爱情的需求\n好吧就算抛开全部这些我确实需要有一个亲密的人陪着我，此外我可能没什么社交需求至少目前，我对别人的需求又导致了需要高的精准度要求。那这样最后就是我对于喜欢的人极其稀少。那反过来同时还需要对方认可或愿意跟我\n而且可能还需要对方能容忍我，那太不现实了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120316231450517645",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HongSwor 我倒还好没有什么占有欲\n但是我觉得我不太会满足别人的亲密需求，承诺可能也只能部分，激情...我觉得我有时候会有有时候没有\n觉得会很伤别人\n而且我自己还很病态虽然不一定会带到恋爱关系里面去"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1894375325934784517",
+        "conversation_id": "2120285628718027151",
+        "created_at": "2026-11-11T00:42:37.000Z",
+        "display_text_range": [
+          8,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120316231450517645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120316231450517645",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120285628718027151",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 是的，占有欲是痛苦的开始，况且世事无常，有相逢就有分离，如果能以过程为目的去恋爱就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2120321000852402619",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 48,
+          "like_count": 1862,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 3221
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T13:14:24.000Z",
+        "description": "MTX/BPD/ADHD | 主要关注：公交迷/电梯迷/建筑文化/城市规划/美学/卡迷/果粉/繁體字愛好者 | 颜色偏好：绿/紫｜欢迎有趣的人找我聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "haizi.huhaitai.com/03/121",
+                "end": 23,
+                "expanded_url": "https://haizi.huhaitai.com/03/121",
+                "start": 0,
+                "url": "https://t.co/Y9Zk1gE80d"
+              }
+            ]
+          }
+        },
+        "id": "1894375325934784517",
+        "is_identity_verified": false,
+        "location": "千年王國",
+        "most_recent_tweet_id": "2120316420081000720",
+        "name": "Xuyar",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894375325934784517/1789652485",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117080395313467392/vKR3-nDc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 723,
+          "following_count": 576,
+          "like_count": 51826,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 13148
+        },
+        "url": "https://t.co/Y9Zk1gE80d",
+        "username": "HongSwor",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

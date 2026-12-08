@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107380726811197508",
+    "created_at": "2026-10-07T21:22:19.000Z",
+    "display_text_range": [
+      27,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T22:22:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107944634936955211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2018756101576286209",
+          "start": 0,
+          "username": "LanhuaKisin"
+        },
+        {
+          "end": 26,
+          "id": "101768126",
+          "start": 13,
+          "username": "tzstrawberry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107944634936955211",
+    "in_reply_to_user_id": "2018756101576286209",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107544782361022690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LanhuaKisin @tzstrawberry 这没什么关系"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107380726811197508",
+        "created_at": "2026-10-07T21:22:19.000Z",
+        "display_text_range": [
+          27,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T22:22:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107944634936955211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2018756101576286209",
+              "start": 0,
+              "username": "LanhuaKisin"
+            },
+            {
+              "end": 26,
+              "id": "101768126",
+              "start": 13,
+              "username": "tzstrawberry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107944634936955211",
+        "in_reply_to_user_id": "2018756101576286209",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107544782361022690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LanhuaKisin @tzstrawberry 这没什么关系"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018756101576286209",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2107380726811197508",
+        "created_at": "2026-10-06T18:53:27.000Z",
+        "display_text_range": [
+          14,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T19:53:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107544782361022690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "101768126",
+              "start": 0,
+              "username": "tzstrawberry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107544782361022690",
+        "in_reply_to_user_id": "101768126",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3778,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107380726811197508",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tzstrawberry 人总是喜欢折中调和的；我如果说我问过gpt了你也许会反感，但如果我说俺寻思/我那个亲戚说了/村口老中医说了/百度上搜的，你就会让我还是问问gpt吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107944634936955211",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 71,
+          "like_count": 1237,
+          "listed_count": 0,
+          "media_count": 210,
+          "tweet_count": 1948
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T18:39:11.000Z",
+        "description": "蓝色的花 ｜ {x | x=x} ｜ 理想/真实猫猫｜高三逃学中～\n数学/TCS学习中｜Linux｜东方｜ACG｜Mochi🐈｜日常\n幻想｜交錯｜觀測｜證明｜廻り｜眩む",
+        "id": "2018756101576286209",
+        "is_identity_verified": false,
+        "location": "赏月地",
+        "most_recent_tweet_id": "2107828056891293726",
+        "name": "蓝花～𝕭𝖔𝖗𝖉𝖊𝖗 𝖔𝖋 𝖑𝖎𝖋𝖊",
+        "pinned_tweet_id": "2102476639934501277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018756101576286209/1782066431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104529344106577920/GWea78us_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 103,
+          "like_count": 1053,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 410
+        },
+        "url": "",
+        "username": "LanhuaKisin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-04T14:12:18.000Z",
+        "description": "(๑•̀ω•́๑) 平常心，细心，耐心。喜欢在自己的小世界里，不爱看推。",
+        "id": "101768126",
+        "is_identity_verified": false,
+        "location": "Germany",
+        "most_recent_tweet_id": "2107917884634636685",
+        "name": "淡推的團長🍓",
+        "pinned_tweet_id": "1988939899362480313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/101768126/1467168576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/868645123483082754/DgHXaKFp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14184,
+          "following_count": 395,
+          "like_count": 1035,
+          "listed_count": 82,
+          "media_count": 3636,
+          "tweet_count": 70978
+        },
+        "url": "",
+        "username": "tzstrawberry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

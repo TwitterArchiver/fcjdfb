@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      }
+    ],
+    "conversation_id": "2108560194661745011",
+    "created_at": "2026-10-09T14:08:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:08:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108560194661745011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "976039025361477632",
+          "start": 3,
+          "username": "CEOBriefing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108560194661745011",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 72
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108427694065308012",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CEOBriefing: 华为品牌死亡，属于自杀型的。一家企业如不能被批判和监督，后果就是死亡。字节搞了投名状：懂车帝的华为尊界V800测评，合格率是0%。不出所料，尊界测评的视频已经下架。华为如此一手遮天，怎么可能走向世界？把断裂的刹车给拆下来，与其他几界对比了一下，…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 279941,
+        "height": 720,
+        "media_key": "13_2108427389491666944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108427389491666944/img/3PrSe5rpcMQjDx6D.jpg",
+        "public_metrics": {
+          "view_count": 54183
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108427389491666944/vid/avc1/494x270/sIcmtsLbSpb6_DXS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108427389491666944/vid/avc1/660x360/AeHqCdIRnV2TlTFB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108427389491666944/vid/avc1/1320x720/w5ObX8HlYgjTdIJF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108427389491666944/pl/5RG4BmunYIQa9Vni.m3u8"
+          }
+        ],
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2108560194661745011",
+        "created_at": "2026-10-09T14:08:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:08:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108560194661745011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "976039025361477632",
+              "start": 3,
+              "username": "CEOBriefing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108560194661745011",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 72
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108427694065308012",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CEOBriefing: 华为品牌死亡，属于自杀型的。一家企业如不能被批判和监督，后果就是死亡。字节搞了投名状：懂车帝的华为尊界V800测评，合格率是0%。不出所料，尊界测评的视频已经下架。华为如此一手遮天，怎么可能走向世界？把断裂的刹车给拆下来，与其他几界对比了一下，…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108427389491666944"
+          ]
+        },
+        "author_id": "976039025361477632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2108427694065308012",
+        "created_at": "2026-10-09T05:21:49.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T06:21:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108427694065308012"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bi3IFMoBe4",
+              "end": 167,
+              "expanded_url": "https://x.com/CEOBriefing/status/2108427694065308012/video/1",
+              "media_key": "13_2108427389491666944",
+              "start": 144,
+              "url": "https://t.co/Bi3IFMoBe4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108427694065308012",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108427389491666944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "华为品牌死亡，属于自杀型的。一家企业如不能被批判和监督，后果就是死亡。字节搞了投名状：懂车帝的华为尊界V800测评，合格率是0%。不出所料，尊界测评的视频已经下架。华为如此一手遮天，怎么可能走向世界？把断裂的刹车给拆下来，与其他几界对比了一下，从结构上看，确实是刹车支架的设计和材料问题。这到底是打了谁的脸？特斯拉刹车踏板用的是钢，油门踏板反而是塑料的，而且故意设计了断裂诱导槽：碰撞时牺牲油门、保住刹车。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 167,
+          "impression_count": 80743,
+          "like_count": 477,
+          "quote_count": 4,
+          "reply_count": 20,
+          "retweet_count": 72
+        },
+        "reply_settings": "everyone",
+        "text": "华为品牌死亡，属于自杀型的。一家企业如不能被批判和监督，后果就是死亡。字节搞了投名状：懂车帝的华为尊界V800测评，合格率是0%。不出所料，尊界测评的视频已经下架。华为如此一手遮天，怎么可能走向世界？把断裂的刹车给拆下来，与其他几界对比了一下，从结构上看，确实是刹车支架的设计和材料问题 https://t.co/Bi3IFMoBe4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108560194661745011",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 73,
+          "like_count": 1278,
+          "listed_count": 0,
+          "media_count": 213,
+          "tweet_count": 1999
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-20T10:13:32.000Z",
+        "description": "总裁简报：企业家和投资者的决策指南。 \nCEO Briefing: Decision Guide for Entrepreneurs and Investors.",
+        "id": "976039025361477632",
+        "is_identity_verified": false,
+        "location": "Global",
+        "most_recent_tweet_id": "2108463527698866683",
+        "name": "总裁简报 CEO Briefing",
+        "pinned_tweet_id": "1374031825220296705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/976039025361477632/1716429018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832641159312674816/PTvfthlq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182679,
+          "following_count": 317,
+          "like_count": 26992,
+          "listed_count": 900,
+          "media_count": 10445,
+          "tweet_count": 13598
+        },
+        "url": "",
+        "username": "CEOBriefing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

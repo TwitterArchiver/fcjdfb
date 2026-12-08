@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126525987617951744"
+      ],
+      "media_source_tweet_id": [
+        "2126525994895057394"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2126633828722823273",
+    "created_at": "2026-11-28T11:06:30.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:06:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126633828722823273"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2107857227092832256",
+          "start": 3,
+          "username": "OnchainMonkk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gcE8FY2kHY",
+          "end": 120,
+          "expanded_url": "https://x.com/OnchainMonkk/status/2126525994895057394/photo/1",
+          "media_key": "3_2126525987617951744",
+          "start": 97,
+          "url": "https://t.co/gcE8FY2kHY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126633828722823273",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126525987617951744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 119
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126525994895057394",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OnchainMonkk: 男人们网暴GTA6的编剧，说她转发了“逆天女权内容”。\n\n我很好奇，到底是转发了什么内容让这些男人如此愤怒。\n\n于是点进去一看，要求爱泼斯坦案里的人进监狱。 https://t.co/gcE8FY2kHY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1447,
+        "media_key": "3_2126525987617951744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLwHnGa0AADN9i.jpg",
+        "width": 1170
+      },
+      {
+        "height": 725,
+        "media_key": "3_2126525987626393600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLwHnIboAAseDk.jpg",
+        "width": 1211
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126525987617951744"
+          ],
+          "media_source_tweet_id": [
+            "2126525994895057394"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2126633828722823273",
+        "created_at": "2026-11-28T11:06:30.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:06:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126633828722823273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2107857227092832256",
+              "start": 3,
+              "username": "OnchainMonkk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gcE8FY2kHY",
+              "end": 120,
+              "expanded_url": "https://x.com/OnchainMonkk/status/2126525994895057394/photo/1",
+              "media_key": "3_2126525987617951744",
+              "start": 97,
+              "url": "https://t.co/gcE8FY2kHY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126633828722823273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126525987617951744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 119
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126525994895057394",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OnchainMonkk: 男人们网暴GTA6的编剧，说她转发了“逆天女权内容”。\n\n我很好奇，到底是转发了什么内容让这些男人如此愤怒。\n\n于是点进去一看，要求爱泼斯坦案里的人进监狱。 https://t.co/gcE8FY2kHY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126525987617951744",
+            "3_2126525987626393600"
+          ]
+        },
+        "author_id": "2107857227092832256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2126525994895057394",
+        "created_at": "2026-11-28T03:58:00.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126525994895057394"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gcE8FY2kHY",
+              "end": 102,
+              "expanded_url": "https://x.com/OnchainMonkk/status/2126525994895057394/photo/1",
+              "media_key": "3_2126525987617951744",
+              "start": 79,
+              "url": "https://t.co/gcE8FY2kHY"
+            },
+            {
+              "display_url": "pic.x.com/gcE8FY2kHY",
+              "end": 102,
+              "expanded_url": "https://x.com/OnchainMonkk/status/2126525994895057394/photo/2",
+              "media_key": "3_2126525987626393600",
+              "start": 79,
+              "url": "https://t.co/gcE8FY2kHY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126525994895057394",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126525987617951744"
+          },
+          {
+            "media_key": "3_2126525987626393600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 42501,
+          "like_count": 1692,
+          "quote_count": 6,
+          "reply_count": 14,
+          "retweet_count": 119
+        },
+        "reply_settings": "everyone",
+        "text": "男人们网暴GTA6的编剧，说她转发了“逆天女权内容”。\n\n我很好奇，到底是转发了什么内容让这些男人如此愤怒。\n\n于是点进去一看，要求爱泼斯坦案里的人进监狱。 https://t.co/gcE8FY2kHY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2126633828722823273",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 53,
+          "like_count": 2162,
+          "listed_count": 0,
+          "media_count": 411,
+          "tweet_count": 3649
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T15:38:43.000Z",
+        "description": "Claude 薄肌 黄毛 加密货币 匹克球",
+        "id": "2107857227092832256",
+        "is_identity_verified": false,
+        "location": "加拿大",
+        "most_recent_tweet_id": "2126631459058516281",
+        "name": "海森堡（戒擼薄肌版）",
+        "pinned_tweet_id": "2126525994895057394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107857227092832256/1791388595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107862314481582080/dbe0ArRG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9972,
+          "following_count": 10714,
+          "like_count": 10119,
+          "listed_count": 5,
+          "media_count": 723,
+          "tweet_count": 7238
+        },
+        "url": "",
+        "username": "OnchainMonkk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1726650967746129920",
+          "name": "Sam Altman"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2113646562433974640",
+    "created_at": "2026-10-23T14:59:44.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:59:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113646562433974640"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/NFT_Chen/statu…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/NFT_Chen/status/2113321601882341452",
+          "start": 38,
+          "url": "https://t.co/X6Sex3gmWl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113646562433974640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113321601882341452",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "任何科学研究最重要的中间产物就这么可惜被抹平了\n甚至最终产物意义也需要评估 https://t.co/X6Sex3gmWl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 147754,
+        "height": 1200,
+        "media_key": "13_2113320853404520448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113320853404520448/img/74So0CU4i4k33-zK.jpg",
+        "public_metrics": {
+          "view_count": 6415
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113320853404520448/vid/avc1/1200x1200/1HtYXZPieHSWRatm.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113320853404520448/vid/avc1/720x720/vI1hLYv1Hel-zxFb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113320853404520448/pl/iH_8cXmgzEdHsijT.m3u8?v=414"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113320853404520448/vid/avc1/540x540/9We3rJExpegyLiP9.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113320853404520448/vid/avc1/320x320/e1zKwRW92uUCgvf-.mp4"
+          }
+        ],
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2113646562433974640",
+        "created_at": "2026-10-23T14:59:44.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:59:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113646562433974640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/NFT_Chen/statu…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/NFT_Chen/status/2113321601882341452",
+              "start": 38,
+              "url": "https://t.co/X6Sex3gmWl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113646562433974640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113321601882341452",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "任何科学研究最重要的中间产物就这么可惜被抹平了\n甚至最终产物意义也需要评估 https://t.co/X6Sex3gmWl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113320853404520448"
+          ]
+        },
+        "author_id": "1429221486032678914",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2113321601882341452",
+        "created_at": "2026-10-22T17:28:28.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113321601882341452"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2pfjn6XNp7",
+              "end": 162,
+              "expanded_url": "https://x.com/NFT_Chen/status/2113321601882341452/video/1",
+              "media_key": "13_2113320853404520448",
+              "start": 139,
+              "url": "https://t.co/2pfjn6XNp7"
+            },
+            {
+              "display_url": "x.com/NFT_Chen/statu…",
+              "end": 186,
+              "expanded_url": "https://x.com/NFT_Chen/status/2113058174983098677?s=20",
+              "start": 163,
+              "url": "https://t.co/oMH14so39j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113321601882341452",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113320853404520448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 266,
+                "start": 263,
+                "tag": "AI"
+              },
+              {
+                "end": 274,
+                "start": 267,
+                "tag": "OpenAI"
+              },
+              {
+                "end": 285,
+                "start": 275,
+                "tag": "SamAltman"
+              },
+              {
+                "end": 289,
+                "start": 286,
+                "tag": "数学"
+              },
+              {
+                "end": 294,
+                "start": 290,
+                "tag": "AGI"
+              },
+              {
+                "end": 300,
+                "start": 295,
+                "tag": "AI革命"
+              },
+              {
+                "end": 305,
+                "start": 301,
+                "tag": "数学家"
+              },
+              {
+                "end": 311,
+                "start": 306,
+                "tag": "内部模型"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/NFT_Chen/statu…",
+                "end": 336,
+                "expanded_url": "https://x.com/NFT_Chen/status/2113058174983098677?s=20",
+                "start": 313,
+                "url": "https://t.co/oMH14so39j"
+              }
+            ]
+          },
+          "text": "Sam Altman正面回应：为什么数学家对OpenAI内部模型狂解数学题如此愤怒？！\n\n他没回避直截了当的说：真正让数学家们愤怒的不是失业，而是那份“我解了超极难的题、我变强了”的成就感正在消失。\n\n他还补充：编程当年被喊“没工作了”，结果软件需求爆炸，程序员更忙、更赚钱。\n\n而数学不一样：AI可能把“独立发现新定理”这件事基本做完了。\n\n现在的新工作变成：把AI甩出来的“人类看不懂的证明”翻译成漂亮、可理解的版本。\n\n有人在哀悼，有人在转型。数学的浪漫时代，可能真的结束了。\n\n你觉得这是进步，还是某种美好的终结？\n\n#AI #OpenAI #SamAltman #数学 #AGI #AI革命 #数学家 #内部模型\n\nhttps://t.co/oMH14so39j"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 14672,
+          "like_count": 58,
+          "quote_count": 2,
+          "reply_count": 16,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113058174983098677",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Sam Altman正面回应：为什么数学家对OpenAI内部模型狂解数学题如此愤怒？！\n\n他没回避直截了当的说：真正让数学家们愤怒的不是失业，而是那份“我解了超极难的题、我变强了”的成就感正在消失。\n\n他还补充：编程当年被喊“没工作了”，结果软件需求爆炸，程序员更忙、更赚钱。 https://t.co/2pfjn6XNp7 https://t.co/oMH14so39j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2113646562433974640",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 56,
+          "like_count": 1577,
+          "listed_count": 0,
+          "media_count": 268,
+          "tweet_count": 2514
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-21T23:22:24.000Z",
+        "description": "#BiBiCrew Co-founder｜@Sydney_Uni Master｜Stock & Crypto Trader｜AI Builder｜Not Financial Advice, DYOR",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "BiBiCrew"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "Sydney_Uni"
+              }
+            ]
+          }
+        },
+        "id": "1429221486032678914",
+        "is_identity_verified": false,
+        "location": "Sydney",
+        "most_recent_tweet_id": "2113646053333557643",
+        "name": "SuSu_酥酥👅",
+        "pinned_tweet_id": "2092248643935875507",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429221486032678914/1669871771",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948253379005906944/uGx9Ufe-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23131,
+          "following_count": 2105,
+          "like_count": 32418,
+          "listed_count": 144,
+          "media_count": 3172,
+          "tweet_count": 11191
+        },
+        "url": "",
+        "username": "NFT_Chen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

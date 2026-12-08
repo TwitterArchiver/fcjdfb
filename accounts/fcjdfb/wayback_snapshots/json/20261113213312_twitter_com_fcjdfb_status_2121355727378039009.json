@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121355727378039009",
+    "created_at": "2026-11-13T21:33:12.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T22:33:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121355727378039009"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DuchessCoconut…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/DuchessCoconut_/status/2121275036010983754",
+          "start": 69,
+          "url": "https://t.co/z8BrgZX2pX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121355727378039009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121275036010983754",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "闹麻了\n我觉得社群真的要意识到性少数只是一种性相关标签\n不是一个什么品行道德或者什么的认证\n还是欠看收留mtf然后脏乱房间的帖子了我看是 https://t.co/z8BrgZX2pX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1396,
+        "media_key": "3_2121275016352276480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIY2yWoAAAXxT.jpg",
+        "width": 1841
+      },
+      {
+        "height": 3045,
+        "media_key": "3_2121275023272890368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIZQkW0AAGWzZ.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3902,
+        "media_key": "3_2121275029665050624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBIZoYXcAAC21E.jpg",
+        "width": 1549
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121355727378039009",
+        "created_at": "2026-11-13T21:33:12.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T22:33:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121355727378039009"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DuchessCoconut…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/DuchessCoconut_/status/2121275036010983754",
+              "start": 69,
+              "url": "https://t.co/z8BrgZX2pX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121355727378039009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121275036010983754",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "闹麻了\n我觉得社群真的要意识到性少数只是一种性相关标签\n不是一个什么品行道德或者什么的认证\n还是欠看收留mtf然后脏乱房间的帖子了我看是 https://t.co/z8BrgZX2pX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121275016352276480",
+            "3_2121275023272890368",
+            "3_2121275029665050624"
+          ]
+        },
+        "author_id": "1459206178529890307",
+        "conversation_id": "2121275036010983754",
+        "created_at": "2026-11-13T16:12:34.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:12:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121275036010983754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/1",
+              "media_key": "3_2121275016352276480",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/2",
+              "media_key": "3_2121275023272890368",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "pic.x.com/4792z4LxxS",
+              "end": 146,
+              "expanded_url": "https://x.com/DuchessCoconut_/status/2121275036010983754/photo/3",
+              "media_key": "3_2121275029665050624",
+              "start": 123,
+              "url": "https://t.co/4792z4LxxS"
+            },
+            {
+              "display_url": "x.com/DuchessCoconut…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/DuchessCoconut_/status/2118823176440344955",
+              "start": 147,
+              "url": "https://t.co/uJSu5wCw4v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121275036010983754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121275016352276480"
+          },
+          {
+            "media_key": "3_2121275023272890368"
+          },
+          {
+            "media_key": "3_2121275029665050624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2792,
+          "like_count": 29,
+          "quote_count": 4,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118823176440344955",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这事现在基本可以判断为故事会炒作，最新发的一张行政复议办案流程的照片至少于2025年6月9日就见于网络了\n\n搞了半天还真有造谣女不过是跨女，在下面喊打喊杀了半天“呜呜呜顺直国女的诬告太多了”甚至还扯到什么女权和terf的trans能不能道个歉😑 https://t.co/4792z4LxxS https://t.co/uJSu5wCw4v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121355727378039009",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 48,
+          "like_count": 1917,
+          "listed_count": 0,
+          "media_count": 360,
+          "tweet_count": 3289
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-12T17:07:26.000Z",
+        "description": "=椰子|无翼猫头鹰🦉|oc轻小说创作者✒️|精力有限不太互动🚫|会无差别屏蔽让人不安的账号👁️|请注意账号存在工作场所不适宜内容🔞",
+        "id": "1459206178529890307",
+        "is_identity_verified": false,
+        "location": "星馐阁",
+        "most_recent_tweet_id": "2121349850767732927",
+        "name": "椰子公爵🥥",
+        "pinned_tweet_id": "1942593215066169560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1459206178529890307/1755948520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039753721689853952/_mPWZooR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17529,
+          "following_count": 201,
+          "like_count": 21538,
+          "listed_count": 44,
+          "media_count": 4565,
+          "tweet_count": 18195
+        },
+        "url": "",
+        "username": "DuchessCoconut_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

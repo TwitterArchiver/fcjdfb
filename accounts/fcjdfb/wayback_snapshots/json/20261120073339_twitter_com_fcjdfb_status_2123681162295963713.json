@@ -1,0 +1,371 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2123681162295963713",
+    "created_at": "2026-11-20T07:33:39.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:33:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123681162295963713"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2123300237259493794",
+          "start": 13,
+          "url": "https://t.co/Eh9oyKYYjd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123681162295963713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123300237259493794",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "朱门酒肉臭，路有冻死骨。 https://t.co/Eh9oyKYYjd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 525514,
+        "height": 1280,
+        "media_key": "13_2123130950213079040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123130950213079040/img/viAuI4_ciTZwTgi6.jpg",
+        "public_metrics": {
+          "view_count": 309627
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123130950213079040/vid/avc1/320x568/mnTgmvy4WAW5Owbg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123130950213079040/vid/avc1/480x852/DONH7ka6EE9IEX38.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123130950213079040/vid/avc1/720x1280/MDPg42pD8fiYKJik.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123130950213079040/pl/P5vUcJp4QBfOOsgI.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2123130949470654464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbgWYbWEAAasYU.jpg",
+        "width": 595
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2123130949487443968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbgWYfWQAA1_Gl.jpg",
+        "width": 594
+      },
+      {
+        "height": 1199,
+        "media_key": "3_2123130949474934784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbgWYcXYAA0nAU.jpg",
+        "width": 595
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2123681162295963713",
+        "created_at": "2026-11-20T07:33:39.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:33:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123681162295963713"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2123300237259493794",
+              "start": 13,
+              "url": "https://t.co/Eh9oyKYYjd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123681162295963713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123300237259493794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "朱门酒肉臭，路有冻死骨。 https://t.co/Eh9oyKYYjd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123130950213079040",
+            "3_2123130949470654464",
+            "3_2123130949487443968",
+            "3_2123130949474934784"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123300237259493794",
+        "created_at": "2026-11-19T06:20:00.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123300237259493794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G7rmL9Sn0B",
+              "end": 157,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123300237259493794/video/1",
+              "media_key": "13_2123130950213079040",
+              "start": 134,
+              "url": "https://t.co/G7rmL9Sn0B"
+            },
+            {
+              "display_url": "pic.x.com/G7rmL9Sn0B",
+              "end": 157,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123300237259493794/photo/2",
+              "media_key": "3_2123130949470654464",
+              "start": 134,
+              "url": "https://t.co/G7rmL9Sn0B"
+            },
+            {
+              "display_url": "pic.x.com/G7rmL9Sn0B",
+              "end": 157,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123300237259493794/photo/3",
+              "media_key": "3_2123130949487443968",
+              "start": 134,
+              "url": "https://t.co/G7rmL9Sn0B"
+            },
+            {
+              "display_url": "pic.x.com/G7rmL9Sn0B",
+              "end": 157,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2123300237259493794/photo/4",
+              "media_key": "3_2123130949474934784",
+              "start": 134,
+              "url": "https://t.co/G7rmL9Sn0B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123300237259493794",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123130950213079040"
+          },
+          {
+            "media_key": "3_2123130949470654464"
+          },
+          {
+            "media_key": "3_2123130949487443968"
+          },
+          {
+            "media_key": "3_2123130949474934784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "11月17日，2026年APEC深圳峰会前一天，广东汕头一名外卖员发布视频反映，在龙湖区泰山路街头，一名女子因连续多日求职未果且身无分文，已饿到虚脱，瘫倒在路边。\n\n绝望中，该女子一度试图用仅有的手机换取一口充饥的食物。随后，拍摄视频的外卖员为其买来饮食，施以援手。\n\n该视频发布后，引发众多网友关注与同情。有广东网友邀请女子到汕头自己家吃饭，说“有我吃的就有你一口”。\n\n其他网友也纷纷留言共情：\n“莫名心酸，这么好的年纪找不到工作流浪街头，家人也没管吗”\n“好惨哦，看的好心疼，今时今日还有人吃不上饭”\n“不知道以后会不会更多像这样的人，唉”\n“当今社会还有这种事情发生吗”\n“现在已经有人吃不上饭了”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 935,
+          "impression_count": 567859,
+          "like_count": 4047,
+          "quote_count": 69,
+          "reply_count": 393,
+          "retweet_count": 485
+        },
+        "reply_settings": "everyone",
+        "text": "11月17日，2026年APEC深圳峰会前一天，广东汕头一名外卖员发布视频反映，在龙湖区泰山路街头，一名女子因连续多日求职未果且身无分文，已饿到虚脱，瘫倒在路边。\n\n绝望中，该女子一度试图用仅有的手机换取一口充饥的食物。随后，拍摄视频的外卖员为其买来饮食，施以援手。 https://t.co/G7rmL9Sn0B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2123681162295963713",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 51,
+          "like_count": 2032,
+          "listed_count": 0,
+          "media_count": 392,
+          "tweet_count": 3491
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2123677724866703423",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2284588,
+          "following_count": 1083,
+          "like_count": 10789,
+          "listed_count": 8978,
+          "media_count": 57247,
+          "tweet_count": 64699
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117914031109640613",
+    "created_at": "2026-11-04T13:04:17.000Z",
+    "display_text_range": [
+      18,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:04:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117966161644237174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1690570637499154432",
+          "start": 0,
+          "username": "zhweaa"
+        },
+        {
+          "end": 17,
+          "id": "1686284307319738368",
+          "start": 8,
+          "username": "Liearmer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117966161644237174",
+    "in_reply_to_user_id": "1690570637499154432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117964840690213166",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhweaa @Liearmer 那不太可能的，只是公开了算法。私钥公钥没给出完全覆盖或者消除应该做不到，但我感觉有算法破坏一部分水印识别应该还蛮好实现的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117914031109640613",
+        "created_at": "2026-11-04T13:04:17.000Z",
+        "display_text_range": [
+          18,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:04:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117966161644237174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1690570637499154432",
+              "start": 0,
+              "username": "zhweaa"
+            },
+            {
+              "end": 17,
+              "id": "1686284307319738368",
+              "start": 8,
+              "username": "Liearmer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117966161644237174",
+        "in_reply_to_user_id": "1690570637499154432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117964840690213166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhweaa @Liearmer 那不太可能的，只是公开了算法。私钥公钥没给出完全覆盖或者消除应该做不到，但我感觉有算法破坏一部分水印识别应该还蛮好实现的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1690570637499154432",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2117914031109640613",
+        "created_at": "2026-11-04T12:59:02.000Z",
+        "display_text_range": [
+          18,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:59:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117964840690213166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 17,
+              "id": "1686284307319738368",
+              "start": 8,
+              "username": "Liearmer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117964840690213166",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117963892844552468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb @Liearmer 鉴于openai的水印机制的是开源的，理应可以绕过llm直接实现水印完全去除，但我看好像没人做。\n虽然我不太清楚具体机制，但根据公开报告，应该只需要叠加一个相反的图层就可以了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117966161644237174",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 47,
+          "like_count": 1629,
+          "listed_count": 0,
+          "media_count": 314,
+          "tweet_count": 2829
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:47:17.000Z",
+        "description": "Zhi Wei 🤗｜精益求精 不虚此行｜🗺️ 力成大旅行家 ✈️｜欢迎来找我 👏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/zhweaa",
+                "end": 23,
+                "expanded_url": "http://github.com/zhweaa",
+                "start": 0,
+                "url": "https://t.co/MtaZw36Xsf"
+              }
+            ]
+          }
+        },
+        "id": "1690570637499154432",
+        "is_identity_verified": false,
+        "location": "🌐 → Yangtze Delta Region 🌏",
+        "most_recent_tweet_id": "2117964840690213166",
+        "name": "Zhi Wei 🥥🧊",
+        "pinned_tweet_id": "2045171291104403596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690570637499154432/1790169870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102751600225968128/Je3rVd9S_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8719,
+          "following_count": 448,
+          "like_count": 33819,
+          "listed_count": 23,
+          "media_count": 3054,
+          "tweet_count": 22966
+        },
+        "url": "https://t.co/MtaZw36Xsf",
+        "username": "zhweaa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-01T07:54:48.000Z",
+        "description": "温和地有立场，克制地有坚持。\nGentle yet principled, restrained yet resolute.\nA blogger, own https://t.co/ti9Uphi5tp.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "101application.com",
+                "end": 101,
+                "expanded_url": "http://101application.com",
+                "start": 78,
+                "url": "https://t.co/ti9Uphi5tp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "earmer.top",
+                "end": 23,
+                "expanded_url": "https://www.earmer.top",
+                "start": 0,
+                "url": "https://t.co/gs0Bzr7tkK"
+              }
+            ]
+          }
+        },
+        "id": "1686284307319738368",
+        "is_identity_verified": false,
+        "location": "须弥·须弥城·净善宫",
+        "most_recent_tweet_id": "2117954742865535317",
+        "name": "Earmer Carey",
+        "pinned_tweet_id": "1897208525027467704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686284307319738368/1781019327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1686284402165469184/OUsqEhxO_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 89,
+          "like_count": 1930,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 1801
+        },
+        "url": "https://t.co/gs0Bzr7tkK",
+        "username": "Liearmer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2115013545163461000",
+    "created_at": "2026-10-27T11:48:11.000Z",
+    "display_text_range": [
+      9,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:48:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115047907615473970"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1867817537821716481",
+          "start": 0,
+          "username": "XYingy_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115047907615473970",
+    "in_reply_to_user_id": "1867817537821716481",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115045095670264309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XYingy_ 啊没啊，开玩笑意思。拿的数量跟药商差不多"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2115013545163461000",
+        "created_at": "2026-10-27T11:48:11.000Z",
+        "display_text_range": [
+          9,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:48:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115047907615473970"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1867817537821716481",
+              "start": 0,
+              "username": "XYingy_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115047907615473970",
+        "in_reply_to_user_id": "1867817537821716481",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115045095670264309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XYingy_ 啊没啊，开玩笑意思。拿的数量跟药商差不多"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1867817537821716481",
+        "conversation_id": "2115013545163461000",
+        "created_at": "2026-10-27T11:37:01.000Z",
+        "display_text_range": [
+          8,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:37:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115045095670264309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115045095670264309",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115013545163461000",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 诶诶？你是药商吗惹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2115047907615473970",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 426,
+          "following_count": 56,
+          "like_count": 1586,
+          "listed_count": 0,
+          "media_count": 287,
+          "tweet_count": 2633
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-14T06:23:16.000Z",
+        "description": "世界好烂，真的，很烂。。。",
+        "id": "1867817537821716481",
+        "is_identity_verified": false,
+        "location": "位于生命剩余大约20%",
+        "most_recent_tweet_id": "2115045095670264309",
+        "name": "梦梦依饭饭惹",
+        "pinned_tweet_id": "2113450678794514547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867817537821716481/1791548738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113425653148311552/91_s-gZ5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 19,
+          "like_count": 949,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 283
+        },
+        "url": "",
+        "username": "XYingy_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

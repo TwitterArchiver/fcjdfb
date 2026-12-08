@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119719330921296322",
+    "created_at": "2026-11-09T09:10:45.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:10:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119719330921296322"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lyl10x/status/…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/lyl10x/status/2119448921621557697",
+          "start": 11,
+          "url": "https://t.co/Y1gU52magD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119719330921296322",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119448921621557697",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "吓到我了你们没感觉吗 https://t.co/Y1gU52magD"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 52918,
+        "height": 1280,
+        "media_key": "13_2055406549221146624",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2055406549221146624/img/8E0rq4Z2nXudmCnb.jpg",
+        "public_metrics": {
+          "view_count": 201189
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2055406549221146624/vid/avc1/320x568/rvH62j5NFKdAWyYs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2055406549221146624/vid/avc1/480x852/IWlqhhhG0TRCs0z8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2055406549221146624/vid/avc1/720x1280/UI3xM7MHk11t5Cxb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2055406549221146624/pl/w-f5mzU1yeYOPSn7.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119719330921296322",
+        "created_at": "2026-11-09T09:10:45.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:10:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119719330921296322"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lyl10x/status/…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/lyl10x/status/2119448921621557697",
+              "start": 11,
+              "url": "https://t.co/Y1gU52magD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119719330921296322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119448921621557697",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "吓到我了你们没感觉吗 https://t.co/Y1gU52magD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2055406549221146624"
+          ],
+          "media_source_tweet_id": [
+            "2055626820217614764"
+          ]
+        },
+        "author_id": "1899927640024248320",
+        "conversation_id": "2119448921621557697",
+        "created_at": "2026-11-08T15:16:15.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:16:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119448921621557697"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KK3CDmI824",
+              "end": 114,
+              "expanded_url": "https://x.com/Aziz_elzhfy/status/2055626820217614764/video/1",
+              "media_key": "13_2055406549221146624",
+              "start": 91,
+              "url": "https://t.co/KK3CDmI824"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119448921621557697",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2055406549221146624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 433147,
+          "like_count": 268,
+          "quote_count": 4,
+          "reply_count": 12,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "أيرلين بريان : \n\nتوثق فترة تقشير وجهها لتجديد البشرة... موضحة ان الجمال يتطلب جهدا حقيقيا… https://t.co/KK3CDmI824"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119719330921296322",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 49,
+          "like_count": 1829,
+          "listed_count": 0,
+          "media_count": 343,
+          "tweet_count": 3141
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-12T20:57:15.000Z",
+        "description": "لا تَدري لعَل الله يُحدث بَعد ذلِك أمراً",
+        "id": "1899927640024248320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119516195875672382",
+        "name": "لجين",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1899927640024248320/1741813460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118083813381193728/jj2fBPL7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12941,
+          "following_count": 8867,
+          "like_count": 1404,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "lyl10x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

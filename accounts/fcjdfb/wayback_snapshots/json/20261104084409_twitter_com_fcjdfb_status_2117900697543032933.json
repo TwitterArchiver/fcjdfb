@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2117900697543032933",
+    "created_at": "2026-11-04T08:44:09.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:44:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117900697543032933"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/linyiLYi/statu…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/linyiLYi/status/2117279676737671322",
+          "start": 13,
+          "url": "https://t.co/BymHP6LDuf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117900697543032933",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117279676737671322",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "绷\n这本书也是个很浓的书 https://t.co/BymHP6LDuf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1544,
+        "media_key": "3_2117279666356830208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIWo4NbQAAN-EI.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2117900697543032933",
+        "created_at": "2026-11-04T08:44:09.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:44:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117900697543032933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/linyiLYi/statu…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/linyiLYi/status/2117279676737671322",
+              "start": 13,
+              "url": "https://t.co/BymHP6LDuf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117900697543032933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117279676737671322",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "绷\n这本书也是个很浓的书 https://t.co/BymHP6LDuf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117279666356830208"
+          ]
+        },
+        "author_id": "1370034456799539204",
+        "conversation_id": "2117279676737671322",
+        "created_at": "2026-11-02T15:36:26.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:36:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117279676737671322"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c6I5cELyVk",
+              "end": 77,
+              "expanded_url": "https://x.com/linyiLYi/status/2117279676737671322/photo/1",
+              "media_key": "3_2117279666356830208",
+              "start": 54,
+              "url": "https://t.co/c6I5cELyVk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117279676737671322",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117279666356830208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "今天我想正式提出一个「大数理论」，因为真的被AI+数据搓出来的魔法震撼到了：我用DSH插件记录了Apple Watch加Whoop手环的所有生理数据，还记录了我的每一笔淘宝京东美团支付宝支出，结果今天AI突然劝我别吃重油重盐的外卖了，因为睡眠都变差了，我说戒不掉咋办，它让我好好读读我书架插件里囤的《认知觉醒》..."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1000,
+          "impression_count": 117883,
+          "like_count": 1279,
+          "quote_count": 19,
+          "reply_count": 175,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "今天我想正式提出一个「大数理论」，因为真的被AI+数据搓出来的魔法震撼到了：我用DSH插件记录了Apple https://t.co/c6I5cELyVk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2117900697543032933",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 47,
+          "like_count": 1628,
+          "listed_count": 0,
+          "media_count": 313,
+          "tweet_count": 2816
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-11T15:30:55.000Z",
+        "description": "做一点微小的科技工作！\n全网同名：林亦LYi\n商务合作：business@lyi.ai\n个人邮箱：linyi@lyi.ai",
+        "id": "1370034456799539204",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117586216065642812",
+        "name": "林亦LYi",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1459723156030062592/2y_Y-nDv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18532,
+          "following_count": 109,
+          "like_count": 135,
+          "listed_count": 119,
+          "media_count": 173,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "linyiLYi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

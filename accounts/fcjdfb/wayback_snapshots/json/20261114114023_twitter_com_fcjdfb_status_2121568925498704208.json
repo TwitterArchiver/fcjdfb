@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2121568925498704208",
+    "created_at": "2026-11-14T11:40:23.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:40:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121568925498704208"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Miyuaaa666/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/Miyuaaa666/status/2121237134602633218",
+          "start": 7,
+          "url": "https://t.co/G958Rvvf6E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121568925498704208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121237134602633218",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我一个都没有 https://t.co/G958Rvvf6E"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2121568925498704208",
+        "created_at": "2026-11-14T11:40:23.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:40:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121568925498704208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Miyuaaa666/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/Miyuaaa666/status/2121237134602633218",
+              "start": 7,
+              "url": "https://t.co/G958Rvvf6E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121568925498704208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121237134602633218",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我一个都没有 https://t.co/G958Rvvf6E"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "282879824",
+        "conversation_id": "2121237134602633218",
+        "created_at": "2026-11-13T13:41:58.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:41:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121237134602633218"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121237134602633218",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 338,
+          "impression_count": 488379,
+          "like_count": 5161,
+          "quote_count": 487,
+          "reply_count": 82,
+          "retweet_count": 381
+        },
+        "reply_settings": "everyone",
+        "text": "精神疾患ある人って、過食、ОD、リスカ、酒、タバコなど、必ず1つ以上はやってるよね"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2121568925498704208",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 50,
+          "like_count": 1944,
+          "listed_count": 0,
+          "media_count": 366,
+          "tweet_count": 3332
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-16T03:50:56.000Z",
+        "description": "2019年から、うつ病と強迫性障害で療養中。他にも社交不安障害、血液恐怖症などあります。",
+        "id": "282879824",
+        "is_identity_verified": false,
+        "location": "関東",
+        "most_recent_tweet_id": "2121554402242678942",
+        "name": "棗一翔（なつめかずと）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/282879824/1759842640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975691510411857920/O6DyEWJO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1786,
+          "following_count": 1777,
+          "like_count": 38027,
+          "listed_count": 5,
+          "media_count": 481,
+          "tweet_count": 33961
+        },
+        "url": "",
+        "username": "Miyuaaa666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

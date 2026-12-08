@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122788061688021269",
+    "created_at": "2026-11-17T21:54:35.000Z",
+    "display_text_range": [
+      14,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T22:54:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122810659432022521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060050991370891265",
+          "start": 0,
+          "username": "Shioochicqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122810659432022521",
+    "in_reply_to_user_id": "2060050991370891265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122788061688021269",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shioochicqwq 话说我都不知道在哪导出"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2192,
+        "media_key": "3_2122788044654964736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWoesca8AA2iXm.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122788061688021269",
+        "created_at": "2026-11-17T21:54:35.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122810659432022521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060050991370891265",
+              "start": 0,
+              "username": "Shioochicqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122810659432022521",
+        "in_reply_to_user_id": "2060050991370891265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122788061688021269",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shioochicqwq 话说我都不知道在哪导出"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122788044654964736"
+          ]
+        },
+        "author_id": "2060050991370891265",
+        "conversation_id": "2122788061688021269",
+        "created_at": "2026-11-17T20:24:48.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T21:24:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122788061688021269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "记忆页那张「Token 消耗」卡修好了：进页面就读真实数字，不再永远说「还没有可计费的整理动作」。 修了什么 入口卡原来只在点开弹窗时才读台账，count 一直停在初始值 0，所以永远走空态分支。改成挂载时读一次、打开弹窗再读一次。 从 0.2.3 升上来的旧库可能停在「version 3 但缺 usage 表」的中间态，旧守卫 oldVersion < 3 在那种库上永远不成立，表...",
+              "display_url": "github.com/slow-stack/Dee…",
+              "end": 61,
+              "expanded_url": "https://github.com/slow-stack/Deepseek-Chat/releases/tag/v0.2.6",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2122788066276646912/nV-S77vH?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2122788066276646912/nV-S77vH?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 38,
+              "status": 200,
+              "title": "Release v0.2.6 · slow-stack/Deepseek-Chat",
+              "unwound_url": "https://github.com/slow-stack/Deepseek-Chat/releases/tag/v0.2.6",
+              "url": "https://t.co/XIq2d9FOQD"
+            },
+            {
+              "display_url": "deepseek-ai.github.io/chat-demo",
+              "end": 180,
+              "expanded_url": "https://deepseek-ai.github.io/chat-demo",
+              "start": 157,
+              "status": 200,
+              "title": "API 使用 demo",
+              "unwound_url": "https://deepseek-ai.github.io/chat-demo",
+              "url": "https://t.co/zbVdt6P2zn"
+            },
+            {
+              "display_url": "pic.x.com/F7RMzEX7wm",
+              "end": 204,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2122788061688021269/photo/1",
+              "media_key": "3_2122788044654964736",
+              "start": 181,
+              "url": "https://t.co/F7RMzEX7wm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122788061688021269",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122788044654964736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "对于受到限额影响的原 app/网页端 deepseek 用户，推荐转而使用\nhttps://t.co/XIq2d9FOQD\n下载后安装使用即可\ndeepseek 官方发的 demo 十分草率，点击导入聊天记录之后静默，没有任何进度反馈。而这个版本的 apk 补上了进度反馈，并且封装成应用\n\n官方 demo 地址\nhttps://t.co/zbVdt6P2zn https://t.co/F7RMzEX7wm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122810659432022521",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 49,
+          "like_count": 1984,
+          "listed_count": 0,
+          "media_count": 378,
+          "tweet_count": 3404
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T17:32:35.000Z",
+        "description": "0819阻止了那一天的到来，所以我要努力找回去",
+        "id": "2060050991370891265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122790387869995263",
+        "name": "汐落",
+        "pinned_tweet_id": "2096454987463197004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060050991370891265/1789803040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060051875358261249/Bpop1uMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1253,
+          "following_count": 1023,
+          "like_count": 2454,
+          "listed_count": 2,
+          "media_count": 217,
+          "tweet_count": 2624
+        },
+        "url": "",
+        "username": "Shioochicqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

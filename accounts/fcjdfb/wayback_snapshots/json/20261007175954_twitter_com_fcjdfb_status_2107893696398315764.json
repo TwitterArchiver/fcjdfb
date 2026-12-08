@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107869322639290830",
+    "created_at": "2026-10-07T17:59:54.000Z",
+    "display_text_range": [
+      16,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T18:59:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107893696398315764"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1782063289675255808",
+          "start": 0,
+          "username": "Kisaragi_Momoe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107893696398315764",
+    "in_reply_to_user_id": "2032037309219315712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107893563807928524",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kisaragi_Momoe 我现在说什么都有特意加一句并非对xxx攻击，我只是想分析一件事情为何就那么多人会觉得有敌意"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107869322639290830",
+        "created_at": "2026-10-07T17:59:54.000Z",
+        "display_text_range": [
+          16,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107893696398315764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1782063289675255808",
+              "start": 0,
+              "username": "Kisaragi_Momoe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107893696398315764",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107893563807928524",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kisaragi_Momoe 我现在说什么都有特意加一句并非对xxx攻击，我只是想分析一件事情为何就那么多人会觉得有敌意"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107869322639290830",
+        "created_at": "2026-10-07T17:59:23.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:59:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107893563807928524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1782063289675255808",
+              "start": 0,
+              "username": "Kisaragi_Momoe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107893563807928524",
+        "in_reply_to_user_id": "1782063289675255808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107869322639290830",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kisaragi_Momoe 还真是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107893696398315764",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 70,
+          "like_count": 1216,
+          "listed_count": 0,
+          "media_count": 210,
+          "tweet_count": 1940
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-21T15:06:19.000Z",
+        "description": "没有什么是必须的，好好活着就已经很棒了。",
+        "id": "1782063289675255808",
+        "is_identity_verified": false,
+        "location": "在你心里",
+        "most_recent_tweet_id": "2107871237368430761",
+        "name": "川蝉🍥",
+        "pinned_tweet_id": "2092975958496248097",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782063289675255808/1783265970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105535560127500288/2CHRnlxU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2120,
+          "following_count": 1822,
+          "like_count": 48077,
+          "listed_count": 8,
+          "media_count": 241,
+          "tweet_count": 5317
+        },
+        "url": "",
+        "username": "Kisaragi_Momoe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

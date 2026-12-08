@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107263470978887680"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2107263479770169796",
+    "created_at": "2026-10-06T00:15:39.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T01:15:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107263479770169796"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZLc6raG3WX",
+          "end": 152,
+          "expanded_url": "https://x.com/fcjdfb/status/2107263479770169796/photo/1",
+          "media_key": "3_2107263470978887680",
+          "start": 129,
+          "url": "https://t.co/ZLc6raG3WX"
+        },
+        {
+          "display_url": "x.com/Konizaza/statu…",
+          "end": 176,
+          "expanded_url": "https://twitter.com/Konizaza/status/2107128338703958187",
+          "start": 153,
+          "url": "https://t.co/7SazGLxY7I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107263479770169796",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107263470978887680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "跟cjy面基，我会有以下几点\n1.我线下出于自己说话习惯以及不知道什么原因（asd）？很多时候看起来会很高冷跟人有距离感，最好不要觉得是我对你某个人有什么不好的外貌印象或者说话风格三观等不喜欢。我只是单纯就这样\n当然你有可能遇上疯疯癫癫的我在线下特别hai\n2.你们最好清晰告诉我你们的边界和习惯，不然我真不知道我应该怎么做。那我就会自动进入最远最保守的社交做法，就像前面说的。多做多错，那就直接啥都不做\n\n另外：你们如果用美团卷点菜我可以请客"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107128338703958187",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跟cjy面基，我会有以下几点\n1.我线下出于自己说话习惯以及不知道什么原因（asd）？很多时候看起来会很高冷跟人有距离感，最好不要觉得是我对你某个人有什么不好的外貌印象或者说话风格三观等不喜欢。我只是单纯就这样\n当然你有可能遇上疯疯癫癫的我在线下特别hai https://t.co/ZLc6raG3WX https://t.co/7SazGLxY7I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2107263470978887680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6A9kvacAAMsXQ.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107263470978887680"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2107263479770169796",
+        "created_at": "2026-10-06T00:15:39.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T01:15:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107263479770169796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZLc6raG3WX",
+              "end": 152,
+              "expanded_url": "https://x.com/fcjdfb/status/2107263479770169796/photo/1",
+              "media_key": "3_2107263470978887680",
+              "start": 129,
+              "url": "https://t.co/ZLc6raG3WX"
+            },
+            {
+              "display_url": "x.com/Konizaza/statu…",
+              "end": 176,
+              "expanded_url": "https://twitter.com/Konizaza/status/2107128338703958187",
+              "start": 153,
+              "url": "https://t.co/7SazGLxY7I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107263479770169796",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107263470978887680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "跟cjy面基，我会有以下几点\n1.我线下出于自己说话习惯以及不知道什么原因（asd）？很多时候看起来会很高冷跟人有距离感，最好不要觉得是我对你某个人有什么不好的外貌印象或者说话风格三观等不喜欢。我只是单纯就这样\n当然你有可能遇上疯疯癫癫的我在线下特别hai\n2.你们最好清晰告诉我你们的边界和习惯，不然我真不知道我应该怎么做。那我就会自动进入最远最保守的社交做法，就像前面说的。多做多错，那就直接啥都不做\n\n另外：你们如果用美团卷点菜我可以请客"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107128338703958187",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟cjy面基，我会有以下几点\n1.我线下出于自己说话习惯以及不知道什么原因（asd）？很多时候看起来会很高冷跟人有距离感，最好不要觉得是我对你某个人有什么不好的外貌印象或者说话风格三观等不喜欢。我只是单纯就这样\n当然你有可能遇上疯疯癫癫的我在线下特别hai https://t.co/ZLc6raG3WX https://t.co/7SazGLxY7I"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2008360423771316224",
+        "conversation_id": "2107128338703958187",
+        "created_at": "2026-10-05T15:18:39.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:18:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107128338703958187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuchenawa/stat…",
+              "end": 142,
+              "expanded_url": "https://twitter.com/yuchenawa/status/2106983394395742588",
+              "start": 119,
+              "url": "https://t.co/dr7q7X3KMV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107128338703958187",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1369,
+          "like_count": 41,
+          "quote_count": 6,
+          "reply_count": 11,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106983394395742588",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟zaza酱面基，泥需要注意以下几点：\n1.zaza酱有钱，请泥次大餐喵～❤️\n2.zaza酱…其实建模没那么好啦，哭哭\n3.zaza酱会有点放不开喵，唔，但是会努力的喵\n4.在高考之前时间不够，记得提前安排好时间喵\n5.可以涩涩喵❤️ https://t.co/dr7q7X3KMV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2107263479770169796",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 68,
+          "like_count": 1196,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 1887
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-06T02:10:47.000Z",
+        "description": "互关/互fo喵～｜不见证｜？Tzaza｜20080930|喜欢喵喵叫｜也喜欢大家｜小号@konizazadesu免得找不到请灌注一下喵～",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 43,
+                "username": "konizazadesu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "apple.com",
+                "end": 23,
+                "expanded_url": "http://apple.com",
+                "start": 0,
+                "url": "https://t.co/lv7KKEroCn"
+              }
+            ]
+          }
+        },
+        "id": "2008360423771316224",
+        "is_identity_verified": false,
+        "location": "你的心里（江苏南京）",
+        "most_recent_tweet_id": "2107150484092096815",
+        "name": "Konizaza（粉转黑转粉转黑转粉of apple",
+        "pinned_tweet_id": "2106773464799666288",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008360423771316224/1783678754",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008360701203476480/8eFKwyGy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1833,
+          "following_count": 2108,
+          "like_count": 12137,
+          "listed_count": 2,
+          "media_count": 432,
+          "tweet_count": 5196
+        },
+        "url": "https://t.co/lv7KKEroCn",
+        "username": "Konizaza",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

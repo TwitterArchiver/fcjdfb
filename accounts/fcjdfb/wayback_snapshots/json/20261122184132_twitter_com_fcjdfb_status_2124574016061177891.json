@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124574016061177891",
+    "created_at": "2026-11-22T18:41:32.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T19:41:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124574016061177891"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hnzhng299884/s…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/hnzhng299884/status/2124171780453786084",
+          "start": 21,
+          "url": "https://t.co/T8odlsibar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124574016061177891",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124171780453786084",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧笔电男大上推特这一块\n有点典这个头像 https://t.co/T8odlsibar"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124574016061177891",
+        "created_at": "2026-11-22T18:41:32.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:41:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124574016061177891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hnzhng299884/s…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/hnzhng299884/status/2124171780453786084",
+              "start": 21,
+              "url": "https://t.co/T8odlsibar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124574016061177891",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124171780453786084",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧笔电男大上推特这一块\n有点典这个头像 https://t.co/T8odlsibar"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2022966331008856064",
+        "conversation_id": "2124095604087554452",
+        "created_at": "2026-11-21T16:03:12.000Z",
+        "display_text_range": [
+          12,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:03:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124171780453786084"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1891118574556921856",
+              "start": 0,
+              "username": "mucute_qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124171780453786084",
+        "in_reply_to_user_id": "1891118574556921856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1427,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124095604087554452",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mucute_qwq 跨就跨了，能给你加个娘字尊重一下不错了，没人有义务学你们这个小众群体那套专门称呼\n至于跨女是不是女，很简单，你做手术了装逼了就是，光吃药就不是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124574016061177891",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 52,
+          "like_count": 2086,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3545
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-15T09:29:13.000Z",
+        "description": "？",
+        "id": "2022966331008856064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124343085346001196",
+        "name": "岚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2022966331008856064/1771249100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093978827634733057/PO_5tMbX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 232,
+          "like_count": 7143,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 428
+        },
+        "url": "",
+        "username": "hnzhng299884",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-16T13:33:20.000Z",
+        "description": "MTF | Re HRT Since 2026/11/4 | 🍬小证含糖 | 姐姐 @yfy465 | 未 SRS | 南林（NJFU）大一 Computer Science | 休学 RLE 中....",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 42,
+                "username": "yfy465"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mucute-qwq.github.io",
+                "end": 23,
+                "expanded_url": "https://mucute-qwq.github.io/",
+                "start": 0,
+                "url": "https://t.co/QMPIhtaFu3"
+              }
+            ]
+          }
+        },
+        "id": "1891118574556921856",
+        "is_identity_verified": false,
+        "location": "江苏 南京",
+        "most_recent_tweet_id": "2124533848054853655",
+        "name": "苏雨汐🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891118574556921856/1783391506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073385377570918400/EpbOSPho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 373,
+          "like_count": 419,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 370
+        },
+        "url": "https://t.co/QMPIhtaFu3",
+        "username": "mucute_qwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

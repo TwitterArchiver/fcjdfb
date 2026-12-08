@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2114731931606937801",
+    "created_at": "2026-10-26T17:56:30.000Z",
+    "display_text_range": [
+      23,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T18:56:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114778208126357542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060050991370891265",
+          "start": 0,
+          "username": "Shioochicqwq"
+        },
+        {
+          "end": 22,
+          "id": "2055515632146472960",
+          "start": 14,
+          "username": "Fei2411"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114778208126357542",
+    "in_reply_to_user_id": "2060050991370891265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114731931606937801",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shioochicqwq @Fei2411 对话玩的吗🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2712,
+        "media_key": "3_2114731907430936576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkJdyma8AAvWVy.jpg",
+        "width": 1220
+      },
+      {
+        "height": 2712,
+        "media_key": "3_2114731917941874688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkJeZwbIAAsakR.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2114731931606937801",
+        "created_at": "2026-10-26T17:56:30.000Z",
+        "display_text_range": [
+          23,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T18:56:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114778208126357542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060050991370891265",
+              "start": 0,
+              "username": "Shioochicqwq"
+            },
+            {
+              "end": 22,
+              "id": "2055515632146472960",
+              "start": 14,
+              "username": "Fei2411"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114778208126357542",
+        "in_reply_to_user_id": "2060050991370891265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114731931606937801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shioochicqwq @Fei2411 对话玩的吗🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114731907430936576",
+            "3_2114731917941874688"
+          ]
+        },
+        "author_id": "2060050991370891265",
+        "conversation_id": "2114731931606937801",
+        "created_at": "2026-10-26T14:52:36.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114731931606937801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 52,
+              "id": "2055515632146472960",
+              "start": 44,
+              "username": "Fei2411"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2pjc2FGYXf",
+              "end": 94,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2114731931606937801/photo/1",
+              "media_key": "3_2114731907430936576",
+              "start": 71,
+              "url": "https://t.co/2pjc2FGYXf"
+            },
+            {
+              "display_url": "pic.x.com/2pjc2FGYXf",
+              "end": 94,
+              "expanded_url": "https://x.com/Shioochicqwq/status/2114731931606937801/photo/1",
+              "media_key": "3_2114731917941874688",
+              "start": 71,
+              "url": "https://t.co/2pjc2FGYXf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114731931606937801",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114731907430936576"
+          },
+          {
+            "media_key": "3_2114731917941874688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 200,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没用过 bot 类的产品，我好像没搞懂要怎么用，除了感觉让它们在一个群里列队很有意思🫠\n@Fei2411 所以这个 ds-bot 到底怎么用 https://t.co/2pjc2FGYXf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2114778208126357542",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 425,
+          "following_count": 57,
+          "like_count": 1584,
+          "listed_count": 0,
+          "media_count": 284,
+          "tweet_count": 2623
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T17:32:35.000Z",
+        "description": "0819阻止了那一天的到来，所以我要努力找回去",
+        "id": "2060050991370891265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114773433448091698",
+        "name": "汐落",
+        "pinned_tweet_id": "2096454987463197004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060050991370891265/1789803040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060051875358261249/Bpop1uMR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1118,
+          "following_count": 941,
+          "like_count": 2191,
+          "listed_count": 1,
+          "media_count": 197,
+          "tweet_count": 2313
+        },
+        "url": "",
+        "username": "Shioochicqwq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2026-05-16T05:08:56.000Z",
+        "description": "Personal Agent Dev · Economics·AI Engineer\n@cognition Ambassador\nSpecializing in how AI can be applied to life\n📮caposolestull@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "cognition"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "realapipricing.com",
+                "end": 23,
+                "expanded_url": "https://realapipricing.com/",
+                "start": 0,
+                "url": "https://t.co/x37LyUCPUb"
+              }
+            ]
+          }
+        },
+        "id": "2055515632146472960",
+        "is_identity_verified": false,
+        "location": "Shibuya-ku, Tokyo",
+        "most_recent_tweet_id": "2114763203699982660",
+        "name": "FeiZ",
+        "pinned_tweet_id": "2114372356080869821",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055515632146472960/1782575041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070895941754687488/9jiPa6X0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12248,
+          "following_count": 3276,
+          "like_count": 14495,
+          "listed_count": 52,
+          "media_count": 757,
+          "tweet_count": 10246
+        },
+        "url": "https://t.co/x37LyUCPUb",
+        "username": "Fei2411",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

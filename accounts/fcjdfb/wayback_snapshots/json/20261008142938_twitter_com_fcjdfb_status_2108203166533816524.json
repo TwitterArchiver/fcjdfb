@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108203145688190976",
+        "3_2108203158560501762"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "Composer",
+          "id": "1156968167354142720",
+          "name": "Musical composition"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1288826829634035714",
+          "name": "Backstage"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Composer",
+          "id": "1156968167354142720",
+          "name": "Musical composition"
+        }
+      }
+    ],
+    "conversation_id": "2108203166533816524",
+    "created_at": "2026-10-08T14:29:38.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:29:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108203166533816524"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rUY9dyWnDO",
+          "end": 142,
+          "expanded_url": "https://x.com/fcjdfb/status/2108203166533816524/photo/1",
+          "media_key": "3_2108203145688190976",
+          "start": 119,
+          "url": "https://t.co/rUY9dyWnDO"
+        },
+        {
+          "display_url": "pic.x.com/rUY9dyWnDO",
+          "end": 142,
+          "expanded_url": "https://x.com/fcjdfb/status/2108203166533816524/photo/1",
+          "media_key": "3_2108203158560501762",
+          "start": 119,
+          "url": "https://t.co/rUY9dyWnDO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108203166533816524",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108203145688190976"
+      },
+      {
+        "media_key": "3_2108203158560501762"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "马克斯李希特无疑是现代伟大的作曲家\n马克斯李希特重构的四季大量运用极简主义的微差循环与相位错位构建的四季有股独特的魅力，尤其是开场曲spring0旋律反复叠加重合配合上现代混音旋律在左右两边跳跃快速的移动将春天复苏的那个感觉演绎的太好了\n李希特谈其创作动机源于《四季》在当代商业社会中沦为电梯音乐、广告铃声后的审美钝化着实很让我思考，我几乎在外面是长期的佩戴耳机和播放音乐。这没法让我安安静静的好好欣赏歌曲，甚至回到家之后静下来也很难因为钝化导致欣赏感受听觉的魅力。不过至少我现在没有把音乐联系到许多让人烦躁的事情上去\n原曲标准的巴洛克协奏曲快慢快三乐章布局我反而不是特别的感冒，李希特的极简做的太好了。重录版加上羊肠炫\n卡拉扬的厚实丝滑在四季这个乐章里我觉得并不特别合适，这还是更合适蓝色多瑙河之类的曲子。四季就需要极简的演示和粗糙颗粒的音色。19世纪浪漫主义抹平这种巴洛克的菱角让我极其讨厌，滑腻宏大却丧失了空气和呼吸感"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "马克斯李希特无疑是现代伟大的作曲家\n马克斯李希特重构的四季大量运用极简主义的微差循环与相位错位构建的四季有股独特的魅力，尤其是开场曲spring0旋律反复叠加重合配合上现代混音旋律在左右两边跳跃快速的移动将春天复苏的那个感觉演绎的太好了 https://t.co/rUY9dyWnDO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3824,
+        "media_key": "3_2108203145688190976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHXl10bEAASKEg.jpg",
+        "width": 1853
+      },
+      {
+        "height": 2552,
+        "media_key": "3_2108203158560501762",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHXmlxa8AIXRJb.jpg",
+        "width": 1215
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108203145688190976",
+            "3_2108203158560501762"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Composer",
+              "id": "1156968167354142720",
+              "name": "Musical composition"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1288826829634035714",
+              "name": "Backstage"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Composer",
+              "id": "1156968167354142720",
+              "name": "Musical composition"
+            }
+          }
+        ],
+        "conversation_id": "2108203166533816524",
+        "created_at": "2026-10-08T14:29:38.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:29:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108203166533816524"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rUY9dyWnDO",
+              "end": 142,
+              "expanded_url": "https://x.com/fcjdfb/status/2108203166533816524/photo/1",
+              "media_key": "3_2108203145688190976",
+              "start": 119,
+              "url": "https://t.co/rUY9dyWnDO"
+            },
+            {
+              "display_url": "pic.x.com/rUY9dyWnDO",
+              "end": 142,
+              "expanded_url": "https://x.com/fcjdfb/status/2108203166533816524/photo/1",
+              "media_key": "3_2108203158560501762",
+              "start": 119,
+              "url": "https://t.co/rUY9dyWnDO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108203166533816524",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108203145688190976"
+          },
+          {
+            "media_key": "3_2108203158560501762"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "马克斯李希特无疑是现代伟大的作曲家\n马克斯李希特重构的四季大量运用极简主义的微差循环与相位错位构建的四季有股独特的魅力，尤其是开场曲spring0旋律反复叠加重合配合上现代混音旋律在左右两边跳跃快速的移动将春天复苏的那个感觉演绎的太好了\n李希特谈其创作动机源于《四季》在当代商业社会中沦为电梯音乐、广告铃声后的审美钝化着实很让我思考，我几乎在外面是长期的佩戴耳机和播放音乐。这没法让我安安静静的好好欣赏歌曲，甚至回到家之后静下来也很难因为钝化导致欣赏感受听觉的魅力。不过至少我现在没有把音乐联系到许多让人烦躁的事情上去\n原曲标准的巴洛克协奏曲快慢快三乐章布局我反而不是特别的感冒，李希特的极简做的太好了。重录版加上羊肠炫\n卡拉扬的厚实丝滑在四季这个乐章里我觉得并不特别合适，这还是更合适蓝色多瑙河之类的曲子。四季就需要极简的演示和粗糙颗粒的音色。19世纪浪漫主义抹平这种巴洛克的菱角让我极其讨厌，滑腻宏大却丧失了空气和呼吸感"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "马克斯李希特无疑是现代伟大的作曲家\n马克斯李希特重构的四季大量运用极简主义的微差循环与相位错位构建的四季有股独特的魅力，尤其是开场曲spring0旋律反复叠加重合配合上现代混音旋律在左右两边跳跃快速的移动将春天复苏的那个感觉演绎的太好了 https://t.co/rUY9dyWnDO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2108203166533816524",
+        "name": "cjy",
+        "pinned_tweet_id": "2105448850626683119",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 72,
+          "like_count": 1260,
+          "listed_count": 0,
+          "media_count": 212,
+          "tweet_count": 1973
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

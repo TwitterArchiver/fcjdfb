@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2110431954357326083",
+    "created_at": "2026-10-14T21:05:43.000Z",
+    "display_text_range": [
+      9,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T22:05:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110477173211742448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1070472947402444800",
+          "start": 0,
+          "username": "6thZSAM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110477173211742448",
+    "in_reply_to_user_id": "1070472947402444800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110466687975788869",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@6thZSAM 你在想什么啊，对于正常女性使用此问题甚至不具备统计学意义，哪怕跨子发病率也在1%以下，而且是轻微超过正常线。属于喝口水就降指标的那种。哪怕不定期复查也都才如此"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2110431954357326083",
+        "created_at": "2026-10-14T21:05:43.000Z",
+        "display_text_range": [
+          9,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T22:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110477173211742448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1070472947402444800",
+              "start": 0,
+              "username": "6thZSAM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110477173211742448",
+        "in_reply_to_user_id": "1070472947402444800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110466687975788869",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@6thZSAM 你在想什么啊，对于正常女性使用此问题甚至不具备统计学意义，哪怕跨子发病率也在1%以下，而且是轻微超过正常线。属于喝口水就降指标的那种。哪怕不定期复查也都才如此"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1070472947402444800",
+        "conversation_id": "2110431954357326083",
+        "created_at": "2026-10-14T20:24:03.000Z",
+        "display_text_range": [
+          8,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T21:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110466687975788869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110466687975788869",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110431954357326083",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 螺内酯造成的高血钾是有可能致命的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110477173211742448",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 63,
+          "like_count": 1501,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 2142
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-06T00:20:13.000Z",
+        "description": "Nurse\nThey/them",
+        "id": "1070472947402444800",
+        "is_identity_verified": false,
+        "location": "Cleveland, OH",
+        "most_recent_tweet_id": "2110466687975788869",
+        "name": "Ting",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1070472947402444800/1544827065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596919522526519297/MPg04YPy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 74,
+          "like_count": 415,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 79
+        },
+        "url": "",
+        "username": "6thZSAM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

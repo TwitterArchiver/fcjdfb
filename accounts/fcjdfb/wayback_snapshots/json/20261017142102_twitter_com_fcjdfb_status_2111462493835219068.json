@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111286614060384728",
+    "created_at": "2026-10-17T14:21:02.000Z",
+    "display_text_range": [
+      15,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T15:21:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111462493835219068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1875828440760553472",
+          "start": 0,
+          "username": "BacklightTown"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111462493835219068",
+    "in_reply_to_user_id": "1875828440760553472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111286614060384728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BacklightTown 这个是的，可能国内需求不大吧。爱斯妥引进了就没引进贴片了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111286614060384728",
+        "created_at": "2026-10-17T14:21:02.000Z",
+        "display_text_range": [
+          15,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:21:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111462493835219068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1875828440760553472",
+              "start": 0,
+              "username": "BacklightTown"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111462493835219068",
+        "in_reply_to_user_id": "1875828440760553472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111286614060384728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BacklightTown 这个是的，可能国内需求不大吧。爱斯妥引进了就没引进贴片了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1875828440760553472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1420050770829799426",
+              "name": "Alibaba Group"
+            }
+          }
+        ],
+        "conversation_id": "2111286614060384728",
+        "created_at": "2026-10-17T02:42:09.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111286614060384728"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2111056220689985626",
+              "start": 133,
+              "url": "https://t.co/bh3qb5F7Rl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111286614060384728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1480,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111056220689985626",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "事实部分没问题\n但观点部分有些瑕疵\n\n比如说\n中国同样没有进口图中打勾的那款针剂\n甚至也没有进口pk更先进更可靠的贴片们  甚至在类似天猫全球购的店家也只能买到其中两个品牌的贴片\n\n而且同样的  拜耳也在去年永久停产了Climara  一种“pk先进”的雌二醇贴片 https://t.co/bh3qb5F7Rl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111462493835219068",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 64,
+          "like_count": 1551,
+          "listed_count": 0,
+          "media_count": 238,
+          "tweet_count": 2275
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-05T08:55:51.000Z",
+        "description": "逆光小镇于2016年11月在Telegram上成立，是华语圈规模最大的跨性别交流社群。\n \n我们的社群多元包容，成员包括现居多个国家的跨性别者及酷儿、盟友(Ally)等。无论何时你都可以在群组里探索认同，交流观点，和取得陪伴。\n \n欢迎点击下方连结填写入群申请单：",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "forms.gle/jagHaEqpWWzwQZ…",
+                "end": 23,
+                "expanded_url": "https://forms.gle/jagHaEqpWWzwQZHk7",
+                "start": 0,
+                "url": "https://t.co/MkTdOT4K7R"
+              }
+            ]
+          }
+        },
+        "id": "1875828440760553472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111338936970977586",
+        "name": "Backlight Town 逆光小镇",
+        "pinned_tweet_id": "2047798397785235966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875828440760553472/1740107715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875828663264178176/gM3wxwML_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 151,
+          "like_count": 897,
+          "listed_count": 1,
+          "media_count": 76,
+          "tweet_count": 624
+        },
+        "url": "https://t.co/MkTdOT4K7R",
+        "username": "BacklightTown",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119724187061526528",
+        "3_2119724210683813888"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2119724216757154269",
+    "created_at": "2026-11-09T09:30:10.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:30:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119724216757154269"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rWxxpgoR9p",
+          "end": 137,
+          "expanded_url": "https://x.com/fcjdfb/status/2119724216757154269/photo/1",
+          "media_key": "3_2119724187061526528",
+          "start": 114,
+          "url": "https://t.co/rWxxpgoR9p"
+        },
+        {
+          "display_url": "pic.x.com/rWxxpgoR9p",
+          "end": 137,
+          "expanded_url": "https://x.com/fcjdfb/status/2119724216757154269/photo/1",
+          "media_key": "3_2119724210683813888",
+          "start": 114,
+          "url": "https://t.co/rWxxpgoR9p"
+        },
+        {
+          "display_url": "x.com/fcjdfb/status/…",
+          "end": 161,
+          "expanded_url": "https://twitter.com/fcjdfb/status/2119291782987165724",
+          "start": 138,
+          "url": "https://t.co/8soqYdORxk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119724216757154269",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119724187061526528"
+      },
+      {
+        "media_key": "3_2119724210683813888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119291782987165724",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "加点东西\n一个原道耳机\n五六本东野圭吾实体书 不知道有没有人感兴趣\n\n你以为你关注我我会给你算名单吗\n我说的是粉丝可参与，没说的是关注我参与😁\n最终解释定义权归我所有\n我的基本定义是关注我或被我关注列表\n还有其他一些可以考虑的 https://t.co/rWxxpgoR9p https://t.co/8soqYdORxk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3414,
+        "media_key": "3_2119724187061526528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrF6tebIAAE5VG.jpg",
+        "width": 4096
+      },
+      {
+        "height": 199,
+        "media_key": "3_2119724210683813888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrF8FeaoAAzysu.jpg",
+        "width": 1215
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2119291763420733440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk8oV4aoAAYB3a.jpg",
+        "width": 3072
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2119291775521312768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk8pC9a0AANCK9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119724187061526528",
+            "3_2119724210683813888"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119724216757154269",
+        "created_at": "2026-11-09T09:30:10.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:30:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119724216757154269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rWxxpgoR9p",
+              "end": 137,
+              "expanded_url": "https://x.com/fcjdfb/status/2119724216757154269/photo/1",
+              "media_key": "3_2119724187061526528",
+              "start": 114,
+              "url": "https://t.co/rWxxpgoR9p"
+            },
+            {
+              "display_url": "pic.x.com/rWxxpgoR9p",
+              "end": 137,
+              "expanded_url": "https://x.com/fcjdfb/status/2119724216757154269/photo/1",
+              "media_key": "3_2119724210683813888",
+              "start": 114,
+              "url": "https://t.co/rWxxpgoR9p"
+            },
+            {
+              "display_url": "x.com/fcjdfb/status/…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/fcjdfb/status/2119291782987165724",
+              "start": 138,
+              "url": "https://t.co/8soqYdORxk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119724216757154269",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119724187061526528"
+          },
+          {
+            "media_key": "3_2119724210683813888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119291782987165724",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "加点东西\n一个原道耳机\n五六本东野圭吾实体书 不知道有没有人感兴趣\n\n你以为你关注我我会给你算名单吗\n我说的是粉丝可参与，没说的是关注我参与😁\n最终解释定义权归我所有\n我的基本定义是关注我或被我关注列表\n还有其他一些可以考虑的 https://t.co/rWxxpgoR9p https://t.co/8soqYdORxk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119291763420733440",
+            "3_2119291775521312768"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2119291782987165724",
+        "created_at": "2026-11-08T04:51:50.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:51:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119291782987165724"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uf20YEyATj",
+              "end": 169,
+              "expanded_url": "https://x.com/fcjdfb/status/2119291782987165724/photo/1",
+              "media_key": "3_2119291763420733440",
+              "start": 146,
+              "url": "https://t.co/uf20YEyATj"
+            },
+            {
+              "display_url": "pic.x.com/uf20YEyATj",
+              "end": 169,
+              "expanded_url": "https://x.com/fcjdfb/status/2119291782987165724/photo/1",
+              "media_key": "3_2119291775521312768",
+              "start": 146,
+              "url": "https://t.co/uf20YEyATj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119291782987165724",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119291763420733440"
+          },
+          {
+            "media_key": "3_2119291775521312768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "抽点福利\n仅限粉丝\n水月雨光束rays耳机未拆封 官价360\n山姆沃尔玛/盒马礼品卡100 可能两张或200\n补佳乐两盒/ 健民/爱斯妥一盒\nps/switch实体游戏任意一份（限还在市流通）\n宜家京东在售任意毛绒玩具（比如鲨鲨）\n任意实体书\n先回先选  名额最低全给一遍\n开奖时间可能最近\n参与方式你随便点赞转贴评论就行，最好不会被吞。点赞有时候看不到\n额我觉得太多了会不会能有六个参与者都难说"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 27815,
+          "like_count": 576,
+          "quote_count": 2,
+          "reply_count": 410,
+          "retweet_count": 258
+        },
+        "reply_settings": "everyone",
+        "text": "抽点福利\n仅限粉丝\n水月雨光束rays耳机未拆封 官价360\n山姆沃尔玛/盒马礼品卡100 可能两张或200\n补佳乐两盒/ 健民/爱斯妥一盒\nps/switch实体游戏任意一份（限还在市流通）\n宜家京东在售任意毛绒玩具（比如鲨鲨）\n任意实体书\n先回先选  名额最低全给一遍\n开奖时间可能最近 https://t.co/uf20YEyATj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119724216757154269",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 49,
+          "like_count": 1829,
+          "listed_count": 0,
+          "media_count": 344,
+          "tweet_count": 3145
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

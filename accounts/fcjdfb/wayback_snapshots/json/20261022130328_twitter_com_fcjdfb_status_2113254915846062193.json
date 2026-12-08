@@ -1,0 +1,622 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10040692468",
+          "name": "GitHub"
+        }
+      }
+    ],
+    "conversation_id": "2113254915846062193",
+    "created_at": "2026-10-22T13:03:28.000Z",
+    "display_text_range": [
+      0,
+      177
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T14:02:23.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113254642322956484",
+      "2113254915846062193"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "使用Tally制作，最简单的表格建立软件。",
+          "display_url": "tally.so/r/X5xY4e",
+          "end": 63,
+          "expanded_url": "https://tally.so/r/X5xY4e",
+          "images": [
+            {
+              "height": 1260,
+              "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=orig",
+              "width": 2400
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 40,
+          "status": 200,
+          "title": "你想询问我什么",
+          "unwound_url": "https://tally.so/r/X5xY4e",
+          "url": "https://t.co/0nipn9K7gi"
+        },
+        {
+          "description": "cjydfb has 11 repositories available. Follow their code on GitHub.",
+          "display_url": "github.com/cjydfb",
+          "end": 99,
+          "expanded_url": "https://github.com/cjydfb",
+          "images": [
+            {
+              "height": 460,
+              "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=orig",
+              "width": 460
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 76,
+          "status": 200,
+          "title": "cjydfb - Overview",
+          "unwound_url": "https://github.com/cjydfb",
+          "url": "https://t.co/G0hGUDf5bH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113254915846062193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "urls": [
+          {
+            "display_url": "tally.so/r/X5xY4e",
+            "end": 63,
+            "expanded_url": "https://tally.so/r/X5xY4e",
+            "start": 40,
+            "url": "https://t.co/PaYoqOCjX8"
+          },
+          {
+            "display_url": "github.com/cjydfb",
+            "end": 99,
+            "expanded_url": "https://github.com/cjydfb",
+            "start": 76,
+            "url": "https://t.co/ReTzmUGJ3b"
+          },
+          {
+            "display_url": "x.com/i/chat/group_j…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/chat/group_join/g2107123109321224481/TXdQp821pc",
+            "start": 256,
+            "url": "https://t.co/fXUsuXMTEM"
+          }
+        ]
+      },
+      "text": "我的个人简介   当然这是个实验班\n\n向我进行各类询问   私人回复或非私人：\nhttps://t.co/PaYoqOCjX8\n\n我的github地址：https://t.co/ReTzmUGJ3b\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我\n\n个人神经多元及non binary\n个人爱好：视与听 基础心理学 精神病学药理与理论研究 性心理包括性别肯定激素治疗gaht研究  各类书籍\n\n个人群组：https://t.co/fXUsuXMTEM\n\n​你可以找我：\n找我个人进行“泛心理咨询”内容不设限 \n请注意我个人非体系职业咨询师，不能代替体系心理咨询  个人不擅长动力学（精神分析）   如在海外更推荐当地规范心理咨询   未有督导和上千小时个案经验\n精神类问题临床干预简单导诊 具体情况请听从医生\n性心理咨询以及激素治疗询问（性心理咨询包括性别认同或性取向相关困惑或其他）\n家庭影院各类搭建咨询（详情包括电视选购音箱选购，空间声学设计，nas选购和片源查找，云盘设计）\n可能能提供达芬奇和声音混响教导（我觉得等我再深入会一点）\n部分品类书籍挑选和音乐推荐可能能推荐电影？（不是我真会这个吗？？？）\n\n以上所有看个人情况和时间回复 \n当然如果你一定要找我或者你尊重个人知识的话可以付费给我"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我的个人简介   当然这是个实验班\n\n向我进行各类询问   私人回复或非私人：\nhttps://t.co/0nipn9K7gi\n\n我的github地址：https://t.co/G0hGUDf5bH\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2113254642322956484",
+        "created_at": "2026-10-22T13:02:23.000Z",
+        "display_text_range": [
+          0,
+          177
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:02:23.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113254642322956484",
+          "2113254915846062193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "使用Tally制作，最简单的表格建立软件。",
+              "display_url": "tally.so/r/X5xY4e",
+              "end": 44,
+              "expanded_url": "https://tally.so/r/X5xY4e",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 21,
+              "status": 200,
+              "title": "你想询问我什么",
+              "unwound_url": "https://tally.so/r/X5xY4e",
+              "url": "https://t.co/0nipn9K7gi"
+            },
+            {
+              "description": "cjydfb has 11 repositories available. Follow their code on GitHub.",
+              "display_url": "github.com/cjydfb",
+              "end": 80,
+              "expanded_url": "https://github.com/cjydfb",
+              "images": [
+                {
+                  "height": 460,
+                  "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=orig",
+                  "width": 460
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "cjydfb - Overview",
+              "unwound_url": "https://github.com/cjydfb",
+              "url": "https://t.co/G0hGUDf5bH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113254642322956484",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "tally.so/r/X5xY4e",
+                "end": 44,
+                "expanded_url": "https://tally.so/r/X5xY4e",
+                "start": 21,
+                "url": "https://t.co/PaYoqOCjX8"
+              },
+              {
+                "display_url": "github.com/cjydfb",
+                "end": 80,
+                "expanded_url": "https://github.com/cjydfb",
+                "start": 57,
+                "url": "https://t.co/ReTzmUGJ3b"
+              },
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 260,
+                "expanded_url": "https://x.com/i/chat/group_join/g2107123109321224481/TXdQp821pc",
+                "start": 237,
+                "url": "https://t.co/fXUsuXMTEM"
+              }
+            ]
+          },
+          "text": "向我进行各类询问   私人回复或非私人：\nhttps://t.co/PaYoqOCjX8\n\n我的github地址：https://t.co/ReTzmUGJ3b\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我\n\n个人神经多元及non binary\n个人爱好：视与听 基础心理学 精神病学药理与理论研究 性心理包括性别肯定激素治疗gaht研究  各类书籍\n\n个人群组：https://t.co/fXUsuXMTEM\n\n​你可以找我：\n找我个人进行“泛心理咨询”内容不设限 \n请注意我个人非体系职业咨询师，不能代替体系心理咨询  个人不擅长动力学（精神分析）   如在海外更推荐当地规范心理咨询   未有督导和上千小时个案经验\n精神类问题临床干预简单导诊 具体情况请听从医生\n性心理咨询以及激素治疗询问（性心理咨询包括性别认同或性取向相关困惑或其他）\n家庭影院各类搭建咨询（详情包括电视选购音箱选购，空间声学设计，nas选购和片源查找，云盘设计）\n可能能提供达芬奇和声音混响教导（我觉得等我再深入会一点）\n部分品类书籍挑选和音乐推荐可能能推荐电影？（不是我真会这个吗？？？）\n\n以上所有看个人情况和时间回复 \n当然如果你一定要找我或者你尊重个人知识的话可以付费给我"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "向我进行各类询问   私人回复或非私人：\nhttps://t.co/0nipn9K7gi\n\n我的github地址：https://t.co/G0hGUDf5bH\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我\n\n个人神经多元及non binary"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2113254915846062193",
+        "created_at": "2026-10-22T13:03:28.000Z",
+        "display_text_range": [
+          0,
+          177
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:02:23.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113254642322956484",
+          "2113254915846062193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "使用Tally制作，最简单的表格建立软件。",
+              "display_url": "tally.so/r/X5xY4e",
+              "end": 63,
+              "expanded_url": "https://tally.so/r/X5xY4e",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112990557794656256/8Vkmkgbg?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 40,
+              "status": 200,
+              "title": "你想询问我什么",
+              "unwound_url": "https://tally.so/r/X5xY4e",
+              "url": "https://t.co/0nipn9K7gi"
+            },
+            {
+              "description": "cjydfb has 11 repositories available. Follow their code on GitHub.",
+              "display_url": "github.com/cjydfb",
+              "end": 99,
+              "expanded_url": "https://github.com/cjydfb",
+              "images": [
+                {
+                  "height": 460,
+                  "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=orig",
+                  "width": 460
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113254427662692353/Ofw-rEO6?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 76,
+              "status": 200,
+              "title": "cjydfb - Overview",
+              "unwound_url": "https://github.com/cjydfb",
+              "url": "https://t.co/G0hGUDf5bH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113254915846062193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "tally.so/r/X5xY4e",
+                "end": 63,
+                "expanded_url": "https://tally.so/r/X5xY4e",
+                "start": 40,
+                "url": "https://t.co/PaYoqOCjX8"
+              },
+              {
+                "display_url": "github.com/cjydfb",
+                "end": 99,
+                "expanded_url": "https://github.com/cjydfb",
+                "start": 76,
+                "url": "https://t.co/ReTzmUGJ3b"
+              },
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 279,
+                "expanded_url": "https://x.com/i/chat/group_join/g2107123109321224481/TXdQp821pc",
+                "start": 256,
+                "url": "https://t.co/fXUsuXMTEM"
+              }
+            ]
+          },
+          "text": "我的个人简介   当然这是个实验班\n\n向我进行各类询问   私人回复或非私人：\nhttps://t.co/PaYoqOCjX8\n\n我的github地址：https://t.co/ReTzmUGJ3b\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我\n\n个人神经多元及non binary\n个人爱好：视与听 基础心理学 精神病学药理与理论研究 性心理包括性别肯定激素治疗gaht研究  各类书籍\n\n个人群组：https://t.co/fXUsuXMTEM\n\n​你可以找我：\n找我个人进行“泛心理咨询”内容不设限 \n请注意我个人非体系职业咨询师，不能代替体系心理咨询  个人不擅长动力学（精神分析）   如在海外更推荐当地规范心理咨询   未有督导和上千小时个案经验\n精神类问题临床干预简单导诊 具体情况请听从医生\n性心理咨询以及激素治疗询问（性心理咨询包括性别认同或性取向相关困惑或其他）\n家庭影院各类搭建咨询（详情包括电视选购音箱选购，空间声学设计，nas选购和片源查找，云盘设计）\n可能能提供达芬奇和声音混响教导（我觉得等我再深入会一点）\n部分品类书籍挑选和音乐推荐可能能推荐电影？（不是我真会这个吗？？？）\n\n以上所有看个人情况和时间回复 \n当然如果你一定要找我或者你尊重个人知识的话可以付费给我"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的个人简介   当然这是个实验班\n\n向我进行各类询问   私人回复或非私人：\nhttps://t.co/0nipn9K7gi\n\n我的github地址：https://t.co/G0hGUDf5bH\n其他平台均为cjy/cjydfb名称\n各类社媒或具有社媒属性的平台均可以通过此名字来寻找我\n\n如无需要平常不进行主动社交  有任何事物和需求请直接主动找我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2113254915846062193",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 416,
+          "following_count": 56,
+          "like_count": 1575,
+          "listed_count": 0,
+          "media_count": 263,
+          "tweet_count": 2495
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

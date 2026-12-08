@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114344308610682880"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "conversation_id": "2114344319272534168",
+    "created_at": "2026-10-25T13:12:22.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T14:12:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114344319272534168"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YyBGrlK0tq",
+          "end": 139,
+          "expanded_url": "https://x.com/fcjdfb/status/2114344319272534168/photo/1",
+          "media_key": "3_2114344308610682880",
+          "start": 116,
+          "url": "https://t.co/YyBGrlK0tq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114344319272534168",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114344308610682880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "昨天节日乐团我意见是合奏可以更好一点，今天梅第杨好多了。\n梅第扬挺活泼的，站着一边动一边拉还没出错，有一下差点出差错但是救回来了。后面的大提琴小哥不是很有激情\n后面两首也是改编的极其欢快 一边指挥一边弹琴属实是\n梅第扬琴声很有韵味\n我觉得演奏现场这个编奏泰勒曼中提琴协奏曲是理解协奏（也就是大众常说的概括性词汇古典）究竟听什么的一个非常合适的曲子。旋律在中提琴声部和梅地杨之间跳来跳去，太适合理解古典乐就是一个几何上传球的东西了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨天节日乐团我意见是合奏可以更好一点，今天梅第杨好多了。\n梅第扬挺活泼的，站着一边动一边拉还没出错，有一下差点出差错但是救回来了。后面的大提琴小哥不是很有激情\n后面两首也是改编的极其欢快 一边指挥一边弹琴属实是\n梅第扬琴声很有韵味 https://t.co/YyBGrlK0tq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3414,
+        "media_key": "3_2114344308610682880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeo8keb0AA-J_O.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114344308610682880"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "conversation_id": "2114344319272534168",
+        "created_at": "2026-10-25T13:12:22.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:12:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114344319272534168"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YyBGrlK0tq",
+              "end": 139,
+              "expanded_url": "https://x.com/fcjdfb/status/2114344319272534168/photo/1",
+              "media_key": "3_2114344308610682880",
+              "start": 116,
+              "url": "https://t.co/YyBGrlK0tq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114344319272534168",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114344308610682880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "昨天节日乐团我意见是合奏可以更好一点，今天梅第杨好多了。\n梅第扬挺活泼的，站着一边动一边拉还没出错，有一下差点出差错但是救回来了。后面的大提琴小哥不是很有激情\n后面两首也是改编的极其欢快 一边指挥一边弹琴属实是\n梅第扬琴声很有韵味\n我觉得演奏现场这个编奏泰勒曼中提琴协奏曲是理解协奏（也就是大众常说的概括性词汇古典）究竟听什么的一个非常合适的曲子。旋律在中提琴声部和梅地杨之间跳来跳去，太适合理解古典乐就是一个几何上传球的东西了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天节日乐团我意见是合奏可以更好一点，今天梅第杨好多了。\n梅第扬挺活泼的，站着一边动一边拉还没出错，有一下差点出差错但是救回来了。后面的大提琴小哥不是很有激情\n后面两首也是改编的极其欢快 一边指挥一边弹琴属实是\n梅第扬琴声很有韵味 https://t.co/YyBGrlK0tq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2114344319272534168",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254424634445848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 56,
+          "like_count": 1580,
+          "listed_count": 0,
+          "media_count": 281,
+          "tweet_count": 2585
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

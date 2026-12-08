@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2111056220689985626",
+    "created_at": "2026-10-16T15:43:47.000Z",
+    "display_text_range": [
+      17,
+      297
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T16:43:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111120931628453905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "406080012",
+          "start": 0,
+          "username": "ytiihyslqlabpow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111120931628453905",
+    "in_reply_to_user_id": "406080012",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {},
+      "text": "ucsf\nWhen measuring hormone levels in patients using injected forms of estradiol, a mid-cycle level is often sufficient, however if the patient is experiencing cyclic symptoms such as migraines or mood swings, peak (1-2 days post injection) and trough levels of both estradiol and testosterone may reveal wide fluctuations in hormone levels over the dosing cycle; in these cases, consider changing to an oral or transdermal preparation, or reducing the injection interval"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111098919749058653",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ytiihyslqlabpow ucsf\nWhen measuring hormone levels in patients using injected forms of estradiol, a mid-cycle level is often sufficient, however if the patient is experiencing cyclic symptoms such as migraines or mood swings, peak (1-2 days post injection) and trough levels of both estradiol and"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2111098005898092544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwgc4eXYAApGet.jpg",
+        "width": 900
+      },
+      {
+        "height": 1328,
+        "media_key": "3_2111098789930868736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwhKhOWIAAmPyB.jpg",
+        "width": 1262
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T15:43:47.000Z",
+        "display_text_range": [
+          17,
+          297
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:43:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111120931628453905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "406080012",
+              "start": 0,
+              "username": "ytiihyslqlabpow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111120931628453905",
+        "in_reply_to_user_id": "406080012",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "ucsf\nWhen measuring hormone levels in patients using injected forms of estradiol, a mid-cycle level is often sufficient, however if the patient is experiencing cyclic symptoms such as migraines or mood swings, peak (1-2 days post injection) and trough levels of both estradiol and testosterone may reveal wide fluctuations in hormone levels over the dosing cycle; in these cases, consider changing to an oral or transdermal preparation, or reducing the injection interval"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111098919749058653",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ytiihyslqlabpow ucsf\nWhen measuring hormone levels in patients using injected forms of estradiol, a mid-cycle level is often sufficient, however if the patient is experiencing cyclic symptoms such as migraines or mood swings, peak (1-2 days post injection) and trough levels of both estradiol and"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111098005898092544",
+            "3_2111098789930868736"
+          ]
+        },
+        "author_id": "406080012",
+        "conversation_id": "2111056220689985626",
+        "created_at": "2026-10-16T14:16:19.000Z",
+        "display_text_range": [
+          8,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:16:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111098919749058653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0ZhKPx0RYM",
+              "end": 65,
+              "expanded_url": "https://x.com/ytiihyslqlabpow/status/2111098919749058653/photo/1",
+              "media_key": "3_2111098005898092544",
+              "start": 42,
+              "url": "https://t.co/0ZhKPx0RYM"
+            },
+            {
+              "display_url": "pic.x.com/0ZhKPx0RYM",
+              "end": 65,
+              "expanded_url": "https://x.com/ytiihyslqlabpow/status/2111098919749058653/photo/1",
+              "media_key": "3_2111098789930868736",
+              "start": 42,
+              "url": "https://t.co/0ZhKPx0RYM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111098919749058653",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111098005898092544"
+          },
+          {
+            "media_key": "3_2111098789930868736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111091414897512936",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb WPATH SOC8和Endocrine Society都没有反对 https://t.co/0ZhKPx0RYM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2111120931628453905",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 63,
+          "like_count": 1543,
+          "listed_count": 0,
+          "media_count": 234,
+          "tweet_count": 2222
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-06T06:44:29.000Z",
+        "description": "女的// Trader Joe's 爱好者 // 🚪GRE 330+（两年内有效）// #推友的性别是推友 \n⬛⬛⬛⬛⬛⬛ \n🌫️🌫️🌫️🌫️🌫️🌫️ \n⬜⬜⬜⬜⬜⬜ \n🟪🟪🟪🟪🟪🟪",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 53,
+                "start": 44,
+                "tag": "推友的性别是推友"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "misstaco.bsky.social",
+                "end": 23,
+                "expanded_url": "https://misstaco.bsky.social/",
+                "start": 0,
+                "url": "https://t.co/nxt1zHSlka"
+              }
+            ]
+          }
+        },
+        "id": "406080012",
+        "is_identity_verified": false,
+        "location": "Wonderland",
+        "most_recent_tweet_id": "2111102542134342003",
+        "name": "蛋挞也是 Taco🎄",
+        "pinned_tweet_id": "1717588345973612909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/406080012/1621836992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1707630937343774720/vhBzp-4U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6147,
+          "following_count": 1002,
+          "like_count": 15750,
+          "listed_count": 31,
+          "media_count": 4088,
+          "tweet_count": 20208
+        },
+        "url": "https://t.co/nxt1zHSlka",
+        "username": "ytiihyslqlabpow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

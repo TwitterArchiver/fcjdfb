@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122313878315098224",
+    "created_at": "2026-11-16T13:00:33.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T14:00:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122313878315098224"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2122313878315098224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "现在实在是不喜欢吃麦当劳\n过于难吃了\n一个是麦辣目前用的是纯人工辣椒\n只有辣没有香 一点都不好吃还容易搞的肚子不舒服\n然后第二个我吃过的好多家麦当劳的薯条\n喜欢放非常非常多的盐进去，已经咸到要吃不下去的地步了\n相比之下k还没给辣堡用啥人工激素\n薯条出品也比较稳定"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122313878315098224",
+        "created_at": "2026-11-16T13:00:33.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122313878315098224"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122313878315098224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在实在是不喜欢吃麦当劳\n过于难吃了\n一个是麦辣目前用的是纯人工辣椒\n只有辣没有香 一点都不好吃还容易搞的肚子不舒服\n然后第二个我吃过的好多家麦当劳的薯条\n喜欢放非常非常多的盐进去，已经咸到要吃不下去的地步了\n相比之下k还没给辣堡用啥人工激素\n薯条出品也比较稳定"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122313878315098224",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 50,
+          "like_count": 1970,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 3379
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

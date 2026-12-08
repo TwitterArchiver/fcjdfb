@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2110731498450194519",
+    "created_at": "2026-10-15T21:15:02.000Z",
+    "display_text_range": [
+      13,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T22:15:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110841905315762480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2007036627148058624",
+          "start": 0,
+          "username": "LyraSu_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110841905315762480",
+    "in_reply_to_user_id": "2007036627148058624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110731498450194519",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LyraSu_8964 阴囊吸收效率极高几倍但是留存时间短曲线下降快"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1493,
+        "media_key": "3_2110731472965619713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrTF25aUAEKohX.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2110731498450194519",
+        "created_at": "2026-10-15T21:15:02.000Z",
+        "display_text_range": [
+          13,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110841905315762480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2007036627148058624",
+              "start": 0,
+              "username": "LyraSu_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110841905315762480",
+        "in_reply_to_user_id": "2007036627148058624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110731498450194519",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LyraSu_8964 阴囊吸收效率极高几倍但是留存时间短曲线下降快"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110731472965619713"
+          ]
+        },
+        "author_id": "2007036627148058624",
+        "conversation_id": "2110731498450194519",
+        "created_at": "2026-10-15T13:56:19.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:56:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110731498450194519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "外生殖器皮肤（如阴囊、阴茎和阴唇皮肤）对雌二醇的吸收能力似乎要强于其它皮肤区域，而且此处用药并未额外增加癌症风险，相对安全。",
+              "display_url": "tfsci.mtf.wiki/zh-cn/articles…",
+              "end": 90,
+              "expanded_url": "https://tfsci.mtf.wiki/zh-cn/articles/genital-e2-application/",
+              "images": [
+                {
+                  "height": 512,
+                  "url": "https://pbs.twimg.com/news_img/2110731501046480896/vADfPxM3?format=png&name=orig",
+                  "width": 512
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2110731501046480896/vADfPxM3?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 67,
+              "status": 200,
+              "title": "关于女性倾向跨性别者以阴囊及新阴唇给予透皮雌二醇可极大增强吸收率的简论 - 女性倾向跨性别者科学",
+              "unwound_url": "https://tfsci.mtf.wiki/zh-cn/articles/genital-e2-application/",
+              "url": "https://t.co/9scd4gtWLV"
+            },
+            {
+              "display_url": "pic.x.com/5soffQy47o",
+              "end": 114,
+              "expanded_url": "https://x.com/LyraSu_8964/status/2110731498450194519/photo/1",
+              "media_key": "3_2110731472965619713",
+              "start": 91,
+              "url": "https://t.co/5soffQy47o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110731498450194519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110731472965619713"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 9469,
+          "like_count": 91,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "凝胶是可以涂蛋皮的，吸收高得多的同时也没有危险性，不像谣传的会睾丸癌，缺点除了刺激就是干得慢了，当然可以我的不含酒精乳液很舒服\n参考：https://t.co/9scd4gtWLV https://t.co/5soffQy47o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2110841905315762480",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 63,
+          "like_count": 1540,
+          "listed_count": 0,
+          "media_count": 231,
+          "tweet_count": 2192
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T10:30:49.000Z",
+        "description": "上一世@MiaoZephyr ，化妆品配方师，产品有卖得很好的雌凝胶和乳液，还有好用美白精华、舒缓水和修复乳",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "MiaoZephyr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/lyrasumusha",
+                "end": 23,
+                "expanded_url": "http://t.me/lyrasumusha",
+                "start": 0,
+                "url": "https://t.co/sNpD6QaK01"
+              }
+            ]
+          }
+        },
+        "id": "2007036627148058624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110731498450194519",
+        "name": "小怪兽2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007036627148058624/1769605528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016503666522443776/W4rrqsDM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 277,
+          "like_count": 308,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 349
+        },
+        "url": "https://t.co/sNpD6QaK01",
+        "username": "LyraSu_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

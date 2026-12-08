@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2112440539438272917",
+    "created_at": "2026-10-20T07:07:26.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T08:07:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112440539438272917"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "熬夜ai coding的我的精神状态be like, 视频播放量 197635、弹幕量 274、点赞数 9653、投硬币枚数 2600、收藏人数 3159、转发人数 6637, 视频作者 Claude最严厉的父亲, 作者简介 合作请加v：garylau_ai AIGC｜AI Agent｜知识库搭建｜AI 工作流搭建｜前端设计，相关视频：文峰丧胆，老马和AI巨头们激情演唱《Uptown Funk》，你豆姐认真了，西半球只能有一个舞王，⚡️黄仁勋 世界巡演⚡️【AI MV大赛】，【宿命舞池】-马斯克眼中的“大儿子”，颤颤巍巍见自己，富豪榜第一和第八之间的高级幽默，马斯克一句话让黄仁勋懵逼了！，⚡老黄哆嗦毛⚡ dlss5 ON，⚡️大明天团下西洋胜利MVP结算,激情演唱Uptown Funk⚡️【AI MV大赛】",
+          "display_url": "b23.tv/sR5G3oq",
+          "end": 79,
+          "expanded_url": "https://b23.tv/sR5G3oq",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2112440540876902401/NDgyPhV4?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112440540876902401/NDgyPhV4?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 56,
+          "status": 200,
+          "title": "《晚安大小姐》⚡️黄仁勋X马斯克版⚡️【AI MV大赛】_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV13bnE6ZEg2/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=search.search-result.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=b4f1024c-a141-4a60-9c52-9258f9bf7f7b&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1792479787&unique_k=sR5G3oq&up_id=34706743",
+          "url": "https://t.co/bjlj38EmuH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112440539438272917",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "梁文锋在里面好像一个手足无措的小男娘\n\n【《晚安大小姐》⚡️黄仁勋X马斯克版⚡️【AI MV大赛】-哔哩哔哩】 https://t.co/bjlj38EmuH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2112440539438272917",
+        "created_at": "2026-10-20T07:07:26.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:07:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112440539438272917"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "熬夜ai coding的我的精神状态be like, 视频播放量 197635、弹幕量 274、点赞数 9653、投硬币枚数 2600、收藏人数 3159、转发人数 6637, 视频作者 Claude最严厉的父亲, 作者简介 合作请加v：garylau_ai AIGC｜AI Agent｜知识库搭建｜AI 工作流搭建｜前端设计，相关视频：文峰丧胆，老马和AI巨头们激情演唱《Uptown Funk》，你豆姐认真了，西半球只能有一个舞王，⚡️黄仁勋 世界巡演⚡️【AI MV大赛】，【宿命舞池】-马斯克眼中的“大儿子”，颤颤巍巍见自己，富豪榜第一和第八之间的高级幽默，马斯克一句话让黄仁勋懵逼了！，⚡老黄哆嗦毛⚡ dlss5 ON，⚡️大明天团下西洋胜利MVP结算,激情演唱Uptown Funk⚡️【AI MV大赛】",
+              "display_url": "b23.tv/sR5G3oq",
+              "end": 79,
+              "expanded_url": "https://b23.tv/sR5G3oq",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2112440540876902401/NDgyPhV4?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112440540876902401/NDgyPhV4?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 56,
+              "status": 200,
+              "title": "《晚安大小姐》⚡️黄仁勋X马斯克版⚡️【AI MV大赛】_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV13bnE6ZEg2/?buvid=XUEBC1AEEB1A9C76CBE62CD0A82CA9300F7DA&from_spmid=search.search-result.0.0&is_story_h5=false&mid=a4UmCtMlGaNFeZ%2BzMsLqtX8FTQ%2FSZMtL1rElX6M3iMo%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=b4f1024c-a141-4a60-9c52-9258f9bf7f7b&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1792479787&unique_k=sR5G3oq&up_id=34706743",
+              "url": "https://t.co/bjlj38EmuH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112440539438272917",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "梁文锋在里面好像一个手足无措的小男娘\n\n【《晚安大小姐》⚡️黄仁勋X马斯克版⚡️【AI MV大赛】-哔哩哔哩】 https://t.co/bjlj38EmuH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧）09 aud..     io（对的对的哦不对不对）   non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2112440539438272917",
+        "name": "cjy",
+        "pinned_tweet_id": "2108559120575951085",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100687239407947776/rskeY8JE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392,
+          "following_count": 56,
+          "like_count": 1560,
+          "listed_count": 0,
+          "media_count": 247,
+          "tweet_count": 2402
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119679079972745216"
+      ],
+      "media_source_tweet_id": [
+        "2119679392742080838"
+      ]
+    },
+    "author_id": "2032037309219315712",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119717186294227241",
+    "created_at": "2026-11-09T09:02:14.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:02:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119717186294227241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1535278604476592128",
+          "start": 3,
+          "username": "liman145442171"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jIsayJhKIp",
+          "end": 123,
+          "expanded_url": "https://x.com/liman145442171/status/2119679392742080838/video/1",
+          "media_key": "13_2119679079972745216",
+          "start": 100,
+          "url": "https://t.co/jIsayJhKIp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119717186294227241",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119679079972745216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119679392742080838",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liman145442171: 1937年8月，南京，总统府西侧旧书房。\n\n淞沪的电报刚送到，外面还在吵要不要增兵。蒋介石没看我，看完电报后只对门外说了句“今晚谁也不许进来”，然后锁了门。… https://t.co/jIsayJhKIp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 70122,
+        "height": 720,
+        "media_key": "13_2119679079972745216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119679079972745216/img/5q6nA0K-iDMfUV-q.jpg",
+        "public_metrics": {
+          "view_count": 7945
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119679079972745216/vid/avc1/480x270/wOxjWzJuG8-tEoM2.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119679079972745216/vid/avc1/640x360/a-0QMuNrhM8v6-1W.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119679079972745216/vid/avc1/1280x720/2c2k_uzr6f1ZQTS0.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119679079972745216/pl/sfj4EQn37tUqdA1x.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119679079972745216"
+          ],
+          "media_source_tweet_id": [
+            "2119679392742080838"
+          ]
+        },
+        "author_id": "2032037309219315712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119717186294227241",
+        "created_at": "2026-11-09T09:02:14.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:02:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119717186294227241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1535278604476592128",
+              "start": 3,
+              "username": "liman145442171"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jIsayJhKIp",
+              "end": 123,
+              "expanded_url": "https://x.com/liman145442171/status/2119679392742080838/video/1",
+              "media_key": "13_2119679079972745216",
+              "start": 100,
+              "url": "https://t.co/jIsayJhKIp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119717186294227241",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119679079972745216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119679392742080838",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liman145442171: 1937年8月，南京，总统府西侧旧书房。\n\n淞沪的电报刚送到，外面还在吵要不要增兵。蒋介石没看我，看完电报后只对门外说了句“今晚谁也不许进来”，然后锁了门。… https://t.co/jIsayJhKIp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119679079972745216"
+          ]
+        },
+        "author_id": "1535278604476592128",
+        "conversation_id": "2119679392742080838",
+        "created_at": "2026-11-09T06:32:03.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T07:32:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119679392742080838"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jIsayJhKIp",
+              "end": 102,
+              "expanded_url": "https://x.com/liman145442171/status/2119679392742080838/video/1",
+              "media_key": "13_2119679079972745216",
+              "start": 79,
+              "url": "https://t.co/jIsayJhKIp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119679392742080838",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119679079972745216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "1937年8月，南京，总统府西侧旧书房。\n\n淞沪的电报刚送到，外面还在吵要不要增兵。蒋介石没看我，看完电报后只对门外说了句“今晚谁也不许进来”，然后锁了门。\n\n我还跪在旁边，裤子褪到膝盖，后穴因为鞭打而微微张开，边缘红肿。那只德国牧羊犬就坐在他脚边，链子绕在他手腕上，舌头已经吐出来，热气一阵一阵喷在我大腿上。\n\n我被按在地毯上的时候，还没完全反应过来。\n蒋介石用脚顶开我的腿，让我跪趴着，屁股高高撅起。\n“分开。”他说。\n\n我把腿再张开一点。凉意立刻贴上后穴。他没有立刻动手，只是把狗链松了松。牧羊犬凑上来，鼻尖先拱了拱我的大腿根，然后热乎乎的舌头直接舔上我的肛门。\n那一下舔得很重。粗糙的舌面从下往上刮过穴口，又钻进去一点，搅得我腰猛地一颤。我忍不住往前缩，蒋介石却按住我的后腰，不让我逃。\n“别动。”\n\n狗又舔了第二下、第三下。舌头又湿又热，一下一下把穴口舔开，舔得我里面发痒，前面也硬了。我咬着嘴唇，还是漏出一声很轻的哼。蒋介石看着，从旁边拿起一串已经涂了油的珠子，最大的那颗有鸡蛋大小。\n他没有预警，直接把第一颗抵在被狗舔得湿软的穴口，慢慢推进去。珠子一颗一颗没入，撑开又合拢，撑开又合拢。插到第五颗的时候，我已经跪不稳，手指抓紧地毯。蒋介石停了一下，又把剩下的全部推到底，只留一根细绳在外面。\n“夹好。”\n\n我夹紧。牧羊犬还在舔，舌头顺着珠子露出来的绳子往上舔，偶尔舔到我穴口边缘，舔得我又缩又抖。蒋介石看了一会儿，忽然抓住那根绳子，猛地往外一拉，珠子一颗接一颗被扯出来，速度快得我尖叫出声。最后两颗出来的时候，带出一点温热的、软软的东西——是刚才被挤出来的一点屎，混着肠液，沾在穴口和珠子上。我羞耻得浑身发烫\n\n想合拢腿，却被他按住\n牧羊犬立刻凑上来。\n它低头，热舌头再次贴上我的后穴，把那点刚带出来的东西连同肠液一起舔干净。舔得又深又仔细，舌头钻进去搅，把穴口舔得更开、更湿。我被舔得腰软，屁股却不自觉地往上送，想让它舔得更深。蒋介石在旁边看着，呼吸已经重了。\n\n他等狗舔够了，才把链子一拽，让狗退开半步。然后他解开自己的裤子，对着我来回抽动那个东西，又把狗的东西也露出来。那根东西已经半硬，红红的，前端渗着液体。\n“舔它。”蒋介石说。\n\n我抬头看他。他眼神很沉，没有商量的余地。我跪过去，先用舌头碰了碰狗的前端。味道很腥，很热。牧羊犬低低哼了一声，弓着身子往前顶。我张开嘴，把那根东西含进去，像含他的一样，用舌头裹着舔。狗的东西比人的更烫，跳得更厉害。我舔了一会儿，它就开始抽动，最后直接射在我嘴里。精液很多，又浓又热，我差点呛到，却还是含着，不敢咽下去。\n蒋介石看着我鼓着的腮帮，伸手捏住我的下巴。\n“吐手里。”\n\n我把嘴里的东西吐进自己掌心。白浊的液体混着口水，在手心里摊开。他抓住我的手腕，把我的手引导到自己身后，按在还没合拢的穴口上。\n“塞进去。”\n\n我用两根手指把狗的精液一点点推进自己后穴。穴口还肿着，被珠子撑过，又被狗舔过，很容易就吃进去。精液滑进去的时候，我能感觉到它在里面慢慢散开，热热的，混着刚才没被完全舔干净的肠液。我把手指插得更深，把那些东西全送到底，直到掌心干净。\n\n蒋介石这才满意地笑了一下。他让狗再次凑上来，舌头又一次贴上我的穴口，把溢出来的一点精液也舔走，又来舔我的前面，我跪在那里，被舔得发抖，终于忍不住射了一次，精液滴滴答答滴在地毯上。\n他蹲下来，叫我吃掉，随后手指伸进我还张开的后穴，搅了搅，把里面的东西又往深里推了推。\n“含好。”他低声说，“今晚都别让它流出来。”\n\n我点头。后穴还在一缩一缩地动，像是在把那些东西往更里面吸。牧羊犬的舌头还偶尔舔过我的大腿根，热气一直喷在皮肤上。\n我低着头，不敢看他。\n可身体却诚实地把屁股翘得更高，方便那条舌头继续舔。\n\n他重新坐回椅子上，拿起桌上的文件，一页一页翻。\n我维持着跪趴的姿势，听着纸页翻动的声音，和狗偶尔的喘息。\n夜还很长。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 12411,
+          "like_count": 128,
+          "quote_count": 1,
+          "reply_count": 35,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "1937年8月，南京，总统府西侧旧书房。\n\n淞沪的电报刚送到，外面还在吵要不要增兵。蒋介石没看我，看完电报后只对门外说了句“今晚谁也不许进来”，然后锁了门。 https://t.co/jIsayJhKIp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2119717186294227241",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 49,
+          "like_count": 1828,
+          "listed_count": 0,
+          "media_count": 343,
+          "tweet_count": 3136
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-10T15:12:14.000Z",
+        "description": "建立大东亚战争 兴复中华 保卫东亚",
+        "id": "1535278604476592128",
+        "is_identity_verified": false,
+        "location": "南京梅花山",
+        "most_recent_tweet_id": "2119679392742080838",
+        "name": "汪精卫",
+        "pinned_tweet_id": "2115280277492883788",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535278604476592128/1740043434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113911217773584384/qIZaaKgV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3819,
+          "following_count": 358,
+          "like_count": 636,
+          "listed_count": 4,
+          "media_count": 45,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "liman145442171",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

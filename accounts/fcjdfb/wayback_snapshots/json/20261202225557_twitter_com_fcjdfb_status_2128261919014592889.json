@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2128098964557705707",
+    "created_at": "2026-12-02T22:55:57.000Z",
+    "display_text_range": [
+      25,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T23:55:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128261919014592889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2091266160666783744",
+          "start": 0,
+          "username": "Murifpzh"
+        },
+        {
+          "end": 24,
+          "id": "1267195927091195905",
+          "start": 10,
+          "username": "Caioba_Cormac"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128261919014592889",
+    "in_reply_to_user_id": "2091266160666783744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128163521276096619",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Murifpzh @Caioba_Cormac 这是对的，6k的分区和亮度完完全全只有90之类的一半。没有差距是完全不可能，tcl和miniled分区算法也受诟病批评，很难说在部分游戏下是否会有好效果。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2128098964557705707",
+        "created_at": "2026-12-02T22:55:57.000Z",
+        "display_text_range": [
+          25,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T23:55:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128261919014592889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2091266160666783744",
+              "start": 0,
+              "username": "Murifpzh"
+            },
+            {
+              "end": 24,
+              "id": "1267195927091195905",
+              "start": 10,
+              "username": "Caioba_Cormac"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128261919014592889",
+        "in_reply_to_user_id": "2091266160666783744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128163521276096619",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Murifpzh @Caioba_Cormac 这是对的，6k的分区和亮度完完全全只有90之类的一半。没有差距是完全不可能，tcl和miniled分区算法也受诟病批评，很难说在部分游戏下是否会有好效果。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091266160666783744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2128098964557705707",
+        "created_at": "2026-12-02T16:24:57.000Z",
+        "display_text_range": [
+          15,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:24:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128163521276096619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1267195927091195905",
+              "start": 0,
+              "username": "Caioba_Cormac"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128163521276096619",
+        "in_reply_to_user_id": "1267195927091195905",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1121,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128131031417164009",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Caioba_Cormac \"ótima TCL C6K\". é uma tv mini led padrão, intermediária-baixa, com menos de 500 nits HDR em tela cheia, com poucas zonas de iluminação comparada a qualquer linha alta-gama das mini led's, tipo a QN90D ou C855, QNED90. É impossível ser exigente numa TV dessas."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2128261919014592889",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 53,
+          "like_count": 2286,
+          "listed_count": 0,
+          "media_count": 430,
+          "tweet_count": 3746
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T20:48:25.000Z",
+        "description": "",
+        "id": "2091266160666783744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128169918063599972",
+        "name": "Muri",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 23,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "Murifpzh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-31T20:47:16.000Z",
+        "description": "☢️",
+        "id": "1267195927091195905",
+        "is_identity_verified": false,
+        "location": "em lugar nenhum ",
+        "most_recent_tweet_id": "2128225837778620498",
+        "name": "desgraçado games",
+        "pinned_tweet_id": "2123525101950013883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1267195927091195905/1793648293",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125350109562994688/qaWJaJeX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1258,
+          "following_count": 515,
+          "like_count": 121284,
+          "listed_count": 7,
+          "media_count": 5678,
+          "tweet_count": 50315
+        },
+        "url": "",
+        "username": "Caioba_Cormac",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

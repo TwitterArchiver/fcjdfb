@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2122313878315098224",
+    "created_at": "2026-11-17T09:29:30.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T10:29:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122623153667198990"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1246704067075657728",
+          "start": 0,
+          "username": "Helium_0318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122623153667198990",
+    "in_reply_to_user_id": "1246704067075657728",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122622120115200069",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Helium_0318 主要实在过于咸了，要吃不下去了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2122313878315098224",
+        "created_at": "2026-11-17T09:29:30.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:29:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122623153667198990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1246704067075657728",
+              "start": 0,
+              "username": "Helium_0318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122623153667198990",
+        "in_reply_to_user_id": "1246704067075657728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122622120115200069",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Helium_0318 主要实在过于咸了，要吃不下去了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1246704067075657728",
+        "conversation_id": "2122313878315098224",
+        "created_at": "2026-11-17T09:25:24.000Z",
+        "display_text_range": [
+          8,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:25:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122622120115200069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2032037309219315712",
+              "start": 0,
+              "username": "fcjdfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122622120115200069",
+        "in_reply_to_user_id": "2032037309219315712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122313878315098224",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fcjdfb 我好喜欢麦的薯条咸咸的不蘸酱吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2122623153667198990",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 50,
+          "like_count": 1976,
+          "listed_count": 0,
+          "media_count": 374,
+          "tweet_count": 3391
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-05T07:39:54.000Z",
+        "description": "2026.8.13/大龄天残mtx/来自山西/现居北京海淀/灌注主播谢谢喵/欢迎与我交朋友互fo，我好缺朋友的QAQ/wife: @lil_tea_cpp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 65,
+                "username": "lil_tea_cpp"
+              }
+            ]
+          }
+        },
+        "id": "1246704067075657728",
+        "is_identity_verified": false,
+        "location": "北京，海淀",
+        "most_recent_tweet_id": "2122622120115200069",
+        "name": "Helium_0318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1246704067075657728/1778647717",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1533747802043428865/YuAcCI2M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 320,
+          "like_count": 425,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 404
+        },
+        "url": "",
+        "username": "Helium_0318",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

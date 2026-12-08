@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032037309219315712",
+    "conversation_id": "2124828164744712355",
+    "created_at": "2026-11-23T11:31:26.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:31:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124828164744712355"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/SnozakiSakura/…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/SnozakiSakura/status/2124562534300815595",
+          "start": 41,
+          "url": "https://t.co/vdbANLxs6m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124828164744712355",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124562534300815595",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "建议家长都给自家孩子偷偷塞个录音笔晚上丢给ai去分析哪里有问题攒一下去找老师算账 https://t.co/vdbANLxs6m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1705,
+        "media_key": "3_2124562524012167168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXv2W_LaQAAq4B9.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1300,
+        "media_key": "3_2124562524016463872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXv2W_Mb0AAIaVQ.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032037309219315712",
+        "conversation_id": "2124828164744712355",
+        "created_at": "2026-11-23T11:31:26.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:31:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124828164744712355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SnozakiSakura/…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/SnozakiSakura/status/2124562534300815595",
+              "start": 41,
+              "url": "https://t.co/vdbANLxs6m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124828164744712355",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124562534300815595",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "建议家长都给自家孩子偷偷塞个录音笔晚上丢给ai去分析哪里有问题攒一下去找老师算账 https://t.co/vdbANLxs6m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124562524012167168",
+            "3_2124562524016463872"
+          ]
+        },
+        "author_id": "1573704119516176384",
+        "conversation_id": "2124562534300815595",
+        "created_at": "2026-11-22T17:55:55.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:55:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124562534300815595"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UfuGoShu61",
+              "end": 63,
+              "expanded_url": "https://x.com/SnozakiSakura/status/2124562534300815595/photo/1",
+              "media_key": "3_2124562524012167168",
+              "start": 40,
+              "url": "https://t.co/UfuGoShu61"
+            },
+            {
+              "display_url": "pic.x.com/UfuGoShu61",
+              "end": 63,
+              "expanded_url": "https://x.com/SnozakiSakura/status/2124562534300815595/photo/2",
+              "media_key": "3_2124562524016463872",
+              "start": 40,
+              "url": "https://t.co/UfuGoShu61"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124562534300815595",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124562524012167168"
+          },
+          {
+            "media_key": "3_2124562524016463872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 27599,
+          "like_count": 450,
+          "quote_count": 5,
+          "reply_count": 18,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "这下知道为什么国内学生接二连三的跳了，就喜欢用这些无关紧要的事把孩子搞成焦虑症 https://t.co/UfuGoShu61"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2124828164744712355",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 52,
+          "like_count": 2099,
+          "listed_count": 0,
+          "media_count": 399,
+          "tweet_count": 3564
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T16:01:21.000Z",
+        "description": "Just a jirai-kei girl~ 🌸 | She/Her | Sharing memes, jokes & fun stories | Some content sourced from the web. Removal upon request | Contact me: ame@amesaku.cc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amesaku.cc",
+                "end": 23,
+                "expanded_url": "http://amesaku.cc",
+                "start": 0,
+                "url": "https://t.co/H1Gt3MUVE5"
+              }
+            ]
+          }
+        },
+        "id": "1573704119516176384",
+        "is_identity_verified": false,
+        "location": "魔女岛",
+        "most_recent_tweet_id": "2124789632797900868",
+        "name": "草莓泡芙🍀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573704119516176384/1664107354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097264541671542784/gDDAaJwQ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101023,
+          "following_count": 3360,
+          "like_count": 10206,
+          "listed_count": 204,
+          "media_count": 2402,
+          "tweet_count": 8254
+        },
+        "url": "https://t.co/H1Gt3MUVE5",
+        "username": "SnozakiSakura",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
